@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coverage — Martlet's Note</title>
+<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon_48.png">
+<link rel="apple-touch-icon" href="assets/white_mark_180.png">
+<style>
+  :root{--bg:#0d1117;--panel:#161b22;--line:#2b3440;--txt:#e6edf3;--dim:#8b98a5;--acc:#4aa3ff;--ok:#3fb950;--warn:#d29922;--mono:Consolas,"JetBrains Mono",monospace}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.6 "Segoe UI",system-ui,sans-serif}
+  .wrap{max-width:none;margin:0;padding:12px 16px}
+  header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+  .brand{display:flex;gap:10px;align-items:baseline}.brand h1{font-size:19px;margin:0}.jp{color:var(--dim);font-size:13px}
+  nav a{color:var(--dim);text-decoration:none;margin-left:14px;font-size:13px}
+  .switch{display:flex;flex-wrap:wrap;gap:2px;align-items:center;margin:14px 0 4px;border-bottom:1px solid var(--line);padding-bottom:10px}
+  .switch a{color:var(--dim);text-decoration:none;font-size:13.5px;padding:6px 14px;border-radius:6px}
+  .switch a.on{color:var(--txt);background:var(--panel)}
+  .switch a:hover{color:var(--txt)}
+  .mktsep{color:var(--line);padding:0 8px}
+  .mkdrop{position:relative}
+  .mk{background:none;border:1px solid var(--line);border-radius:6px;color:var(--txt);font-size:13px;padding:6px 12px;cursor:pointer;font-family:inherit}
+  .mkmenu{display:none;position:absolute;top:110%;left:0;z-index:30;background:var(--panel);border:1px solid var(--line);border-radius:8px;min-width:340px;padding:6px;box-shadow:0 6px 20px rgba(0,0,0,.45)}
+  .mkmenu.open{display:block}
+  .mkmenu div{padding:7px 10px;font-size:12.5px;color:var(--dim);border-radius:6px;cursor:pointer}
+  .mkmenu div:hover{background:var(--panel);color:var(--txt)}
+  .mkmenu div.planned{cursor:default}
+  .mkmenu div.planned:hover{background:transparent;color:var(--dim)}
+  .mkmenu div.live{color:var(--txt);background:var(--card)}
+  .mkmenu div small{display:block;font-size:11px;margin-top:2px}
+  .badge{font-size:10.5px;border:1px solid var(--warn);color:var(--warn);border-radius:99px;padding:2px 9px}
+  h2{font-size:15px;margin:26px 0 8px;color:var(--txt);letter-spacing:.3px}
+  h3{font-size:13px;margin:18px 0 6px;color:var(--dim);text-transform:uppercase;letter-spacing:.5px}
+  p{margin:8px 0}
+  .dim{color:var(--dim)}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:12px 0}
+  table{width:100%;border-collapse:collapse;font-size:13px;margin:10px 0}
+  th{font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.4px;color:var(--dim);text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+  td{padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  .num{font:12.5px var(--mono);white-space:nowrap}
+  .tk{font:600 13px var(--mono);color:var(--acc)}
+  .btn{border:1px solid var(--acc);color:var(--acc);background:transparent;border-radius:6px;padding:5px 14px;font-size:12.5px;cursor:pointer;text-decoration:none;display:inline-block}
+  .btn.solid{background:var(--acc);color:#0d1117}
+  a{color:var(--acc)}
+  ul{margin:6px 0 6px 18px;padding:0}li{margin:4px 0}
+  code{font:12px var(--mono);background:#0a0e14;border:1px solid var(--line);border-radius:4px;padding:1px 5px}
+  footer{border-top:1px solid var(--line);margin-top:26px;padding:12px 0 26px;font-size:11px;color:var(--dim)}
+  .fill{border:1px dashed var(--line);border-radius:8px;padding:12px 14px;color:var(--dim);font-size:12.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><img src="assets/white_mark_64.png" alt="Martlet's Note mark" style="height:30px;vertical-align:middle"><h1>Coverage</h1><span class="jp">announcements, distilled</span></div>
+    <span class="badge">Prototype Demo Only</span>
+  </header>
+  <div class="switch">
+    <div class="mkdrop">
+      <button class="mk" onclick="document.getElementById('mkMenu').classList.toggle('open')">Markets ▾</button>
+      <div class="mkmenu" id="mkMenu">
+        <div onclick="location.href='index.html'"><b>Australia — ASX</b></div>
+        <div onclick="location.href='index.html?m=nz'"><b>New Zealand — NZX</b></div>
+        <div onclick="location.href='index.html?m=hk'"><b>Hong Kong — HKEX</b></div>
+        <div class="planned"><b>Singapore — SGX</b> <span style="font-size:10.5px;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:1px 7px">planned</span></div>
+        <div class="planned"><b>China — Shanghai (SSE) + Shenzhen (SZSE)</b> <span style="font-size:10.5px;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:1px 7px">planned</span></div>
+        <div class="planned"><b>Japan — Tokyo Stock Exchange</b> <span style="font-size:10.5px;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:1px 7px">planned</span></div>
+        <div class="planned"><b>South Korea — KRX</b> <span style="font-size:10.5px;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:1px 7px">planned</span></div>
+        <div class="planned"><b>Taiwan — TWSE</b> <span style="font-size:10.5px;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:1px 7px">planned</span></div>
+        <div class="planned"><b>Thailand — SET</b> <span style="font-size:10.5px;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:1px 7px">planned</span></div>
+        <div class="planned"><b>Vietnam — HOSE / HNX</b> <span style="font-size:10.5px;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:1px 7px">planned</span></div>
+      </div>
+    </div>
+    <span class="mktsep">|</span>
+    <a href="index.html">Corporate Actions</a>
+    <a href="index.html?view=meet">Meetings</a>
+    <span class="mktsep">|</span>
+    <a href="announcements.html">Announcements</a>
+    <a href="coverage.html" class="on">Coverage</a>
+    <a href="about.html">About</a>
+  </div>
+
+  <h2>Coverage</h2>
+  <div class="card">
+    <p class="dim">Corporate-action event types covered on this site, with the SWIFT event code
+    used for each and the window of announcements distilled per market.</p>
+  </div>
+  <div class="card" id="cov">loading coverage…</div>
+
+  <footer>
+    <b>Martlet's Note</b> — prototype corporate-action distiller with an ISO 15022 MT564 view, for
+    experimental/educational use. We link to exchange originals; we do not host or sell exchange data.
+  </footer>
+</div>
+
+
+<script>
+Promise.all([
+  fetch('data/summary.json').then(r=>r.json()).catch(()=>null),
+  fetch('data/nz/summary.json').then(r=>r.json()).catch(()=>null),
+  fetch('data/hk/summary.json').then(r=>r.json()).catch(()=>null)
+]).then(([au,nz,hk])=>{
+  if(!au && !nz && !hk){document.getElementById('cov').textContent='coverage summary not built yet';return;}
+  const DESC={DVCA:"Cash dividend",DVOP:"Dividend with bonus-option election",DRIP:"Dividend reinvestment plan election",
+    INTR:"Interest / coupon distribution",BONU:"Bonus issue",RHTS:"Entitlements / rights offer",
+    SPLR:"Share consolidation or subdivision",SPLF:"Share split",
+    DECR:"Repurchase or redemption",BIDS:"Buy-back",EXWA:"Option / warrant expiry",
+    SOFF:"Payment in kind (non-cash)",MEET:"Annual general meeting notice",OMET:"Other general meeting notice",
+    XMET:"Extraordinary general meeting notice",CMET:"Class meeting notice"};
+  const byCode=new Map();
+  const addRow=(s)=>s.families.forEach(f=>{
+    const k=f.code||f.name;const e=byCode.get(k)||{name:DESC[k]||f.name,code:k,au:0,nz:0,hk:0,first:null,last:null};
+    if(s.market==="ASX")e.au+=f.events; else if(s.market==="HKEX")e.hk+=f.events; else e.nz+=f.events;
+    if(f.first&&(e.first===null||f.first<e.first))e.first=f.first;
+    if(f.last&&(e.last===null||f.last>e.last))e.last=f.last;
+    byCode.set(k,e);});
+  [au,nz,hk].filter(Boolean).forEach(addRow);
+  const order=["DVCA","DVOP","DRIP","INTR","BONU","RHTS","SPLR","SPLF","DECR","BIDS","EXWA","SOFF","MEET","OMET","XMET","CMET"];
+  const keys=[...byCode.keys()].sort((a,b)=>{const ia=order.indexOf(a),ib=order.indexOf(b);return (ia<0?99:ia)-(ib<0?99:ib);});
+  const rows=keys.map(k=>{const e=byCode.get(k);
+    return `<tr><td>${e.name}</td><td class="dim">${e.code}</td><td class="num">${e.au||"—"}</td><td class="num">${e.nz||"—"}</td><td class="num">${e.hk||"—"}</td><td class="num dim">${e.first} → ${e.last}</td></tr>`;}).join("");
+  document.getElementById('cov').innerHTML =
+    `<span class="dim">Corporate-action event types covered, consolidated across markets</span>
+     <table><thead><tr><th>Event type</th><th>SWIFT code</th><th>Australia (ASX)</th><th>New Zealand (NZX)</th><th>Hong Kong (HKEX)</th><th>Announced window</th></tr></thead>
+     <tbody>${rows}
+     <tr><td colspan="2"><b>All markets — total events</b></td><td class="num"><b>${au?au.total_events:0}</b></td><td class="num"><b>${nz?nz.total_events:0}</b></td><td class="num"><b>${hk?hk.total_events:0}</b></td><td></td></tr></tbody></table>`;
+});
+</script>
+</body>
+</html>

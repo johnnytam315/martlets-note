@@ -8,7 +8,7 @@ event drills down to the same information rendered as an **ISO 15022 MT564**
 corporate-action notification.
 
 - Live demo: **https://johnnytam315.github.io/martlets-note/**
-- Plain-language intro: `about.html`
+- Plain-language intro: `about.html` · Event-type coverage: `coverage.html`
 
 ## What this repository contains
 
