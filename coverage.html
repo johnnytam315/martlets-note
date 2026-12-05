@@ -82,8 +82,8 @@
 
   <h2>Coverage</h2>
   <div class="card">
-    <p class="dim">Corporate-action event types covered on this site, with the SWIFT event code
-    used for each and the window of announcements distilled per market.</p>
+    <p class="dim">Corporate-action event types covered on this site and the window of
+    announcements distilled per market.</p>
   </div>
   <div class="card" id="cov">loading coverage…</div>
 
@@ -118,12 +118,12 @@ Promise.all([
   const order=["DVCA","DVOP","DRIP","INTR","BONU","RHTS","SPLR","SPLF","DECR","BIDS","EXWA","SOFF","MEET","OMET","XMET","CMET"];
   const keys=[...byCode.keys()].sort((a,b)=>{const ia=order.indexOf(a),ib=order.indexOf(b);return (ia<0?99:ia)-(ib<0?99:ib);});
   const rows=keys.map(k=>{const e=byCode.get(k);
-    return `<tr><td>${e.name}</td><td class="dim">${e.code}</td><td class="num">${e.au||"—"}</td><td class="num">${e.nz||"—"}</td><td class="num">${e.hk||"—"}</td><td class="num dim">${e.first} → ${e.last}</td></tr>`;}).join("");
+    return `<tr><td>${e.name}</td><td class="dim">${e.code}</td><td class="num dim">${e.first} → ${e.last}</td></tr>`;}).join("");
   document.getElementById('cov').innerHTML =
     `<span class="dim">Corporate-action event types covered, consolidated across markets</span>
-     <table><thead><tr><th>Event type</th><th>SWIFT code</th><th>Australia (ASX)</th><th>New Zealand (NZX)</th><th>Hong Kong (HKEX)</th><th>Announced window</th></tr></thead>
+     <table><thead><tr><th>Event type</th><th>Event code</th><th>Announced window</th></tr></thead>
      <tbody>${rows}
-     <tr><td colspan="2"><b>All markets — total events</b></td><td class="num"><b>${au?au.total_events:0}</b></td><td class="num"><b>${nz?nz.total_events:0}</b></td><td class="num"><b>${hk?hk.total_events:0}</b></td><td></td></tr></tbody></table>`;
+     <tr><td colspan="2"><b>Total events (all markets)</b></td><td class="num"><b>${((au?au.total_events:0)+(nz?nz.total_events:0)+(hk?hk.total_events:0)).toLocaleString()}</b></td></tr></tbody></table>`;
 });
 </script>
 </body>
