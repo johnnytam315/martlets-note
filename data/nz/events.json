@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T02:25:48",
+ "generated_at": "2026-12-06T03:31:34",
  "market": "NZX",
  "note": "Academic experiment. Verify against the exchange original — used at your own risk. NZ showcase: Jun-Dec 2026 (coverage incomplete: six issuers' announcement lists are blocked by the exchange for automated fetching; their events may be missing). ISIN and company name for any NZX security are published by the exchange on its individual security page, e.g. https://www.nzx.com/companies/SML.",
  "events": [
@@ -3325,27 +3325,27 @@
    "ann_id": 484055,
    "ticker": "SKT",
    "isin": "NZSKTE0001S6",
-   "security_desc": "Ordinary Shares",
-   "entity_name": "Sky Network Television Limited",
-   "caev_code": "DVCA",
-   "display_name": "Distribution",
-   "event_kind": "ordinary",
+   "security_desc": null,
+   "entity_name": null,
+   "caev_code": "MEET",
+   "display_name": "Annual meeting",
+   "event_kind": "meeting",
    "estimated": 0,
-   "amount_per_security": "0.08800000",
-   "currency": "NZD",
-   "franked_pct": "28",
+   "amount_per_security": null,
+   "currency": null,
+   "franked_pct": null,
    "tax_rate": null,
    "drp": 0,
    "bsp": 0,
    "election_date": null,
-   "ex_date": "20261203",
-   "record_date": "20261204",
-   "pay_date": "20261218",
+   "ex_date": null,
+   "record_date": null,
+   "pay_date": null,
    "announced_date": "20261119",
    "status": "parsed",
    "update_of": null,
-   "supp_amount": "0.01552941",
-   "supp_currency": "NZD",
+   "supp_amount": null,
+   "supp_currency": null,
    "source_page": "https://www.nzx.com/announcements/484055",
    "asx_name": "Sky Network Television Limited",
    "security_name": "Sky Network Television Limited Ordinary Shares",
@@ -3354,14 +3354,14 @@
    "divi_freq": null,
    "pending_reason": null,
    "reviewed_at": null,
-   "summary_note": "imputed 28%; RWT per security 0.00611111; PIE excluded amount 0.00000000; NRWT applies for non-resident holders (holder-dependent; DTA may reduce)",
+   "summary_note": null,
    "meeting_date": "20261120",
    "ratio_new": null,
    "ratio_old": null,
    "sub_price": null,
    "sub_ccy": null,
-   "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "wht_pct": null,
+   "event_group": "Meeting"
   },
   {
    "ann_id": 483946,
@@ -21220,175 +21220,175 @@
    "isin": "NZABBDT044C9",
    "name": "ASB Bank Limited",
    "share_desc": "ABB 21/06/2027 5.524% ASB Bank Limited Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "ABB",
    "isin": "NZABBDG008C9",
    "name": "ASB Bank Limited",
    "share_desc": "ABB 19/11/2031 4.782% ASB Bank Limited Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "ABB",
    "isin": "NZABBDG007C1",
    "name": "ASB Bank Limited",
    "share_desc": "ABB 02/09/2030 4.1% ASB Bank Limited Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "AFC",
    "isin": "NZVIKE0002S1",
    "name": "AFC Group Holdings Limited",
    "share_desc": "AFC Group Holdings Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "AFI",
    "isin": "AU000000AFI5",
    "name": "Australian Foundation Investment Company Limited",
    "share_desc": "Australian Foundation Investment Company Limited Ord Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "AFT",
    "isin": "NZAFTE0001S4",
    "name": "AFT Pharmaceuticals Limited",
    "share_desc": "AFT Pharmaceuticals Ltd Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "AGG",
    "isin": "NZAGGE0006S8",
    "name": "Smart Global Aggregate Bond ETF",
    "share_desc": "Smart Global Aggregate Bond ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "AGL",
    "isin": "NZAWFE0001S8",
    "name": "Accordant Group Limited",
    "share_desc": "Accordant Group Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "AIA",
    "isin": "NZAIAD0290L4",
    "name": "Auckland International Airport Limited",
    "share_desc": "AIA 08/04/2031 4.04% Auckland International Airport Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "AIA",
    "isin": "NZAIAE0002S6",
    "name": "Auckland International Airport Limited",
    "share_desc": "Auckland International Airport Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "AIA",
    "isin": "NZAIAD0270L6",
    "name": "Auckland International Airport Limited",
    "share_desc": "AIA 2/11/2029 6.22% Auckland International Airport Limited Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "AIA",
    "isin": "NZAIAD0280L5",
    "name": "Auckland International Airport Limited",
    "share_desc": "AIA 15/11/2030 5.45% Auckland International Airport Limited Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "AIA",
    "isin": "NZAIAD0300L1",
    "name": "Auckland International Airport Limited",
    "share_desc": "AIA 17/11/2031 4.74% Auckland International Airport Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "AIA",
    "isin": "NZAIAD0250L8",
    "name": "Auckland International Airport Limited",
    "share_desc": "AIA 09/05/2028 5.67% Auckland International Airport Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "AIA",
    "isin": "NZAIAD0260L7",
    "name": "Auckland International Airport Limited",
    "share_desc": "AIA 17/11/2028 5.29% Auckland International Airport Limited Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "AIR",
    "isin": "NZAIRD0030L8",
    "name": "Air New Zealand Limited (NS)",
    "share_desc": "AIR 27/04/2028 6.61% Air New Zealand Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "AIR",
    "isin": "NZAIRE0001S2",
    "name": "Air New Zealand Limited (NS)",
    "share_desc": "Air New Zealand Limited (NS) Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "AKC",
    "isin": "NZAKCDT595C8",
    "name": "Auckland Council",
    "share_desc": "AKC 27/09/2028 5.734% Auckland Council Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "AKC",
    "isin": "NZAKCDT520C6",
    "name": "Auckland Council",
    "share_desc": "AKC 28/09/2050 2.95% Auckland Council Green Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "AKC",
    "isin": "NZAKCDT547C9",
    "name": "Auckland Council",
    "share_desc": "AKC 20/10/2027 2.411% Auckland Council Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "ALF",
    "isin": "NZALFE0001S1",
    "name": "Allied Farmers Limited (NS)",
    "share_desc": "Allied Farmers Limited (NS) Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "ANB",
    "isin": "NZANBDT025C4",
    "name": "ANZ Bank New Zealand Limited",
    "share_desc": "ANB 16/02/2028 5.22% ANZ Bank New Zealand Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "ANB",
    "isin": "NZANBEP002C6",
    "name": "ANZ Bank New Zealand Limited",
    "share_desc": "ANB 00/00/00 7.60% ANZ Bank New Zealand Limited Preference Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "ANB",
    "isin": "NZANBDT026C2",
    "name": "ANZ Bank New Zealand Limited",
    "share_desc": "ANB 20/02/2030 4.63% ANZ Bank New Zealand Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "ANB",
    "isin": "NZANBDP001C9",
    "name": "ANZ Bank New Zealand Limited",
    "share_desc": "ANB 00/00/00 6.95% ANZ Bank New Zealand Limited Preference Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "ANB170",
@@ -21402,1932 +21402,1925 @@
    "isin": "AU000000ANZ3",
    "name": "ANZ Group Holdings Limited",
    "share_desc": "ANZ Group Holdings Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "AOF",
    "isin": "NZWDTE0002S1",
    "name": "AoFrio Limited",
    "share_desc": "AoFrio Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "APA",
    "isin": "NZAPAE0002S1",
    "name": "Smart Asia Pacific ETF",
    "share_desc": "Smart Asia Pacific ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "APL",
    "isin": "NZNAPE0007S3",
    "name": "Asset Plus Limited",
    "share_desc": "Asset Plus Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "ARB",
    "isin": "NZRBCE0001S3",
    "name": "ArborGen Holdings Limited",
    "share_desc": "ArborGen Holdings Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "ARG",
    "isin": "NZARGE0010S7",
    "name": "Argosy Property Limited",
    "share_desc": "Argosy Property Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "ARG",
    "isin": "NZARGDT003C2",
    "name": "Argosy Property Limited",
    "share_desc": "ARG 27/10/2027 2.20% Argosy Property Limited Green Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "ARV",
    "isin": "NZARVDT001C7",
    "name": "Arvida Group Limited",
    "share_desc": "ARV 22/02/2028 2.87% ARV Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "ASD",
    "isin": "NZASDE0001S1",
    "name": "Smart Australian Dividend ETF",
    "share_desc": "Smart Australian Dividend ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "ASF",
    "isin": "NZASFE0001S6",
    "name": "Smart Australian Financials ETF",
    "share_desc": "Smart Australian Financials ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "ASP",
    "isin": "NZASPE0001S5",
    "name": "Smart Australian Property ETF",
    "share_desc": "Smart Australian Property ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "ASR",
    "isin": "NZASRE0001S1",
    "name": "Smart Australian Resources ETF",
    "share_desc": "Smart Australian Resources ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "ATM",
    "isin": "NZATME0002S8",
    "name": "The a2 Milk Company Limited",
    "share_desc": "The a2 Milk Company Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "AUE",
    "isin": "NZAUEE0001S5",
    "name": "Smart Australian ESG ETF",
    "share_desc": "Smart Australian ESG ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "AUS",
    "isin": "NZAUSE0009S8",
    "name": "Smart Australian Top 200 ETF",
    "share_desc": "Smart Australian Top 200 ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "BAI",
    "isin": "NZECHE0001S8",
    "name": "Being AI Limited",
    "share_desc": "Being AI Limited",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "BFG",
    "isin": "NZBFWE0001S6",
    "name": "Burger Fuel Group Limited",
    "share_desc": "Burger Fuel Group Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "BGH",
    "isin": "NZNZFE0001S4",
    "name": "BG Holdings Group Limited",
    "share_desc": "BG Holdings Group Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "BGP",
    "isin": "NZBGRE0001S4",
    "name": "Briscoe Group Limited",
    "share_desc": "Briscoe Group Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "BIF",
    "isin": "NZBIFE0004S9",
    "name": "Booster Innovation Fund",
    "share_desc": "Booster Innovation Fund Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "BIT",
    "isin": "GB00BN4NDR39",
    "name": "The Bankers Investment Trust Plc",
    "share_desc": "The Bankers Investment Trust Plc Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "BLT",
    "isin": "NZBLTE0002S8",
    "name": "Blis Technologies Limited",
    "share_desc": "Blis Technologies Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "BNZ",
    "isin": "NZBNZDT406C7",
    "name": "Bank of New Zealand",
    "share_desc": "BNZ 19/11/2029 4.889% Bank of New Zealand Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "BNZ",
    "isin": "NZBNZDT409C1",
    "name": "Bank of New Zealand",
    "share_desc": "BNZ 18/09/2031 4.844% Bank of New Zealand Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "BNZ",
    "isin": "NZBNZDT401C8",
    "name": "Bank of New Zealand",
    "share_desc": "BNZ 07/06/2027 4.985% Bank of New Zealand Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "BNZ",
    "isin": "NZBNZEP002C7",
    "name": "Bank of New Zealand",
    "share_desc": "BNZ 00/00/00 7.28% Bank of New Zealand Preference Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "BNZ",
    "isin": "NZBNZDT403C4",
    "name": "Bank of New Zealand",
    "share_desc": "BNZ 1/09/2028 5.872% Bank of New Zealand Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "BNZ",
    "isin": "NZBNZDT407C5",
    "name": "Bank of New Zealand",
    "share_desc": "BNZ 28/01/2031 4.354% Bank of New Zealand Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "BNZ",
    "isin": "NZBNZDT402C6",
    "name": "Bank of New Zealand",
    "share_desc": "BNZ 25/05/2028 5.536% Bank of New Zealand Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "BNZ",
    "isin": "NZBNZEP001C9",
    "name": "Bank of New Zealand",
    "share_desc": "BNZ 00/00/00 7.30% Bank of New Zealand Preference Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "BOT",
    "isin": "NZBOTE0008S9",
    "name": "Smart Automation and Robotics ETF",
    "share_desc": "Smart Automation and Robotics ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "BPG",
    "isin": "NZBPGE0004S2",
    "name": "Black Pearl Group Limited",
    "share_desc": "Black Pearl Group Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "BRM",
    "isin": "NZBRME0001S2",
    "name": "Barramundi Limited",
    "share_desc": "Barramundi Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "BRW",
    "isin": "NZCAVE0001S7",
    "name": "Bremworth Limited",
    "share_desc": "Bremworth Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "BTC",
    "isin": "NZBTCE0001S9",
    "name": "Smart Bitcoin ETF",
    "share_desc": "Smart Bitcoin ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "CCC",
    "isin": "NZCFGE0001S7",
    "name": "Cooks Coffee Company Limited",
    "share_desc": "Cooks Coffee Company Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "CCH",
    "isin": "NZCCHDT901C1",
    "name": "Christchurch City Holdings Limited",
    "share_desc": "CCH 06/04/2028 5.043% Christchurch City Holdings Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "CDI",
    "isin": "NZKGLE0001S8",
    "name": "CDL Investments New Zealand Limited",
    "share_desc": "CDL Investments New Zealand Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "CEN",
    "isin": "NZCENE0001S6",
    "name": "Contact Energy Limited",
    "share_desc": "Contact Energy Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "CEN",
    "isin": "NZCEND0090L6",
    "name": "Contact Energy Limited",
    "share_desc": "CEN 03/10/2054 5.67% Contact Energy Limited Green Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "CEN",
    "isin": "NZCEND0070L8",
    "name": "Contact Energy Limited",
    "share_desc": "CEN 11/04/2028 5.82% Contact Energy Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "CEN",
    "isin": "NZCEND0080L7",
    "name": "Contact Energy Limited",
    "share_desc": "CEN 06/04/2029 5.62% Contact Energy Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "CEN",
    "isin": "NZCEND0100L3",
    "name": "Contact Energy Limited",
    "share_desc": "CEN 19/05/2057 5.80% Contact Energy Limited Green Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "CHC",
    "isin": "NZCHCDT005C1",
    "name": "Christchurch International Airport Limited (CIAL)",
    "share_desc": "CHC 19/05/2028 5.18% Christchurch International Airport Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "CHC",
    "isin": "NZCHCDT006C9",
    "name": "Christchurch International Airport Limited (CIAL)",
    "share_desc": "CHC 15/04/2031 5.44% Christchurch International Airport Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "CHI",
    "isin": "NZCHIDT003C0",
    "name": "Channel Infrastructure NZ Limited",
    "share_desc": "CHI 14/11/2029 6.75% Channel Infrastructure NZ Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "CHI",
    "isin": "NZCHIDT002C2",
    "name": "Channel Infrastructure NZ Limited",
    "share_desc": "CHI 20/05/2027 5.80% Channel Infrastructure NZ Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "CHI",
    "isin": "NZNZRE0001S9",
    "name": "Channel Infrastructure NZ Limited",
    "share_desc": "Channel Infrastructure NZ Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "CMO",
    "isin": "NZCMOE0001S7",
    "name": "The Colonial Motor Company Limited",
    "share_desc": "The Colonial Motor Company Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "CNU",
    "isin": "NZCNUDT004C4",
    "name": "Chorus Limited",
    "share_desc": "CNU 02/12/2027 1.98% Chorus Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "CNU",
    "isin": "NZCNUDT007C7",
    "name": "Chorus Limited",
    "share_desc": "CNU 06/06/2056 5.90% Chorus Limited Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "CNU",
    "isin": "NZCNUDT003C6",
    "name": "Chorus Limited",
    "share_desc": "CNU 06/12/2028 6.38% Chorus Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "CNU",
    "isin": "NZCNUDT005C1",
    "name": "Chorus Limited",
    "share_desc": "CNU 02/12/2030 2.51% Chorus Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "CNU",
    "isin": "NZCNUE0001S2",
    "name": "Chorus Limited",
    "share_desc": "Chorus Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "CO2",
    "isin": "NZCO2E0005S7",
    "name": "Carbon Fund",
    "share_desc": "Carbon Fund Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "CRP",
    "isin": "CA1621631094",
    "name": "Chatham Rock Phosphate Limited",
    "share_desc": "Chatham Rock Phosphate Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "CVT",
    "isin": "NZCVTE0001S7",
    "name": "Comvita Limited",
    "share_desc": "Comvita Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "DGL",
    "isin": "NZDGLE0001S3",
    "name": "Delegat Group Limited",
    "share_desc": "Delegat Group Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "DIV",
    "isin": "NZDIVE0001S8",
    "name": "Smart NZ Dividend ETF",
    "share_desc": "Smart NZ Dividend ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "DOW",
    "isin": "AU000000DOW2",
    "name": "Downer EDI Limited",
    "share_desc": "Downer EDI Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "EBO",
    "isin": "NZEBOE0001S6",
    "name": "Ebos Group Limited",
    "share_desc": "Ebos Group Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "EMF",
    "isin": "NZEMFE0001S1",
    "name": "Smart Emerging Markets ETF",
    "share_desc": "Smart Emerging Markets ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "EMG",
    "isin": "NZEMGE0007S6",
    "name": "Smart Emerging Markets ESG ETF",
    "share_desc": "Smart Emerging Markets ESG ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "ENS",
    "isin": "NZENSE0001S2",
    "name": "Enprise Group Limited",
    "share_desc": "Enprise Group Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "ERD",
    "isin": "NZERDE0001S5",
    "name": "EROAD Limited",
    "share_desc": "EROAD Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "ESG",
    "isin": "NZESGE0008S1",
    "name": "Smart Global ESG ETF",
    "share_desc": "Smart Global ESG ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "EUF",
    "isin": "NZEUFE0001S4",
    "name": "Smart Europe ETF",
    "share_desc": "Smart Europe ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "EUG",
    "isin": "NZEUGE0007S9",
    "name": "Smart Europe ESG ETF",
    "share_desc": "Smart Europe ESG ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "FBI",
    "isin": "NZFBIDA021C6",
    "name": "Fletcher Building Industries Limited",
    "share_desc": "FBI 15/03/2027 4.75% Fletcher Building Industries Limited Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "FBI",
    "isin": "NZFBIDA022C4",
    "name": "Fletcher Building Industries Limited",
    "share_desc": "FBI 15/03/2028 6.5% Fletcher Building Industries Limited Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "FBI",
    "isin": "NZFBIDA023C2",
    "name": "Fletcher Building Industries Limited",
    "share_desc": "FBI 15/03/2029 6.89% Fletcher Building Industries Limited Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "FBU",
    "isin": "NZFBUE0001S0",
    "name": "Fletcher Building Limited",
    "share_desc": "Fletcher Building Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "FCG",
    "isin": "NZFCGDG006C2",
    "name": "Fonterra Co-operative Group Limited (NS)",
    "share_desc": "FCG 08/11/2029 4.60% Fonterra Co-operative Group Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "FCG",
    "isin": "NZFCGE0001S7",
    "name": "Fonterra Co-operative Group Limited (NS)",
    "share_desc": "Fonterra Co-operative Group Limited (NS) Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "FCT",
    "isin": "GB00BS88V647",
    "name": "F&C Investment Trust PLC",
    "share_desc": "F&C Investment Trust Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "FNZ",
    "isin": "NZFNZE0002S2",
    "name": "Smart NZ Top 50 ETF",
    "share_desc": "Smart NZ Top 50 ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "FPH",
    "isin": "NZFAPE0001S2",
    "name": "Fisher & Paykel Healthcare Corporation Limited",
    "share_desc": "Fisher & Paykel Healthcare Corporation Limited Ord Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "FRW",
    "isin": "NZFREE0001S0",
    "name": "Freightways Group Limited",
    "share_desc": "Freightways Group Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "FSF",
    "isin": "NZFSFE0001S5",
    "name": "Fonterra Shareholders' Fund (NS)",
    "share_desc": "Fonterra Shareholders' Fund Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "FWL",
    "isin": "NZGRME0001S1",
    "name": "Foley Wines Limited",
    "share_desc": "Foley Wines Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "GBF",
    "isin": "NZGBFE0001S9",
    "name": "Smart Global Bond ETF",
    "share_desc": "Smart Global Bond ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "GEN",
    "isin": "NZMYKE0001S9",
    "name": "General Capital Limited",
    "share_desc": "General Capital Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "GGB",
    "isin": "NZGGBE0001S7",
    "name": "Smart Global Government Bond ETF",
    "share_desc": "Smart Global Government Bond ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "GLD",
    "isin": "NZGLDE0001S3",
    "name": "Smart Gold ETF",
    "share_desc": "Smart Gold ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "GMB",
    "isin": "NZGMBDT009C3",
    "name": "GNZ Bond Issuer Limited",
    "share_desc": "GMB 14/4/2027 4.74% GNZ Bond Issuer Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "GNE",
    "isin": "NZGNEE0001S7",
    "name": "Genesis Energy Limited (NS)",
    "share_desc": "Genesis Energy Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "GNE",
    "isin": "NZGNEDG006C0",
    "name": "Genesis Energy Limited (NS)",
    "share_desc": "GNE 14/03/2028 4.17% Genesis Energy Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "GNE",
    "isin": "NZGNEDG007C8",
    "name": "Genesis Energy Limited (NS)",
    "share_desc": "GNE 09/06/2052 5.66% Genesis Energy Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "GNE",
    "isin": "NZGNEDG008C6",
    "name": "Genesis Energy Limited (NS)",
    "share_desc": "GNE  10/07/2053 6.50% Genesis Energy Limited (NS) Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "GNZ",
    "isin": "NZCPTE0001S9",
    "name": "Goodman NZ Ltd & Goodman Property Services Ltd (NS)",
    "share_desc": "Goodman NZ Ltd & Goodman Property Services Ltd (NS) Stapled Security",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "GPR",
    "isin": "NZGPRE0001S4",
    "name": "Smart Global Property ETF",
    "share_desc": "Smart Global Property ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "GTK",
    "isin": "NZGTKE0002S9",
    "name": "Gentrack Group Limited",
    "share_desc": "Gentrack Group Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "GXH",
    "isin": "NZBDOE0001S8",
    "name": "Green Cross Health Limited",
    "share_desc": "Green Cross Health Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "HBL",
    "isin": "NZHBLD01T2L8",
    "name": "Heartland Bank Limited",
    "share_desc": "HBL 28/04/2033 7.51% Heartland Bank Limited Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "HFL",
    "isin": "JE00B1GXH751",
    "name": "Henderson Far East Income Limited",
    "share_desc": "Henderson Far East Income Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "HGH",
    "isin": "NZHGHE0007S9",
    "name": "Heartland Group Holdings Limited",
    "share_desc": "Heartland Group Holdings Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "HLG",
    "isin": "NZHLGE0001S4",
    "name": "Hallenstein Glasson Holdings Limited",
    "share_desc": "Hallenstein Glasson Holdings Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "HNZ",
    "isin": "NZHNZD0628L7",
    "name": "Housing New Zealand Limited",
    "share_desc": "HNZ 18/10/2028 3.42% Housing New Zealand Limited Wholesale Debt",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "HNZ",
    "isin": "NZHNZD0230L2",
    "name": "Housing New Zealand Limited",
    "share_desc": "HNZ 24/04/2030 2.183% Housing New Zealand Limited Wholesale Debt",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "HNZ",
    "isin": "NZHNZD0940L6",
    "name": "Housing New Zealand Limited",
    "share_desc": "HNZ 20/09/2040 2.50% Housing New Zealand Limited Wholesale Debt",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "HNZ",
    "isin": "NZHNZD0935L6",
    "name": "Housing New Zealand Limited",
    "share_desc": "HNZ 10/09/2035 1.534% Housing New Zealand Limited Wholesale Debt",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "HNZ",
    "isin": "NZHNZD0008L2",
    "name": "Housing New Zealand Limited",
    "share_desc": "HNZ 15/10/2027 4.422% Housing New Zealand Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "IAG",
    "isin": "NZIAGDT004C1",
    "name": "Insurance Australia Group Limited",
    "share_desc": "IAG 15/06/2038 5.32% Insurance Australia Group Limited Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "IFT",
    "isin": "NZIFTE0003S3",
    "name": "Infratil Limited",
    "share_desc": "Infratil Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "IFT",
    "isin": "NZIFTD0270L5",
    "name": "Infratil Limited",
    "share_desc": "IFT 15/12/2028 6.78% Infratil Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "IFT",
    "isin": "NZIFTD0330L7",
    "name": "Infratil Limited",
    "share_desc": "IFT 31/07/2029 6.90% Infratil Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "IFT",
    "isin": "NZIFTD0020S9",
    "name": "Infratil Limited",
    "share_desc": "IFT 00/00/00 5.06% Infratil Limited Infrastructure Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "IFT",
    "isin": "NZIFTD0320L8",
    "name": "Infratil Limited",
    "share_desc": "IFT 15/06/2030 5.61% Infratil Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "IFT",
    "isin": "NZIFTD0360L4",
    "name": "Infratil Limited",
    "share_desc": "IFT 13/12/2030 6.00% Infratil Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "IFT",
    "isin": "NZIFTD0290L3",
    "name": "Infratil Limited",
    "share_desc": "IFT 15/12/2029 5.20% Infratil Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "IFT",
    "isin": "NZIFTD0380L2",
    "name": "Infratil Limited",
    "share_desc": "IFT 15/06/2057 5.50% Infratil Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "IFT",
    "isin": "NZIFTD0280L4",
    "name": "Infratil Limited",
    "share_desc": "IFT 15/12/2026 3.35% Infratil Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "IFT",
    "isin": "NZIFTD0310L9",
    "name": "Infratil Limited",
    "share_desc": "IFT 15/12/2027 3.60% Infratil Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "IFT",
    "isin": "NZIFTD0350L5",
    "name": "Infratil Limited",
    "share_desc": "IFT 17/12/2031 7.06% Infratil Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "IFT",
    "isin": "NZIFTD0340L6",
    "name": "Infratil Limited",
    "share_desc": "IFT 15/03/2031 7.08% Infratil Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "IFT",
    "isin": "NZIFTD0370L3",
    "name": "Infratil Limited",
    "share_desc": "IFT370 16/06/2032 6.16% Infratil Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "IKE",
    "isin": "NZIKEE0001S9",
    "name": "ikeGPS Group Limited",
    "share_desc": "ikeGPS Group Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "INF",
    "isin": "NZINFE0008S5",
    "name": "Smart Global Infrastructure ETF",
    "share_desc": "Smart Global Infrastructure ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "IPL",
    "isin": "NZIPLDG001C8",
    "name": "Investore Property Limited (NS)",
    "share_desc": "IPL 26/09/2029 6.25% Investore Property Limited Convertible Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "IPL",
    "isin": "NZIPLE0001S3",
    "name": "Investore Property Limited (NS)",
    "share_desc": "Investore Property Limited (NS) Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "IPL",
    "isin": "NZIPLDT002C1",
    "name": "Investore Property Limited (NS)",
    "share_desc": "IPL 31/08/2027 2.40% Investore Property Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "IPL",
    "isin": "NZIPLDT003C9",
    "name": "Investore Property Limited (NS)",
    "share_desc": "IPL 25/02/2027 4.00% Investore Property Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "IPR",
    "isin": "NZLATE0001S2",
    "name": "Iperion Limited",
    "share_desc": "Iperion Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "JPN",
    "isin": "NZJPNE0009S0",
    "name": "Smart Japan ESG ETF",
    "share_desc": "Smart Japan ESG ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "KFL",
    "isin": "NZKFLE0001S0",
    "name": "Kingfish Limited",
    "share_desc": "Kingfish Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "KMD",
    "isin": "NZKMDE0007S0",
    "name": "KMD Brands Limited",
    "share_desc": "KMD Brands Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "KPG",
    "isin": "NZKPGD0080L0",
    "name": "Kiwi Property Group Limited",
    "share_desc": "KPG 02/11/2033 5.62% Kiwi Property Group Limited Green Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "KPG",
    "isin": "NZKPGD0050L3",
    "name": "Kiwi Property Group Limited",
    "share_desc": "KPG 19/07/2028 2.85% Kiwi Property Group Limited  Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "KPG",
    "isin": "NZKPGD0070L1",
    "name": "Kiwi Property Group Limited",
    "share_desc": "KPG 19/06/2030 5.35% Kiwi Property Group Limited Green Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "KPG",
    "isin": "NZKPGE0001S9",
    "name": "Kiwi Property Group Limited",
    "share_desc": "Kiwi Property Group Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "KPG",
    "isin": "NZKPGD0060L2",
    "name": "Kiwi Property Group Limited",
    "share_desc": "KPG 27/09/2029 6.24% Kiwi Property Group Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "KWB",
    "isin": "NZKIWD0002S1",
    "name": "Kiwibank Limited",
    "share_desc": "KWB 00/00/00 7.38% Kiwibank Limited Preference Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "KWB",
    "isin": "NZKIWD01T2L3",
    "name": "Kiwibank Limited",
    "share_desc": "KWB 12/05/2033 6.4% Kiwibank Limited Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "KWB",
    "isin": "NZKWBD02T2L9",
    "name": "Kiwibank Limited",
    "share_desc": "KWB 12/03/2036 4.93% Kiwibank Limited Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "LGF",
    "isin": "NZLGFDT019C9",
    "name": "New Zealand Local Government Funding Agency Limited",
    "share_desc": "LGF 15/05/2035 3.00% NZ Local Government Funding Agency Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "LGF",
    "isin": "NZLGFDT016C5",
    "name": "New Zealand Local Government Funding Agency Limited",
    "share_desc": "LGF 15/04/2037 2.00% NZ Local Government Funding Agency Limited",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "LGF",
    "isin": "NZLGFDT018C1",
    "name": "New Zealand Local Government Funding Agency Limited",
    "share_desc": "LGF 15/05/2028 2.25% NZ Local Government Funding Agency Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "LGF",
    "isin": "NZLGFDT021C5",
    "name": "New Zealand Local Government Funding Agency Limited",
    "share_desc": "LGF 14/05/2032 4.50% NZ Local Government Funding Agency Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "LGF",
    "isin": "NZLGFDT007C4",
    "name": "New Zealand Local Government Funding Agency Limited",
    "share_desc": "LGF 15/04/2027 4.50% - NZ Local Govt Funding Agency Ltd",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "LGF",
    "isin": "NZLGFDT017C3",
    "name": "New Zealand Local Government Funding Agency Limited",
    "share_desc": "LGF 15/05/2031 2.25% NZ Local Government Funding Agency Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "LGF",
    "isin": "NZLGFDT020C7",
    "name": "New Zealand Local Government Funding Agency Limited",
    "share_desc": "LGF 15/05/2030 4.5% NZ Local Government Funding Agency Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "LGF",
    "isin": "NZLGFDT022C3",
    "name": "New Zealand Local Government Funding Agency Limited",
    "share_desc": "LGF 15/05/2034 4.75% NZ Local Government Funding Agency Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "LGF",
    "isin": "NZLGFDT009C0",
    "name": "New Zealand Local Government Funding Agency Limited",
    "share_desc": "LGF 14/04/2033 3.50% Local Govt Funding Agency Ltd",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "LGF",
    "isin": "NZLGFDT012C4",
    "name": "New Zealand Local Government Funding Agency Limited",
    "share_desc": "LGF 20/04/2029 1.50%  Local Govt Funding Agency Ltd",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "LIC",
    "isin": "NZLICE0001S1",
    "name": "Livestock Improvement Corporation Limited (NS)",
    "share_desc": "Livestock Improvement Corporation Ltd (NS) Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "LIV",
    "isin": "NZLIVE0008S6",
    "name": "Smart Healthcare Innovation ETF",
    "share_desc": "Smart Healthcare Innovation ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "LOC",
    "isin": "NZLOCE0001S9",
    "name": "Locate Technologies Limited",
    "share_desc": "Locate Technologies Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "LOD",
    "isin": "NZLODE0003S3",
    "name": "Lodestone Energy Limited",
    "share_desc": "Lodestone Energy Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MCK",
    "isin": "NZMCKE0004S9",
    "name": "Millennium & Copthorne Hotels New Zealand Limited",
    "share_desc": "Millennium & Copthorne Hotels NZ Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MCK",
    "isin": "NZMCKE0005S6",
    "name": "Millennium & Copthorne Hotels New Zealand Limited",
    "share_desc": "Millennium & Copthorne Hotels NZ Limited Pref Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MCY",
    "isin": "NZMCYDG003C8",
    "name": "Mercury NZ Limited (NS)",
    "share_desc": "MCY 14/09/2027 1.56% Mercury NZ Limited Green Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MCY",
    "isin": "NZMCYDG007C9",
    "name": "Mercury NZ Limited (NS)",
    "share_desc": "MCY 11/07/2054 6.42% Mercury NZ Limited (NS) Capital Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MCY",
    "isin": "NZMRPE0001S2",
    "name": "Mercury NZ Limited (NS)",
    "share_desc": "Mercury NZ Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MCY",
    "isin": "NZMCYDG008C7",
    "name": "Mercury NZ Limited (NS)",
    "share_desc": "MCY 01/04/2033 5.17%  Mercury NZ Limited Green Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MCY",
    "isin": "NZMCYDG005C3",
    "name": "Mercury NZ Limited (NS)",
    "share_desc": "MCY 13/05/2052 5.73% Mercury NZ Limited (NS) Capital Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MCY",
    "isin": "NZMCYDG006C1",
    "name": "Mercury NZ Limited (NS)",
    "share_desc": "MCY 19/06/2028 5.64% Mercury NZ Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MDZ",
    "isin": "NZMDZE0002S9",
    "name": "Smart NZ Mid Cap ETF",
    "share_desc": "Smart NZ Mid Cap ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MEE",
    "isin": "NZRLVE0001S2",
    "name": "Me Today Limited",
    "share_desc": "Me Today Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MEE",
    "isin": "NZMEEE0005S5",
    "name": "Me Today Limited",
    "share_desc": "Me Today Limited 29/10/2027 $0.06 Warrants",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MEL",
    "isin": "NZMELE0002S7",
    "name": "Meridian Energy Limited (NS)",
    "share_desc": "Meridian Energy Limited (NS) Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MEL",
    "isin": "NZMELDT096C0",
    "name": "Meridian Energy Limited (NS)",
    "share_desc": "MEL 20/09/2028 5.91% Meridian Energy Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MEL",
    "isin": "NZMELDT105C9",
    "name": "Meridian Energy Limited (NS)",
    "share_desc": "MEL 21/03/2030 5.40% Meridan Energy Limited Green Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MEL",
    "isin": "NZMELDT122C4",
    "name": "Meridian Energy Limited (NS)",
    "share_desc": "MEL 11/03/2032 4.55% Meridian Energy Limited Green Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MET",
    "isin": "NZMETDT002C0",
    "name": "Metlifecare Limited",
    "share_desc": "MET 30/09/2032 6.27% Metlifecare Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MEX",
    "isin": "AU0000439838",
    "name": "Minerals Exploration Limited",
    "share_desc": "Minerals Exploration Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MFB",
    "isin": "NZMFBE0004S1",
    "name": "My Food Bag Group Limited",
    "share_desc": "My Food Bag Group Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MFT",
    "isin": "NZMFTE0001S9",
    "name": "Mainfreight Limited",
    "share_desc": "Mainfreight Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MHJ",
    "isin": "AU000000MHJ4",
    "name": "Michael Hill International Limited",
    "share_desc": "Michael Hill International Ltd Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MKR",
    "isin": "AU0000090292",
    "name": "Manuka Resources Limited",
    "share_desc": "Manuka Resources Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MLN",
    "isin": "NZMLNE0001S0",
    "name": "Marlin Global Limited",
    "share_desc": "Marlin Global Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MLN",
    "isin": "NZMLNE0013S5",
    "name": "Marlin Global Limited",
    "share_desc": "Marlin Global Limited 23/04/2027 $0.87 Warrants",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MOV",
    "isin": "NZMOWE0001S5",
    "name": "Move Logistics Group Limited",
    "share_desc": "Move Logistics Group Ltd Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MPG",
    "isin": "NZMPGE0001S5",
    "name": "Metro Performance Glass Limited",
    "share_desc": "Metro Performance Glass Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MTF",
    "isin": "NZMTFD0003S7",
    "name": "Motor Trade Finance Limited",
    "share_desc": "MTF 00/00/00 6.15% Motor Trade Finance Preference Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "MZY",
    "isin": "NZMZYE0002S5",
    "name": "Smart Australian Mid Cap ETF",
    "share_desc": "Smart Australian Mid Cap ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "NFF",
    "isin": "NZFCND0004S9",
    "name": "Nufarm Finance (NZ) Limited",
    "share_desc": "NFF 00/00/00 9.0666% Nufarm Finance NZ Ltd Perpetual Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "NGB",
    "isin": "NZNGBE0008S8",
    "name": "Smart S&P/NZX NZ Government Bond ETF",
    "share_desc": "Smart S&P/NZX NZ Government Bond ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "NPF",
    "isin": "NZNPFE0001S5",
    "name": "Smart NZ Property ETF",
    "share_desc": "Smart NZ Property ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "NPH",
    "isin": "NZNPHE0005S2",
    "name": "Napier Port Holdings Limited",
    "share_desc": "Napier Port Holdings Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "NPH",
    "isin": "NZNPHD0010L9",
    "name": "Napier Port Holdings Limited",
    "share_desc": "NPH 23/03/2028 5.52% Napier Port Holdings Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "NTL",
    "isin": "NZHERE0001S6",
    "name": "New Talisman Gold Mines Limited",
    "share_desc": "New Talisman Gold Mines Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "NZB",
    "isin": "NZNZBE0001S3",
    "name": "Smart NZ Bond ETF",
    "share_desc": "Smart NZ Bond ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "NZC",
    "isin": "NZNZCE0001S1",
    "name": "Smart NZ Cash ETF",
    "share_desc": "Smart NZ Cash ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "NZG",
    "isin": "NZNZGE0009S5",
    "name": "Smart S&P/NZX 50 ETF",
    "share_desc": "Smart S&P/NZX 50 ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "NZK",
    "isin": "NZNZKE0003S0",
    "name": "New Zealand King Salmon Investments Limited",
    "share_desc": "NZ King Salmon Investments Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "NZL",
    "isin": "NZNZLE0005S3",
    "name": "New Zealand Rural Land Company Limited (NS)",
    "share_desc": "New Zealand Rural Land Company Limited 30/11/2027 $1.20 Warrants",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "NZL",
    "isin": "NZNZLE0001S2",
    "name": "New Zealand Rural Land Company Limited (NS)",
    "share_desc": "New Zealand Rural Land Company Limited (NS) Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "NZM",
    "isin": "NZNZME0001S0",
    "name": "NZME Limited",
    "share_desc": "NZME Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "NZT",
    "isin": "NZNZTE0001S5",
    "name": "Smart S&P/NZX 20 ETF",
    "share_desc": "Smart S&P/NZX 20 ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "NZX",
    "isin": "NZNZXD0020L4",
    "name": "NZX Limited",
    "share_desc": "NZX 20/06/2033 6.8% NZX Limited Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "NZX",
    "isin": "NZNZXE0001S7",
    "name": "NZX Limited",
    "share_desc": "NZX Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "OCA",
    "isin": "NZOCADT003C9",
    "name": "Oceania Healthcare Limited",
    "share_desc": "OCA 1/07/2032 5.55% Oceania Healthcare Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "OCA",
    "isin": "NZOCAE0002S0",
    "name": "Oceania Healthcare Limited",
    "share_desc": "Oceania Healthcare Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "OCA",
    "isin": "NZOCADT002C1",
    "name": "Oceania Healthcare Limited",
    "share_desc": "OCA 13/09/2028 3.3% Oceania Healthcare Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "OCA",
    "isin": "NZOCADT001C3",
    "name": "Oceania Healthcare Limited",
    "share_desc": "OCA 19/10/2027 2.30% Oceania Healthcare Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "OZY",
    "isin": "NZOZYE0002S1",
    "name": "Smart Australian Top 20 ETF",
    "share_desc": "Smart Australian Top 20 ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "PCT",
    "isin": "NZAPTE0001S3",
    "name": "Precinct Properties NZ & Precinct Properties Investments Ltd",
    "share_desc": "Precinct Prop NZ Ltd & Invest Ltd Stapled Security (NS)",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "PCT",
    "isin": "NZPCTDT003C7",
    "name": "Precinct Properties NZ & Precinct Properties Investments Ltd",
    "share_desc": "PCT 28/05/2027 2.85% Precinct Properties New Zealand Ltd Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "PCT",
    "isin": "NZPCTDT004C5",
    "name": "Precinct Properties NZ & Precinct Properties Investments Ltd",
    "share_desc": "PCT 09/05/2028 5.25% Precinct Properties New Zealand Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "PCT",
    "isin": "NZPCTDG003C2",
    "name": "Precinct Properties NZ & Precinct Properties Investments Ltd",
    "share_desc": "PCT 21/09/2027 7.53% Convertible Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "PEB",
    "isin": "NZPEBE0002S1",
    "name": "Pacific Edge Limited",
    "share_desc": "Pacific Edge Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "PFI",
    "isin": "NZPFIDT030C0",
    "name": "Property for Industry Limited",
    "share_desc": "PFI 13/09/2030 5.43% Property for Industry Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "PFI",
    "isin": "NZPFIE0001S5",
    "name": "Property for Industry Limited",
    "share_desc": "Property For Industry Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "PFI",
    "isin": "NZPFIDT040C9",
    "name": "Property for Industry Limited",
    "share_desc": "PFI 13/10/2032 5.35% Property for Industry Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "PGW",
    "isin": "NZREIE0001S4",
    "name": "PGG Wrightson Limited",
    "share_desc": "PGG Wrightson Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "PHL",
    "isin": "NZPRPE0001S5",
    "name": "Promisia Healthcare Limited",
    "share_desc": "Promisia Healthcare Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "PHL",
    "isin": "NZPHLE0002S3",
    "name": "Promisia Healthcare Limited",
    "share_desc": "Promisia Healthcare Limited 24/03/2027 $0.50 Warrants",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "PLP",
    "isin": "NZPLPE0007S5",
    "name": "Private Land and Property Fund",
    "share_desc": "Private Land and Property Fund Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "POT",
    "isin": "NZPOTE0003S0",
    "name": "Port of Tauranga Limited",
    "share_desc": "Port of Tauranga Ltd Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "PYS",
    "isin": "NZMADE0001S4",
    "name": "PaySauce Limited",
    "share_desc": "PaySauce Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "QHL",
    "isin": "NZQHLD0001S5",
    "name": "Quayside Holdings Limited",
    "share_desc": "QHL 00/00/00 5.18% Quayside Holdings Ltd Preference Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "RAD",
    "isin": "NZRADE0005S4",
    "name": "Radius Residential Care Limited",
    "share_desc": "Radius Residential Care Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "RGI",
    "isin": "CA78109M2067",
    "name": "RUA Gold Inc",
    "share_desc": "RUA Gold Inc Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "RUA",
    "isin": "NZRUAE0004S1",
    "name": "Rua Bioscience Limited",
    "share_desc": "RUA Bioscience Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "RYM",
    "isin": "NZRYMD0020L1",
    "name": "Ryman Healthcare Limited",
    "share_desc": "RYM 22/06/2032 5.72% Ryman Healthcare Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "RYM",
    "isin": "NZRYMD0010L2",
    "name": "Ryman Healthcare Limited",
    "share_desc": "RYM 18/12/2026 2.55% Ryman Healthcare Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "RYM",
    "isin": "NZRYME0001S4",
    "name": "Ryman Healthcare Limited",
    "share_desc": "Ryman Healthcare Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SAN",
    "isin": "NZSANE0001S0",
    "name": "Sanford Limited (NS)",
    "share_desc": "Sanford Limited (NS) Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SBS",
    "isin": "NZSBBDT297C3",
    "name": "Southland Building Society",
    "share_desc": "SBS 18/03/2027 4.32% Southland Building Society Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SBS",
    "isin": "NZSBBDT424C3",
    "name": "Southland Building Society",
    "share_desc": "SBS 10/04/2030 4.98% Southland Building Society Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SBS",
    "isin": "NZSBBDT390C6",
    "name": "Southland Building Society",
    "share_desc": "SBS 22/08/2034 7.62% Southland Building Society Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SBS",
    "isin": "NZSBBDT370C8",
    "name": "Southland Building Society",
    "share_desc": "SBS 07/03/2029 6.14% Southland Building Society Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SCL",
    "isin": "NZSCLE0002S8",
    "name": "Scales Corporation Limited",
    "share_desc": "Scales Corporation Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SCT",
    "isin": "NZSCTE0001S3",
    "name": "Scott Technology Limited",
    "share_desc": "Scott Technology Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SDL",
    "isin": "NZSDLE0001S8",
    "name": "Solution Dynamics Limited",
    "share_desc": "Solution Dynamics Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SEK",
    "isin": "NZSEKE0001S8",
    "name": "Seeka Limited",
    "share_desc": "Seeka Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SKC",
    "isin": "NZSKCDT001C7",
    "name": "SkyCity Entertainment Group Limited (NS)",
    "share_desc": "SKC 21/05/2027 3.02% SkyCity Entertainment Group Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SKC",
    "isin": "NZSKCE0001S2",
    "name": "SkyCity Entertainment Group Limited (NS)",
    "share_desc": "SkyCity Entertainment Group Limited (NS) Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SKL",
    "isin": "NZSKXE0001S8",
    "name": "Skellerup Holdings Limited",
    "share_desc": "Skellerup Holdings Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SKO",
    "isin": "NZSKOE0001S7",
    "name": "Serko Limited",
    "share_desc": "Serko Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SKT",
    "isin": "NZSKTE0001S6",
    "name": "Sky Network Television Limited",
    "share_desc": "Sky Network Television Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SMI",
    "isin": "AU000000SMI3",
    "name": "Santana Minerals Limited",
    "share_desc": "Santana Minerals Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SML",
    "isin": "NZSMLE0001S9",
    "name": "Synlait Milk Limited",
    "share_desc": "Synlait Milk Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SPF",
    "isin": "NZSPFD0600L0",
    "name": "Spark Finance Limited",
    "share_desc": "SPF600 18/09/2031 5.45% Spark Finance Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SPF",
    "isin": "XS1961820120",
    "name": "Spark Finance Limited",
    "share_desc": "SPF 19/03/2029 3.065% NOK Spark Finance Limited Wholesale Debt",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SPF",
    "isin": "NZSPFD0590L3",
    "name": "Spark Finance Limited",
    "share_desc": "SPF 18/09/2029 5.21% Spark Finance Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SPG",
    "isin": "NZSPGE0001S2",
    "name": "Stride Property Ltd & Stride Investment Management Ltd (NS)",
    "share_desc": "Stride Prop & Stride Invest Mgmt Ltd Stapled Security (NS)",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SPK",
    "isin": "NZTELE0001S4",
    "name": "Spark New Zealand Limited",
    "share_desc": "Spark New Zealand Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SPN",
    "isin": "NZSPNE0001S8",
    "name": "South Port New Zealand Limited",
    "share_desc": "South Port New Zealand Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "STU",
    "isin": "NZSUTE0001S5",
    "name": "Steel & Tube Holdings Limited",
    "share_desc": "Steel & Tube Holdings Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SUM",
    "isin": "NZSUMD0060L3",
    "name": "Summerset Group Holdings Limited",
    "share_desc": "SUM 23/05/2031 5.70% Summerset Group Holdings Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SUM",
    "isin": "NZSUMD0030L6",
    "name": "Summerset Group Holdings Limited",
    "share_desc": "SUM 21/09/2027 2.30% Summerset Group Holdings Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SUM",
    "isin": "NZSUMD0050L4",
    "name": "Summerset Group Holdings Limited",
    "share_desc": "SUM 08/03/2030 6.43% Summerset Group Holdings Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SUM",
    "isin": "NZSUME0001S0",
    "name": "Summerset Group Holdings Limited",
    "share_desc": "Summerset Group Holdings Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SUM",
    "isin": "NZSUMD0040L5",
    "name": "Summerset Group Holdings Limited",
    "share_desc": "SUM 09/03/2029 6.59% Summerset Group Holdings Limited  Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "SVR",
    "isin": "NZMOAE0001S1",
    "name": "Savor Limited",
    "share_desc": "Savor Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "TAH",
    "isin": "NZTAHE0001S0",
    "name": "Third Age Health Services Limited",
    "share_desc": "Third Age Health Services Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "TCM",
    "isin": "NZTCME0001S6",
    "name": "Taiko Critical Minerals Limited",
    "share_desc": "Taiko Critical Minerals Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "TEM",
    "isin": "GB00BKPG0S09",
    "name": "Templeton Emerging Markets Investment Trust Plc",
    "share_desc": "Templeton Emerging Markets Plc  Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "TGG",
    "isin": "NZTURE0002S5",
    "name": "T&G Global Limited",
    "share_desc": "T&G Global Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "THL",
    "isin": "NZHELE0001S9",
    "name": "Tourism Holdings Limited",
    "share_desc": "Tourism Holdings Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "TNZ",
    "isin": "NZTNZE0002S3",
    "name": "Smart NZ Top 10 ETF",
    "share_desc": "Smart NZ Top 10 ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "TRA",
    "isin": "NZVNLE0001S1",
    "name": "Turners Automotive Group Limited",
    "share_desc": "Turners Automotive Group Ltd Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "TRP",
    "isin": "NZTRPD0100L4",
    "name": "Transpower New Zealand Limited",
    "share_desc": "TRP 16/09/2027 4.627% Transpower New Zealand Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "TRP",
    "isin": "NZTRPD0110L3",
    "name": "Transpower New Zealand Limited",
    "share_desc": "TRP 31/07/2030 4.219% Transpower New Zealand Limited Green Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "TRU",
    "isin": "NZTRUE0001S7",
    "name": "TruScreen Group Limited",
    "share_desc": "TruScreen Group Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "TWF",
    "isin": "NZTWFE0001S8",
    "name": "Smart Total World ETF",
    "share_desc": "Smart Total World ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "TWH",
    "isin": "NZTWHE0009S7",
    "name": "Smart Total World (NZD Hedged) ETF",
    "share_desc": "Smart Total World (NZD Hedged) ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "TWL",
    "isin": "NZTWLE0004S0",
    "name": "Trade Window Holdings Limited",
    "share_desc": "Trade Window Holdings Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "TWR",
    "isin": "NZTWRE0011S2",
    "name": "Tower Limited",
    "share_desc": "Tower Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "USA",
    "isin": "NZUSAE0009S8",
    "name": "Smart US ESG ETF",
    "share_desc": "Smart US ESG ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "USF",
    "isin": "NZUSFE0001S4",
    "name": "Smart US 500 ETF",
    "share_desc": "Smart US 500 ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "USG",
    "isin": "NZUSGE0001S2",
    "name": "Smart US Large Growth ETF",
    "share_desc": "Smart US Large Growth ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "USH",
    "isin": "NZUSHE0001S0",
    "name": "Smart US 500 (NZD Hedged) ETF",
    "share_desc": "Smart US 500 (NZD Hedged) ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "USM",
    "isin": "NZUSME0001S0",
    "name": "Smart US Mid Cap ETF",
    "share_desc": "Smart US Mid Cap ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "USS",
    "isin": "NZUSSE0001S7",
    "name": "Smart US Small Cap ETF",
    "share_desc": "Smart US Small Cap ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "UST",
    "isin": "NZUSTE0001S5",
    "name": "Smart US Technology (NZD Hedged) ETF",
    "share_desc": "Smart US Technology (NZD Hedged) ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "USV",
    "isin": "NZUSVE0001S1",
    "name": "Smart US Large Value ETF",
    "share_desc": "Smart US Large Value ETF Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "VCT",
    "isin": "NZVCTDT014C6",
    "name": "Vector Limited (NS)",
    "share_desc": "VCT 15/06/2027 6.23% Vector Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "VCT",
    "isin": "NZVCTDT013C8",
    "name": "Vector Limited (NS)",
    "share_desc": "VCT 26/11/2027 3.69% Vector Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "VCT",
    "isin": "NZVCTE0001S7",
    "name": "Vector Limited (NS)",
    "share_desc": "Vector Limited (NS) Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "VGL",
    "isin": "NZVGLE0003S1",
    "name": "Vista Group International Limited",
    "share_desc": "Vista Group International Ltd Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "VHP",
    "isin": "NZCHPE0001S4",
    "name": "Vital Healthcare Property Trust",
    "share_desc": "Vital Healthcare Property Trust Ordinary Units",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "VNT",
    "isin": "AU0000184459",
    "name": "Ventia Services Group Limited",
    "share_desc": "Ventia Services Group Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "VSL",
    "isin": "AU0000181984",
    "name": "Vulcan Steel Limited",
    "share_desc": "Vulcan Steel Limited Ordinary Shares",
-   "as_of": "2026-12-04"
-  },
-  {
-   "ticker": "WBC",
-   "isin": "AU000000WBC1",
-   "name": "Westpac Banking Corporation",
-   "share_desc": "Westpac Banking Corporation Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "WBC",
@@ -23335,6 +23328,13 @@
    "name": "WESTPAC BANKING CORPORATION",
    "share_desc": "ORDINARY FULLY PAID",
    "as_of": "20261101"
+  },
+  {
+   "ticker": "WBC",
+   "isin": "AU000000WBC1",
+   "name": "Westpac Banking Corporation",
+   "share_desc": "Westpac Banking Corporation Ordinary Shares",
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "WBCPJ",
@@ -23397,84 +23397,84 @@
    "isin": "NZSNKE0001S9",
    "name": "WasteCo Group Limited",
    "share_desc": "WasteCo Group Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "WHS",
    "isin": "NZWHSE0001S6",
    "name": "The Warehouse Group Limited",
    "share_desc": "The Warehouse Group Limited Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "WIA",
    "isin": "NZWIAD0080L3",
    "name": "Wellington International Airport Limited",
    "share_desc": "WIA 24/09/2031 5.95% Wellington International Airport Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "WIA",
    "isin": "NZWIAD0100L9",
    "name": "Wellington International Airport Limited",
    "share_desc": "WIA 04/09/2030 6.02% Wellington International Airport  Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "WIA",
    "isin": "NZWIAD0060L5",
    "name": "Wellington International Airport Limited",
    "share_desc": "WIA 01/04/2030 5.63% Wellington International Airport Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "WIA",
    "isin": "NZWIAD0090L2",
    "name": "Wellington International Airport Limited",
    "share_desc": "WIA 24/08/2028 5.78% Wellington International Airport Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "WIA",
    "isin": "NZWIAD0110L8",
    "name": "Wellington International Airport Limited",
    "share_desc": "WIA 03/04/2031 5.09% Wellington International Airport Limited Bonds",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "WIN",
    "isin": "NZWINE0003S1",
    "name": "Winton Land Limited (NS)",
    "share_desc": "Winton Land Limited (NS) Ordinary Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "WKS",
    "isin": "NZWKSDP001S3",
    "name": "Works Finance (NZ) Limited",
    "share_desc": "WKS 00/00/00 7.14% Works Finance (NZ) Limited Pref Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "WNZ",
    "isin": "NZWNZD01T2L9",
    "name": "Westpac New Zealand Limited",
    "share_desc": "WNZ 16/09/2032 6.19% Westpac New Zealand Limited Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "WNZ",
    "isin": "NZWNZD0001S1",
    "name": "Westpac New Zealand Limited",
    "share_desc": "WNZ 00/00/00 7.10% Westpac New Zealand Limited Preference Shares",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   },
   {
    "ticker": "WNZ",
    "isin": "NZWNZD02T2L8",
    "name": "Westpac New Zealand Limited",
    "share_desc": "WNZ 14/02/2034 6.73% Westpac New Zealand Limited Notes",
-   "as_of": "2026-12-04"
+   "as_of": "2026-12-06"
   }
  ],
  "announcements": [

@@ -76,18 +76,32 @@
     <a href="index.html?view=meet">Meetings</a>
     <span class="mktsep">|</span>
     <a href="announcements.html">Announcements</a>
-    <a href="technical.html">Technical Details</a>
     <a href="#" class="on">About</a>
   </div>
 
-  <!-- ===== OWNER: replace the two blocks marked DRAFT with your own words ===== -->
-
-  <h2>About me — Sai Kan (Johnny) Tam</h2>
+  <h2>About Martlet's Note</h2>
   <div class="card">
-    <p class="dim">About text and CV — coming soon.</p>
-    <p class="dim">How this site works — the pipeline, coverage per market and the corrections policy —
-    is on the <a href="technical.html">Technical Details</a> page.</p>
+    <p>Hey guys, I'm Johnny.</p>
+    <p>Martlet's Note is a personal project that explores how corporate action announcements
+    can be transformed into structured securities messaging through automation.</p>
+    <p>Most of my career has been spent in Corporate Actions and Index Operations. While working
+    in the industry, I became increasingly interested in what happens after a corporate action is
+    announced and how that information is distributed across the custody and asset servicing chain.</p>
+    <p>I wanted to better understand how corporate action announcements could be interpreted,
+    structured and transformed into securities messaging formats. Along the way, I researched market
+    practices, message structures and operational workflows across different event types and markets.</p>
+    <p>To bring the idea to life, I built a proof-of-concept workflow that analyses corporate action
+    announcements and generates draft MT564-style messages for review and evaluation. The project
+    combines domain knowledge, automation tools and AI-assisted development, but at its core it is
+    really about understanding how information moves through operational processes.</p>
+    <p>I enjoy learning by building things rather than just reading about them, and Martlet's Note
+    is the result of that approach.</p>
+    <p>If you're interested in my professional background, please download my CV below.</p>
+    <p><a class="btn solid" href="assets/Johnny_Tam_CV.pdf" download>Download my CV (PDF)</a></p>
   </div>
+
+  <h2>Coverage</h2>
+  <div class="card" id="cov">loading coverage…</div>
 
   <footer>
     <b>Martlet's Note</b> — prototype corporate-action distiller with an ISO 15022 MT564 view, for
@@ -96,5 +110,37 @@
 </div>
 
 
+<script>
+Promise.all([
+  fetch('data/summary.json').then(r=>r.json()).catch(()=>null),
+  fetch('data/nz/summary.json').then(r=>r.json()).catch(()=>null),
+  fetch('data/hk/summary.json').then(r=>r.json()).catch(()=>null)
+]).then(([au,nz,hk])=>{
+  if(!au && !nz && !hk){document.getElementById('cov').textContent='coverage summary not built yet';return;}
+  const DESC={DVCA:"Cash dividend",DVOP:"Dividend with bonus-option election",DRIP:"Dividend reinvestment plan election",
+    INTR:"Interest / coupon distribution",BONU:"Bonus issue",RHTS:"Entitlements / rights offer",
+    SPLR:"Share consolidation or subdivision",SPLF:"Share split",
+    DECR:"Repurchase or redemption",BIDS:"Buy-back",EXWA:"Option / warrant expiry",
+    SOFF:"Payment in kind (non-cash)",MEET:"Annual general meeting notice",OMET:"Other general meeting notice",
+    XMET:"Extraordinary general meeting notice",CMET:"Class meeting notice"};
+  const byCode=new Map();
+  const addRow=(s)=>s.families.forEach(f=>{
+    const k=f.code||f.name;const e=byCode.get(k)||{name:DESC[k]||f.name,code:k,au:0,nz:0,hk:0,first:null,last:null};
+    if(s.market==="ASX")e.au+=f.events; else if(s.market==="HKEX")e.hk+=f.events; else e.nz+=f.events;
+    if(f.first&&(e.first===null||f.first<e.first))e.first=f.first;
+    if(f.last&&(e.last===null||f.last>e.last))e.last=f.last;
+    byCode.set(k,e);});
+  [au,nz,hk].filter(Boolean).forEach(addRow);
+  const order=["DVCA","DVOP","DRIP","INTR","BONU","RHTS","SPLR","SPLF","DECR","BIDS","EXWA","SOFF","MEET","OMET","XMET","CMET"];
+  const keys=[...byCode.keys()].sort((a,b)=>{const ia=order.indexOf(a),ib=order.indexOf(b);return (ia<0?99:ia)-(ib<0?99:ib);});
+  const rows=keys.map(k=>{const e=byCode.get(k);
+    return `<tr><td>${e.name}</td><td class="dim">${e.code}</td><td class="num">${e.au||"—"}</td><td class="num">${e.nz||"—"}</td><td class="num">${e.hk||"—"}</td><td class="num dim">${e.first} → ${e.last}</td></tr>`;}).join("");
+  document.getElementById('cov').innerHTML =
+    `<span class="dim">Corporate-action event types covered, consolidated across markets</span>
+     <table><thead><tr><th>Event type</th><th>SWIFT code</th><th>Australia (ASX)</th><th>New Zealand (NZX)</th><th>Hong Kong (HKEX)</th><th>Announced window</th></tr></thead>
+     <tbody>${rows}
+     <tr><td colspan="2"><b>All markets — total events</b></td><td class="num"><b>${au?au.total_events:0}</b></td><td class="num"><b>${nz?nz.total_events:0}</b></td><td class="num"><b>${hk?hk.total_events:0}</b></td><td></td></tr></tbody></table>`;
+});
+</script>
 </body>
 </html>

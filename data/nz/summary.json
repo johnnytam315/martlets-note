@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T02:25:48",
+ "generated_at": "2026-12-06T03:31:34",
  "market": "NZX",
  "total_events": 505,
  "securities": 323,
@@ -10,7 +10,7 @@
  "families": [
   {
    "name": "Annual meeting",
-   "events": 350,
+   "events": 351,
    "first": "2026-06-01",
    "last": "2026-12-03",
    "code": "MEET"
@@ -24,7 +24,7 @@
   },
   {
    "name": "Distribution (Half Year)",
-   "events": 55,
+   "events": 54,
    "first": "2026-06-02",
    "last": "2026-11-30",
    "code": "DVCA"
