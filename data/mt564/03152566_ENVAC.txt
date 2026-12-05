@@ -1,0 +1,16 @@
+:20C::CORP//03152566
+:23G:NEWM
+:22F::CAEV//SPLR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:22F::CAOP//SECU
+:98A::XDTE//2026-11-25
+:98A::LTRD//2026-11-24
+:98A::RDDT//2026-11-26
+:98A::PAYD//2026-12-03
+:92D::NEWO//1,/50,
+:16R:ADDINFO
+:70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION ENVAC EVERY 50 INTO 1; EFF 2026-11-23; ROUND Fractions rounded down to the nearest whole number or fractions disregarded; ON ISSUE 3 TO 3
+:16S:ADDINFO
+
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03152566) — see source page for original.

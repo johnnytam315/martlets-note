@@ -1,0 +1,16 @@
+:20C::CORP//03052368
+:23G:NEWM
+:22F::CAEV//SPLR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:22F::CAOP//SECU
+:98A::XDTE//2026-02-26
+:98A::LTRD//2026-02-25
+:98A::RDDT//2026-02-27
+:98A::PAYD//2026-03-06
+:92D::NEWO//1,/25,
+:16R:ADDINFO
+:70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION PGY EVERY 25 INTO 1; EFF 2026-02-24; ROUND Fractions rounded down to the nearest whole number or fractions disregarded; ON ISSUE 2,170,934,218 TO 86,837,368
+:16S:ADDINFO
+
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03052368) — see source page for original.

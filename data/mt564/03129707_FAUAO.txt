@@ -1,0 +1,16 @@
+:20C::CORP//03129707
+:23G:NEWM
+:22F::CAEV//SPLR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:22F::CAOP//SECU
+:98A::XDTE//2026-09-25
+:98A::LTRD//2026-09-24
+:98A::RDDT//2026-09-28
+:98A::PAYD//2026-10-05
+:92D::NEWO//1,/20,
+:16R:ADDINFO
+:70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION FAUAO EVERY 20 INTO 1; EFF 2026-09-23; ROUND Appendix 3A.3 - Notification of security consolidation or split; ON ISSUE 20,000,000 TO 1,000,000
+:16S:ADDINFO
+
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03129707) — see source page for original.

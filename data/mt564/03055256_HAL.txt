@@ -1,0 +1,19 @@
+:20C::CORP//03055256
+:23G:NEWM
+:22F::CAEV//XMET
+:22F::CAMV//VOLU
+:25D::PROC//COMP
+:22F::CAOP//CONN
+:22F::CAOP//CONY
+:22F::CAOP//ABST
+:22F::CAOP//NOAC
+:22F::CAOP//PROX
+:22F::CAOP//SPLI
+:98A::MEET//20260227
+:98C::RDTE//20260225
+:94G::MEET//Virtual/online meeting
+:16R:ADDINFO
+:70E::ADTX//HALO TECHNOLOGIES HOLDINGS LIMITED; TIME 11:00 AM; PLACE VIRTUAL/ONLINE MEETING; AGENDA (2): 1: APPROVAL TO ISSUE PERFORMANCE RIGHTS TO MR PETER OXLADE; 6: APPROVALS ..........................................................................................................1 1
+:16S:ADDINFO
+
+SOURCE: ASX Appendix 3A.1 (announcement 03055256) — see source page for original.

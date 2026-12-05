@@ -1,0 +1,16 @@
+:20C::CORP//03114747
+:23G:NEWM
+:22F::CAEV//SPLR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:22F::CAOP//SECU
+:98A::XDTE//2026-08-14
+:98A::LTRD//2026-08-13
+:98A::RDDT//2026-08-17
+:98A::PAYD//2026-08-24
+:92D::NEWO//1,/200,
+:16R:ADDINFO
+:70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION ID8AQ EVERY 200 INTO 1; EFF 2026-08-12; ROUND Appendix 3A.3 - Notification of security consolidation or split; ON ISSUE 61,250,003 TO 306,250
+:16S:ADDINFO
+
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03114747) — see source page for original.

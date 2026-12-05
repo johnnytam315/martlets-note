@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All announcements — Martlet's Note log</title>
+<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon_48.png">
+<link rel="apple-touch-icon" href="assets/white_mark_180.png">
+<style>
+  :root{--bg:#0d1117;--panel:#161b22;--line:#2b3440;--txt:#e6edf3;--dim:#8b98a5;--acc:#4aa3ff;--warn:#d29922;--mono:Consolas,"JetBrains Mono",monospace}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.5 "Segoe UI",system-ui,sans-serif}
+  .wrap{max-width:1150px;margin:0 auto;padding:16px}
+  header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+  .brand{display:flex;gap:10px;align-items:baseline}.brand h1{font-size:19px;margin:0}.jp{color:var(--dim);font-size:13px}
+  nav a{color:var(--dim);text-decoration:none;margin-left:14px;font-size:13px}
+  .switch{display:flex;flex-wrap:wrap;gap:2px;align-items:center;margin:14px 0 4px;border-bottom:1px solid var(--line);padding-bottom:10px}
+  .switch a{color:var(--dim);text-decoration:none;font-size:13.5px;padding:6px 14px;border-radius:6px}
+  .switch a.on{color:var(--txt);background:var(--panel)}
+  .switch a:hover{color:var(--txt)}
+  .mktsep{color:var(--line);padding:0 8px}
+  .mkdrop{position:relative}
+  .mk{background:none;border:1px solid var(--line);border-radius:6px;color:var(--txt);font-size:13px;padding:6px 12px;cursor:pointer;font-family:inherit}
+  .mkmenu{display:none;position:absolute;top:110%;left:0;z-index:30;background:var(--panel);border:1px solid var(--line);border-radius:8px;min-width:340px;padding:6px;box-shadow:0 6px 20px rgba(0,0,0,.45)}
+  .mkmenu.open{display:block}
+  .mkmenu div{padding:7px 10px;font-size:12.5px;color:var(--dim);border-radius:6px}
+  .mkmenu div.live{color:var(--txt);background:var(--card)}
+  .mkmenu div small{display:block;font-size:11px;margin-top:2px}
+  .badge{font-size:10.5px;border:1px solid var(--warn);color:var(--warn);border-radius:99px;padding:2px 9px}
+  .strip{color:var(--dim);font-size:12.5px;margin:12px 0}.strip b{color:var(--txt)}
+  .cols{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start}
+  .side{flex:0 0 25%;min-width:230px}
+  .sarrow.dim{opacity:.45}
+  .rangecard{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px;margin-bottom:10px;display:flex;flex-direction:column;gap:8px}
+  .rangecard label{font-size:11px;color:var(--dim);text-transform:uppercase;letter-spacing:.4px;display:flex;flex-direction:column;gap:3px}
+  .rangecard input[type=date]{background:var(--bg);border:1px solid var(--line);border-radius:6px;color:var(--txt);padding:6px 8px;font:12.5px var(--mono);color-scheme:dark}
+  .side table{width:100%;border-collapse:collapse;font-size:13px;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;max-height:420px;display:block;overflow-y:auto}
+  .side td{padding:7px 10px;border-bottom:1px solid var(--line)}
+  .side tr{cursor:pointer}.side tr:hover td{background:#1b2330}
+  .side tr.sel td{background:#1b2330;color:var(--acc)}
+  .num{font:12.5px var(--mono);white-space:nowrap}
+  .main{flex:1;min-width:320px}
+  .tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;align-items:center}
+  .tools input{background:var(--panel);border:1px solid var(--line);border-radius:6px;color:var(--txt);padding:6px 10px;font-size:13px;min-width:180px}
+  .tools select{background:var(--panel);border:1px solid var(--line);border-radius:6px;color:var(--txt);padding:6px 10px;font-size:13px}
+  .btn{border:1px solid var(--acc);color:var(--acc);background:transparent;border-radius:6px;padding:4px 12px;font-size:12px;cursor:pointer;text-decoration:none;display:inline-block}
+  table.list{width:100%;border-collapse:collapse;font-size:13px;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  th{font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.4px;color:var(--dim);text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}
+  td{padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  a{color:var(--acc)}
+  .pager{display:flex;gap:10px;align-items:center;margin-top:8px;font-size:12.5px;color:var(--dim)}
+  footer{border-top:1px solid var(--line);margin-top:20px;padding:12px 0 26px;font-size:11px;color:var(--dim)}
+  @media(max-width:900px){table.list{display:block;overflow-x:auto;white-space:nowrap}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><img src="assets/white_mark_64.png" alt="Martlet's Note mark" style="height:30px;vertical-align:middle"><h1>All announcements</h1><span class="jp">Martlet's Note log — links only, no files hosted</span></div>
+    <span class="badge">Prototype Demo Only</span>
+  </header>
+  <div class="switch">
+    <div class="mkdrop">
+      <button class="mk" id="mkBtn" onclick="document.getElementById('mkMenu').classList.toggle('open')">Australia ▾</button>
+      <div class="mkmenu" id="mkMenu">
+        <div onclick="location.href='announcements.html'"><b>Australia — ASX</b></div>
+        <div onclick="location.href='announcements.html?m=nz'"><b>New Zealand — NZX</b></div>
+        <div onclick="location.href='announcements.html?m=hk'"><b>Hong Kong — HKEX</b></div>
+        <div class="planned"><b>Singapore — SGX</b> <span style="font-size:10.5px;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:1px 7px">planned</span></div>
+        <div class="planned"><b>China — Shanghai (SSE) + Shenzhen (SZSE)</b> <span style="font-size:10.5px;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:1px 7px">planned</span></div>
+        <div class="planned"><b>Japan — Tokyo Stock Exchange</b> <span style="font-size:10.5px;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:1px 7px">planned</span></div>
+        <div class="planned"><b>South Korea — KRX</b> <span style="font-size:10.5px;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:1px 7px">planned</span></div>
+        <div class="planned"><b>Taiwan — TWSE</b> <span style="font-size:10.5px;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:1px 7px">planned</span></div>
+        <div class="planned"><b>Thailand — SET</b> <span style="font-size:10.5px;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:1px 7px">planned</span></div>
+        <div class="planned"><b>Vietnam — HOSE / HNX</b> <span style="font-size:10.5px;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:1px 7px">planned</span></div>
+      </div>
+    </div>
+    <span class="mktsep">|</span>
+    <a href="index.html">Corporate Actions</a>
+    <a href="index.html?view=meet">Meetings</a>
+    <span class="mktsep">|</span>
+    <a href="#" class="on">Announcements</a>
+    <a href="technical.html">Technical Details</a>
+    <a href="about.html">About</a>
+  </div>
+  <div class="strip" id="strip">loading…</div>
+
+  <div class="cols">
+    <div class="side">
+      <div class="rangecard">
+        <label>From<input type="date" id="dFrom" onchange="onRange()"></label>
+        <label>To<input type="date" id="dTo" onchange="onRange()"></label>
+      </div>
+    </div>
+    <div class="main">
+      <div class="tools">
+        <select id="pageSize" onchange="page=0;refresh()">
+          <option value="20" selected>20 / page</option>
+          <option value="50">50 / page</option>
+          <option value="100">100 / page</option>
+        </select>
+        <input id="q" placeholder="filter ticker / title… (Enter)" onkeydown="if(event.key==='Enter'){page=0;refresh()}">
+        <span class="num" id="mode"></span>
+      </div>
+      <table class="list">
+        <thead><tr><th>Time (AEST)</th><th>Ticker</th><th>Announcement</th><th>Link</th></tr></thead>
+        <tbody id="tb"></tbody>
+      </table>
+      <div class="pager" id="pager"></div>
+    </div>
+  </div>
+
+  <footer>
+    Links point to the exchange; originals are not hosted or sold here. This log records the
+    announcements seen for the selected market (converted or not) — it is the base for our
+    per-market statistics. Prototype ISO 15022 MT564 rendering for experimental/educational use;
+    used at your own risk.
+  </footer>
+</div>
+
+<script>
+let DATA=null, page=0;
+const MARKET=(new URLSearchParams(location.search).get('m')||'au').toLowerCase();
+const MKT_NAME={au:'Australia (ASX)',nz:'New Zealand (NZX)',hk:'Hong Kong (HKEX)'}[MARKET]||'Australia (ASX)';
+let SIMPLE=null;   // NZ/HK: announcements ride inside data/<m>/events.json
+if(MARKET==='nz'||MARKET==='hk'){
+  document.getElementById('mkBtn').textContent=
+    (MARKET==='nz'?'New Zealand':'Hong Kong')+' ▾';
+}
+const d8=s=>s?`${s.slice(6,8)}/${s.slice(4,6)}/${s.slice(0,4)}`:"—";
+const iso8v=s=>s?s.replace(/-/g,""):null;          // date input 'YYYY-MM-DD' -> 'YYYYMMDD'
+const v8i=s=>s?`${s.slice(0,4)}-${s.slice(4,6)}-${s.slice(6,8)}`:""; // 'YYYYMMDD' -> input value
+const fromV=()=>iso8v(document.getElementById("dFrom").value);
+const toV  =()=>iso8v(document.getElementById("dTo").value);
+let META=null, MC={}, LOADED=new Set(), ALLMODE=false;
+function monthsFor(a,b){
+  if(!a && !b) return ALLMODE ? META.months : [META.months[0]];   // default: latest month
+  const lo=(a||META.months[META.months.length-1]).slice(0,6);
+  const hi=(b||META.months[0]).slice(0,6);
+  return META.months.filter(m=>m>=lo && m<=hi);
+}
+async function loadMonths(need){
+  for(const m of need){
+    if(LOADED.has(m)) continue;
+    const f=`data/links/${m.slice(0,4)}-${m.slice(4)}.json?ts=${Date.now()}`;
+    MC[m]=(await (await fetch(f)).json()).rows; LOADED.add(m);
+  }
+}
+async function refresh(){
+  if(SIMPLE!==null){ page=0; paintSimple(); return; }
+  const a=fromV(), b=toV();
+  if(a||b) ALLMODE=false;
+  const need=monthsFor(a,b);
+  await loadMonths(need);
+  page=0; paint(need);
+}
+async function boot(){
+  if(MARKET==='nz'||MARKET==='hk'){
+    SIMPLE=(await (await fetch(`data/${MARKET}/events.json?ts=`+Date.now())).json()).announcements||[];
+    const s=await (await fetch(`data/${MARKET}/summary.json?ts=`+Date.now())).json().catch(()=>null);
+    document.getElementById("strip").innerHTML=
+      `Last updated <b>${((s&&s.generated_at)||"").replace("T"," ").slice(0,16)||"—"}</b>`+
+      ` · <b>${MKT_NAME}</b> — latest <b>${SIMPLE.length}</b> announcements in our harvest`+
+      (s?` (window ${String(s.first_ann).replace(/(\d{4})-(\d{2})-(\d{2})/,"$3/$2/$1")} → ${String(s.last_ann).replace(/(\d{4})-(\d{2})-(\d{2})/,"$3/$2/$1")})`:"")+
+      `; the corporate-actions view covers the full window. Links point to the exchange originals.`;
+    const ds=SIMPLE.map(r=>r.ann_date).filter(Boolean).sort();
+    const f=document.getElementById("dFrom"), t=document.getElementById("dTo");
+    if(ds.length){ f.min=t.min=v8i(ds[0]); f.max=t.max=v8i(ds[ds.length-1]); }
+    refresh();
+    return;
+  }
+  META=await (await fetch("data/links/meta.json?ts="+Date.now())).json();
+  document.getElementById("strip").innerHTML=
+    `Last updated <b>${(META.updated_at||"").replace("T"," ").slice(0,16)}</b>`;
+  const days=[...META.days].sort((a,b)=>a.date<b.date?-1:1);
+  const f=document.getElementById("dFrom"), t=document.getElementById("dTo");
+  if(days.length){ f.min=t.min=days[0].date.replace(/(\d{4})(\d{2})(\d{2})/,"$1-$2-$3");
+                   f.max=t.max=days[days.length-1].date.replace(/(\d{4})(\d{2})(\d{2})/,"$1-$2-$3"); }
+  refresh();
+}
+function onRange(){ refresh(); }
+function clearRange(){
+  document.getElementById("dFrom").value="";
+  document.getElementById("dTo").value="";
+  ALLMODE=true; refresh();          // 'All dates' loads every month on demand
+}
+async function jumpDay(d){
+  const f=document.getElementById("dFrom"), t=document.getElementById("dTo");
+  const cur=iso8v(f.value), curTo=iso8v(t.value);
+  const iso=d.replace(/(\d{4})(\d{2})(\d{2})/,"$1-$2-$3");
+  if(!cur || (cur && curTo)) { f.value=iso; t.value=""; }         // start fresh
+  else if(d>=cur) t.value=iso;                                   // extend to end
+  else f.value=iso;                                              // move start back
+  refresh();
+}
+function markDays(){
+  const a=fromV(), b=toV();
+  document.querySelectorAll("#days tr").forEach(r=>{
+    const d=r.dataset.d;
+    r.classList.toggle("sel", a && b && d>=a && d<=b);
+  });
+}
+function paint(need){
+  const q=document.getElementById("q").value.trim().toUpperCase();
+  let rows=[];
+  for(const m of need) rows=rows.concat(MC[m]||[]);
+  rows.sort((x,y)=> x.ann_date===y.ann_date ? ((y.announced_at||"")>(x.announced_at||"")?1:-1) : (y.ann_date>x.ann_date?1:-1));
+  const a=fromV(), b=toV();
+  if(a) rows=rows.filter(r=>r.ann_date>=a);
+  if(b) rows=rows.filter(r=>r.ann_date<=b);
+  if(q) rows=rows.filter(r=>(r.ticker||"").toUpperCase().includes(q)||(r.title||"").toUpperCase().includes(q));
+  const size=+document.getElementById("pageSize").value;
+  const slice=rows.slice(page*size,(page+1)*size);
+  document.getElementById("tb").innerHTML=slice.map(r=>
+    `<tr><td class="num">${d8(r.ann_date)} ${r.announced_at||""}</td><td class="num">${r.ticker||"—"}</td>
+     <td>${(r.title||"").replace(/</g,"&lt;")}</td><td><a href="${r.link}" target="_blank" rel="noopener">open ↗</a></td></tr>`).join("");
+  const span = need.length===META.months.length ? "all months" : `${need[need.length-1].slice(0,4)}-${need[need.length-1].slice(4)} → ${need[0].slice(0,4)}-${need[0].slice(4)} loaded`;
+  const rangeTxt = (a||b) ? `${a?v8i(a):"start"} → ${b?v8i(b):"end"} · ` : "";
+  document.getElementById("mode").textContent=`${rangeTxt}${rows.length} row(s) · ${span}`;
+  const pg=document.getElementById("pager");
+  if(rows.length>size){
+    const from=page*size+1,to=Math.min((page+1)*size,rows.length);
+    pg.innerHTML=`<button class="btn" ${page===0?"disabled":""} onclick="page--;paint(monthsFor(fromV(),toV()))">← Prev</button> showing ${from}–${to} of ${rows.length} <button class="btn" ${(page+1)*size>=rows.length?"disabled":""} onclick="page++;paint(monthsFor(fromV(),toV()))">Next →</button>`;
+  } else pg.innerHTML="";
+}
+function paintSimple(){
+  const q=document.getElementById("q").value.trim().toUpperCase();
+  let rows=[...SIMPLE];
+  rows.sort((x,y)=> y.ann_date>x.ann_date?1:(y.ann_date<x.ann_date?-1:((y.ann_id||"")>(x.ann_id||"")?1:-1)));
+  const a=fromV(), b=toV();
+  if(a) rows=rows.filter(r=>r.ann_date>=a);
+  if(b) rows=rows.filter(r=>r.ann_date<=b);
+  if(q) rows=rows.filter(r=>(r.ticker||"").toUpperCase().includes(q)||(r.title||"").toUpperCase().includes(q));
+  const size=+document.getElementById("pageSize").value;
+  const slice=rows.slice(page*size,(page+1)*size);
+  document.getElementById("tb").innerHTML=slice.map(r=>
+    `<tr><td class="num">${d8(r.ann_date)}</td><td class="num">${r.ticker||"—"}</td>
+     <td>${(r.title||"").replace(/</g,"&lt;")}</td><td><a href="${r.source_page}" target="_blank" rel="noopener">open ↗</a></td></tr>`).join("");
+  const rangeTxt=(a||b)?`${a?v8i(a):"start"} → ${b?v8i(b):"end"} · `:"";
+  document.getElementById("mode").textContent=`${rangeTxt}${rows.length} row(s) of ${SIMPLE.length} loaded`;
+  const pg=document.getElementById("pager");
+  if(rows.length>size){
+    const from=page*size+1,to=Math.min((page+1)*size,rows.length);
+    pg.innerHTML=`<button class="btn" ${page===0?"disabled":""} onclick="page--;paintSimple()">← Prev</button> showing ${from}–${to} of ${rows.length} <button class="btn" ${(page+1)*size>=rows.length?"disabled":""} onclick="page++;paintSimple()">Next →</button>`;
+  } else pg.innerHTML="";
+}
+boot();
+</script>
+</body>
+</html>

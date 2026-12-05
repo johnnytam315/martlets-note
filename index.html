@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Martlet's Note — Corporate Actions distilled</title>
+<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon_48.png">
+<link rel="apple-touch-icon" href="assets/white_mark_180.png">
+<style>
+  :root{--bg:#0d1117;--panel:#161b22;--line:#2b3440;--txt:#e6edf3;--dim:#8b98a5;--acc:#4aa3ff;--ok:#3fb950;--warn:#d29922;--mono:Consolas,"JetBrains Mono",monospace}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.5 "Segoe UI",system-ui,sans-serif}
+  .wrap{max-width:none;margin:0;padding:12px 16px}
+  header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+  .brand{display:flex;gap:10px;align-items:baseline}.brand h1{font-size:19px;margin:0}.jp{color:var(--dim);font-size:13px}
+  nav a{color:var(--dim);text-decoration:none;margin-left:14px;font-size:13px}
+  .mkt{display:inline-flex;gap:4px;align-items:center;border:1px solid var(--line);border-radius:8px;padding:4px 10px;background:var(--panel)}
+  .mklabel{font-size:10.5px;text-transform:uppercase;letter-spacing:.6px;color:var(--dim);border-right:1px solid var(--line);padding-right:10px;margin-right:6px}
+  .statcol{display:none !important}
+  .meet-hide{display:none !important}
+  /* drill-down must never change the table's width (owner 2026-12-04) */
+  tr.detail td{max-width:0;width:100%;word-wrap:break-word}
+  td.tk a{color:var(--acc);text-decoration:none}
+  td.tk a:hover{text-decoration:underline}
+  .switch{display:flex;flex-wrap:wrap;gap:2px;align-items:center;margin:14px 0 4px;border-bottom:1px solid var(--line);padding-bottom:10px}
+  .switch a{color:var(--dim);text-decoration:none;font-size:13.5px;padding:6px 14px;border-radius:6px}
+  .switch a.on{color:var(--txt);background:var(--panel)}
+  .switch a:hover{color:var(--txt)}
+  .mktsep{color:var(--line);padding:0 8px}
+  .mkdrop{position:relative}
+  .mk{background:none;border:1px solid var(--line);border-radius:6px;color:var(--txt);font-size:13px;padding:6px 12px;cursor:pointer;font-family:inherit}
+  .mkmenu{display:none;position:absolute;top:110%;left:0;z-index:30;background:var(--panel);border:1px solid var(--line);border-radius:8px;min-width:340px;padding:6px;box-shadow:0 6px 20px rgba(0,0,0,.45)}
+  .mkmenu.open{display:block}
+  .mkmenu div{padding:7px 10px;font-size:12.5px;color:var(--dim);border-radius:6px}
+  .mkmenu div.live{color:var(--txt);background:var(--card)}
+  .mkmenu div small{display:block;font-size:11px;margin-top:2px}
+  .mktag{font-size:10.5px;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:1px 7px;margin-left:6px;vertical-align:1px}
+  .mkmenu div:hover{background:var(--card);color:var(--txt)}
+  .mkmenu div.planned:hover{background:transparent;color:var(--dim)}
+  .notecell{font-size:11px;color:var(--dim);max-width:230px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .badge{font-size:10.5px;border:1px solid var(--warn);color:var(--warn);border-radius:99px;padding:2px 9px}
+  .strip{color:var(--dim);font-size:12.5px;margin:12px 0}.strip b{color:var(--txt)}
+  .tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;align-items:center}
+  .tools input{background:var(--panel);border:1px solid var(--line);border-radius:6px;color:var(--txt);padding:6px 10px;font-size:13px;min-width:180px}
+  .tools select{background:var(--panel);border:1px solid var(--line);border-radius:6px;color:var(--txt);padding:6px 10px;font-size:13px}
+  .tools .hint{color:var(--dim);font-size:12px}
+  .sub{font-size:10.5px;color:var(--muted-foreground,var(--dim));margin-top:2px}
+  table{width:100%;border-collapse:collapse;font-size:13px;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  th{font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.4px;color:var(--dim);text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}
+  td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody.trw:hover td{background:#1b2330;cursor:pointer}
+  .tk{font:600 13px var(--mono);color:var(--acc)}
+  .co{color:var(--dim);font-size:11.5px;max-width:190px}
+  .num{font:12.5px var(--mono);white-space:nowrap}
+  .tag{display:inline-block;font:10.5px var(--mono);border-radius:4px;border:1px solid var(--line);padding:1px 6px;color:var(--dim);margin-left:4px}
+  .st-pub{color:var(--ok);font-size:11.5px;white-space:nowrap}.st-rev{color:var(--warn);font-size:11.5px;white-space:nowrap}.st-sup{color:var(--dim,#9ab);font-size:11.5px;white-space:nowrap;text-decoration:line-through}
+  tr.detail td{background:#0a0e14;font-size:12px}
+  pre{font:11px/1.45 var(--mono);color:#c9d6e4;margin:8px 0;overflow-x:auto}
+  .btn{border:1px solid var(--acc);color:var(--acc);background:transparent;border-radius:6px;padding:4px 12px;font-size:12px;cursor:pointer;text-decoration:none;display:inline-block}
+  .btn.solid{background:var(--acc);color:#0d1117}
+  a{color:var(--acc)}
+  footer{border-top:1px solid var(--line);margin-top:20px;padding:12px 0 26px;font-size:11px;color:var(--dim)}
+  @media(max-width:900px){table{display:block;overflow-x:auto;white-space:nowrap}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><img src="assets/white_mark_64.png" alt="Martlet's Note mark" style="height:30px;vertical-align:middle"><h1>Martlet's Note</h1><span class="jp">announcements, distilled</span></div>
+    <span class="badge">Prototype Demo Only</span>
+  </header>
+  <div class="switch">
+    <div class="mkdrop">
+      <button class="mk" id="mkBtn" onclick="document.getElementById('mkMenu').classList.toggle('open')">Australia ▾</button>
+      <div class="mkmenu" id="mkMenu">
+        <div onclick="setMarket('au')"><b>Australia — ASX</b></div>
+        <div onclick="setMarket('nz')"><b>New Zealand — NZX</b></div>
+        <div onclick="setMarket('hk')"><b>Hong Kong — HKEX</b></div>
+        <div class="planned"><b>Singapore — SGX</b> <span class="mktag">planned</span></div>
+        <div class="planned"><b>China — Shanghai (SSE) + Shenzhen (SZSE)</b> <span class="mktag">planned</span></div>
+        <div class="planned"><b>Japan — Tokyo Stock Exchange</b> <span class="mktag">planned</span></div>
+        <div class="planned"><b>South Korea — KRX</b> <span class="mktag">planned</span></div>
+        <div class="planned"><b>Taiwan — TWSE</b> <span class="mktag">planned</span></div>
+        <div class="planned"><b>Thailand — SET</b> <span class="mktag">planned</span></div>
+        <div class="planned"><b>Vietnam — HOSE / HNX</b> <span class="mktag">planned</span></div>
+      </div>
+    </div>
+    <span class="mktsep">|</span>
+    <a href="#" id="navCA" onclick="setScope('ca');return false">Corporate Actions</a>
+    <a href="#" id="navME" onclick="setScope('meet');return false">Meetings</a>
+    <span class="mktsep">|</span>
+    <a href="announcements.html">Announcements</a>
+    <a href="technical.html">Technical Details</a>
+    <a href="about.html">About</a>
+  </div>
+
+  <div class="strip" id="strip">loading…</div>
+
+  <div class="tools">
+    <select id="dateSel" onchange="pickView()"></select>
+    <select id="stSel" class="statcol" onchange="applyView()" title="filter by check status">
+      <option value="ALL" selected>All statuses</option>
+      <option value="PEND">Pending — needs a human</option>
+      <option value="SUPER">Superseded (kept)</option>
+      <option value="OK">Machine-verified</option>
+      <option value="REV">Reviewed ✓</option>
+    </select>
+    <select id="pageSize" onchange="page=0;renderAll()">
+      <option value="20" selected>20 / page</option>
+      <option value="50">50 / page</option>
+      <option value="100">100 / page</option>
+    </select>
+    <input id="q" placeholder="🔍 security history: type ticker, e.g. WBC — Enter" onkeydown="if(event.key==='Enter')searchQ()">
+    <button class="btn" onclick="searchQ()">Search</button>
+    <button class="btn" onclick="resetView()" title="clear search and go back to all dates">✕ Reset</button>
+    <span class="hint" id="mode"></span>
+  </div>
+
+  <style>
+    .filters input,.filters select{width:95%;box-sizing:border-box;font-size:11px;padding:3px 4px;
+      background:transparent;color:inherit;border:1px solid var(--border);border-radius:4px}
+    th{cursor:pointer}
+    .sarrow.dim{opacity:.45}
+    tr.filters th{cursor:default}
+  </style>
+  <table id="evTable">
+    <thead><tr>
+      <th onclick="sortCol('announced_date')">Announced <i class="sarrow"></i></th>
+      <th onclick="sortCol('ticker')">Ticker <i class="sarrow"></i></th>
+      <th onclick="sortCol('name')">Company <i class="sarrow"></i></th>
+      <th onclick="sortCol('group')">Event <i class="sarrow"></i></th>
+      <th onclick="sortCol('display_name')">Event type <i class="sarrow"></i></th>
+      <th onclick="sortCol('freq')">Frequency <i class="sarrow"></i></th>
+      <th onclick="sortCol('amount')">Amount / unit <i class="sarrow"></i></th>
+      <th onclick="sortCol('ratio_new')">New shares <i class="sarrow"></i></th>
+      <th onclick="sortCol('ratio_old')">Old shares <i class="sarrow"></i></th>
+      <th onclick="sortCol('sub_price')">Sub price <i class="sarrow"></i></th>
+      <th onclick="sortCol('wht')">Withholding tax <i class="sarrow"></i></th>
+      <th onclick="sortCol('ex_date')">Ex <i class="sarrow"></i></th>
+      <th onclick="sortCol('record_date')">Record <i class="sarrow"></i></th>
+      <th onclick="sortCol('pay_date')">Pay <i class="sarrow"></i></th>
+      <th onclick="sortCol('reinv')">Reinvestment <i class="sarrow"></i></th>
+      <th>Note</th>
+      <th class="statcol" onclick="sortCol('stat')">Status <i class="sarrow"></i></th>
+    </tr>
+    <tr class="filters">
+      <th><input data-f="announced" placeholder="dd/mm or date"></th>
+      <th><input data-f="ticker" placeholder="ticker"></th>
+      <th><input data-f="name" placeholder="company"></th>
+      <th><input data-f="group" placeholder="category"></th>
+      <th><input data-f="event" placeholder="type contains"></th>
+      <th><select id="freqSel"><option value="">all</option><option>Regular</option><option>Final</option><option>Interim</option><option>Special</option><option>Not stated</option></select></th>
+      <th><input data-f="amount" placeholder="e.g. 0.83 or >1"></th>
+      <th><input data-f="ratio_new" placeholder="new #"></th>
+      <th><input data-f="ratio_old" placeholder="e.g. 1,953"></th>
+      <th><input data-f="sub_price" placeholder="e.g. >0.01"></th>
+      <th><input data-f="wht" placeholder="e.g. 30 or 0"></th>
+      <th><input data-f="ex" placeholder="mm/yy ok"></th>
+      <th><input data-f="rec" placeholder="mm/yy ok"></th>
+      <th><input data-f="pay" placeholder="mm/yy ok"></th>
+      <th><input data-f="reinv" placeholder="DRP/BSP"></th>
+      <th><input data-f="note" placeholder="note contains"></th>
+      <th class="statcol"><input data-f="stat" placeholder="Pending/OK"></th>
+    </tr></thead>
+    <tbody id="tb"></tbody>
+  </table>
+  <div class="pager" id="pager" style="display:flex;gap:10px;align-items:center;margin-top:8px;font-size:12.5px;color:var(--dim)"></div>
+  <p class="hint" style="color:var(--dim);font-size:12px">Click any row to see the full notification. Links go to the exchange — original announcements are not hosted here. Amounts and tax fields appear exactly as announced.</p>
+
+  <footer>
+    <b>Martlet's Note</b> — prototype ISO 20022 XML formatter for experimental/educational use. Data is distilled by our
+    pipeline from publicly available exchange announcements; we are not ISO certified. Messages shown demonstrate our
+    output format and are <b>not transmission-ready</b>. Verify every item against the exchange original — information is
+    used <b>at your own risk</b>, for research only, and is not investment advice. We do not host or sell exchange data.
+  </footer>
+</div>
+
+<script>
+let DATA=null, VIEW=[], page=0;
+const d8=s=>s?`${s.slice(6,8)}/${s.slice(4,6)}/${s.slice(0,4)}`:"—";
+// verbatim rule (Johnny 2026-12-02): show amount & franking exactly as the announcement states — no rounding, no tidy-up
+const money=e=>e.amount_per_security?`${e.currency||"AUD"} ${e.amount_per_security}`:"—";
+const frank=e=>e.franked_pct!=null?`${e.franked_pct} %`:"—";
+const wht=e=>e.wht_pct!=null?`${e.wht_pct} %`:"—";
+const noteOf=e=>{const p=[];
+  if(e.summary_note)p.push(e.summary_note);
+  if(e.pending_reason)p.push("\u26a0 "+e.pending_reason);
+  if(DATA&&(DATA.market==="ASX"||DATA.market==="au")){
+    if(e.franked_pct!=null)p.push("AU franked percentage "+e.franked_pct+"% — franking credit rate, NOT deducted from the gross amount");
+    if(e.tax_rate!=null)p.push("Announced tax rate "+e.tax_rate+"% (ASX form field: tax on the franked/attributed amount; withholding is holder-specific)");
+    if(e.wht_pct!=null)p.push("Deducted from gross at this rate");
+  }
+  if(DATA&&(DATA.market==="NZ"||DATA.market==="NZX")&&e.franked_pct!=null&&e.franked_pct!=="0"&&e.franked_pct!==0)p.push((e.event_kind==="debt"||e.event_kind==="synd")?("ASX franking "+e.franked_pct+"% — payment syndicated from ASX (Appendix 3A.1 form); franking credit attaches, NOT a withholding deduction"):"NZ imputation rate "+e.franked_pct+"% — imputation credit for resident holders, NOT a withholding deduction");
+  if(DATA&&(DATA.market==="NZ"||DATA.market==="NZX")&&e.wht_pct!=null)p.push(e.wht_pct===0?"No withholding at source (listed PIE evidence, IR860)":"NRWT (Non-Resident Withholding Tax) domestic rate applied to non-resident holders; treaty rates applied by custodians (IR291)");
+  if(DATA&&DATA.market==="HKEX"){
+    if(e.wht_pct!=null)p.push(e.wht_pct===0?"Form states: no withholding applied":"Issuer-side withholding, single rate "+e.wht_pct+"% for all holder classes (form-stated)");
+    p.push("Hong Kong imposes no domestic dividend withholding tax; any withholding shown is the issuer's home jurisdiction and is holder-specific");
+  }
+  return p.length?p.join(" \u00b7 "):"\u2014";};
+// owner 2026-12-04: table cell = ONE short line of the key facts; the full
+// note text lives in the row's detail drawer (noteOf above).
+const noteShort=e=>{const p=[];
+  if(e.pending_reason)p.push("\u26a0 "+e.pending_reason);
+  if(DATA&&(DATA.market==="ASX"||DATA.market==="au")){
+    if(e.franked_pct!=null)p.push("franked "+e.franked_pct+"%");
+    if(e.tax_rate!=null)p.push("form tax rate "+e.tax_rate+"%");
+  }
+  if(DATA&&(DATA.market==="NZ"||DATA.market==="NZX")){
+    if(e.wht_pct!=null)p.push(e.wht_pct===0?"no WHT (PIE)":"WHT "+e.wht_pct+"%");
+    if(e.franked_pct!=null&&e.franked_pct!=="0"&&e.franked_pct!==0)p.push((e.event_kind==="debt"||e.event_kind==="synd")?"franked "+e.franked_pct+"% (AU)":"imputed "+e.franked_pct+"%");
+  }
+  if(DATA&&DATA.market==="HKEX"){
+    if(e.wht_pct!=null)p.push(e.wht_pct===0?"no WHT (form-stated)":"WHT "+e.wht_pct+"%");
+    else if(/withholding/i.test(e.summary_note||""))p.push("WHT table in note");
+  }
+  return p.length?p.join(" · "):"\u2014";};
+const reinv=e=>{const p=[];if(e.drp)p.push("DRP");if(e.bsp)p.push("BSP");if(e.election_date)p.push("by "+d8(e.election_date));return p.join(" · ")||"—"};
+// dividend character as self-declared on the announcement form (2A.1/2A.2); UI uses plain words, never SWIFT codes
+const FREQ={FINL:"Final",INTE:"Interim",REGR:"Regular",SPEC:"Special"};
+// check workflow: machine-verified by default; Pending = deterministic flags needing a human (review.py --ok clears)
+const stOf=e=>e.status==="superseded"?["st-sup","superseded","superseded — both rows kept per owner rule; see MT564 drill-down"]
+              :e.pending_reason?["st-rev","Pending ⚠",e.pending_reason]
+              :e.reviewed_at?["st-pub","reviewed ✓","reviewed "+e.reviewed_at]
+              :["st-pub","verified","dual-path verified, no flags"];
+let BASEV=[], SORT={k:"announced_date",dir:-1};
+// market scope: corporate actions vs meetings are the same pipeline, different views (event_kind=meeting)
+let SCOPE="ca";
+const EV=()=>DATA.events.filter(e=>SCOPE==="meet" ? e.event_kind==="meeting" : e.event_kind!=="meeting");
+// Meetings view: date-oriented 4-column table (owner 2026-12-04)
+const ASX_CO="https://www.asx.com.au/markets/company/";
+const NZX_CO="https://www.nzx.com/companies/";   // owner: ISIN + company name live on the NZX individual security page
+const HK_CO="https://www.hkex.com.hk/Market-Data/Securities-Prices/Equities/Equities-Quote?sc_lang=en&sym=";
+let MARKET=(()=>{const m=new URLSearchParams(location.search).get("m");return(m==="nz"||m==="hk")?m:"au";})();
+const DP=()=>MARKET==="nz"?"data/nz/":MARKET==="hk"?"data/hk/":"data/";
+const SEC_URL=()=>MARKET==="nz"?NZX_CO:MARKET==="hk"?HK_CO:ASX_CO;
+function setMarket(m){location.href="index.html"+(m==="au"?"":"?m="+m);}
+const MEET_HEAD=`<tr>
+      <th onclick="sortCol('announced_date')">Announced <i class="sarrow"></i></th>
+      <th onclick="sortCol('ticker')">Ticker <i class="sarrow"></i></th>
+      <th onclick="sortCol('name')">Company <i class="sarrow"></i></th>
+      <th onclick="sortCol('display_name')">Event type <i class="sarrow"></i></th>
+      <th onclick="sortCol('meeting_date')">Meeting date <i class="sarrow"></i></th>
+    </tr>
+    <tr class="filters">
+      <th><input data-f="announced" placeholder="dd/mm or date"></th>
+      <th><input data-f="ticker" placeholder="ticker"></th>
+      <th><input data-f="name" placeholder="company"></th>
+      <th><input data-f="event" placeholder="contains"></th>
+      <th><input data-f="mdate" placeholder="mm/yy ok"></th>
+    </tr>`;
+let CA_HEAD=null;
+function applyHead(){
+  const th=document.getElementById("evTable").querySelector("thead");
+  if(!CA_HEAD) CA_HEAD=th.innerHTML;
+  th.innerHTML = SCOPE==="meet" ? MEET_HEAD : CA_HEAD;
+  document.querySelectorAll(".filters input").forEach(el=>el.oninput=applyView);
+  const fqSel=document.getElementById("freqSel"); if(fqSel) fqSel.classList.toggle("meet-hide",SCOPE==="meet");
+}
+function setScope(s){
+  SCOPE=s;
+  applyHead();
+  document.getElementById("navCA").classList.toggle("on",s==="ca");
+  document.getElementById("navME").classList.toggle("on",s==="meet");
+  resetView();
+}
+document.addEventListener("click",e=>{const m=document.getElementById("mkMenu");if(m&&window.innerWidth && !e.target.closest(".mkdrop"))m.classList.remove("open");});
+const KEYS={announced_date:e=>e.announced_date||"",ticker:e=>e.ticker||"",name:e=>e.security_name||e.entity_name||"",
+  display_name:e=>e.display_name||"",group:e=>e.event_group||"",meeting_date:e=>e.meeting_date||"",amount:e=>e.amount_per_security?parseFloat(e.amount_per_security):-1,
+  ratio_new:e=>e.ratio_new!=null?parseFloat(String(e.ratio_new).replace(/,/g,"")):-1,
+  ratio_old:e=>e.ratio_old!=null?parseFloat(String(e.ratio_old).replace(/,/g,"")):-1,
+  sub_price:e=>e.sub_price?parseFloat(String(e.sub_price).replace(/,/g,".")):-1,
+  wht:e=>e.wht_pct!=null?parseFloat(e.wht_pct):-1,ex_date:e=>e.ex_date||"",record_date:e=>e.record_date||"",
+  pay_date:e=>e.pay_date||"",reinv:e=>(e.drp?2:0)+(e.bsp?1:0),
+  freq:e=>FREQ[e.divi_freq]||"Not stated",
+  stat:e=>e.pending_reason?0:e.reviewed_at?2:1};
+function fv(k){const el=document.querySelector(`[data-f="${k}"]`);return el?el.value.trim().toLowerCase():""}
+function numMatch(raw,val){ // supports contains plus >x / <x numeric operators
+  if(!val)return true; const n=raw==null?NaN:parseFloat(raw);
+  if(val.startsWith(">")&&!isNaN(n))return n>parseFloat(val.slice(1));
+  if(val.startsWith("<")&&!isNaN(n))return n<parseFloat(val.slice(1));
+  if(val.startsWith("="))return String(raw==null?"":raw).toLowerCase().includes(val.slice(1));
+  return String(raw==null?"":raw).toLowerCase().includes(val);
+}
+let annCycle=false;  // has the user explicitly cycled the Announced column?
+function sortCol(k){
+  // 3-state cycle on every column: ascending -> descending -> reset to default
+  // (default = Announced, newest first)
+  if(SORT.k!==k){ SORT={k,dir:1}; }
+  else if(k==="announced_date" && !annCycle){ SORT={k,dir:1}; annCycle=true; }
+  else if(SORT.dir===1){ SORT={k,dir:-1}; if(k==="announced_date") annCycle=true; }
+  else { SORT={k:"announced_date",dir:-1}; annCycle=false; }
+  const isDef = SORT.k==="announced_date" && SORT.dir===-1 && !annCycle;
+  document.querySelectorAll(".sarrow").forEach(a=>{a.textContent="";a.classList.remove("dim")});
+  const th=[...document.querySelectorAll("th")].find(t=>(t.getAttribute("onclick")||"").includes(`'${SORT.k}'`));
+  if(th){ const a=th.querySelector(".sarrow");
+          a.textContent = isDef ? "▼" : (SORT.dir===1?"▲":"▼");
+          if(isDef){ a.classList.add("dim"); a.title="default: announced date, newest first"; } }
+  applyView(); }
+function applyView(){
+  let v=BASEV;
+  const s=document.getElementById("stSel").value;
+  if(s==="PEND") v=v.filter(e=>e.pending_reason);
+  else if(s==="SUPER") v=v.filter(e=>e.status==="superseded");
+  else if(s==="OK") v=v.filter(e=>!e.pending_reason&&!e.reviewed_at&&e.status!=="superseded");
+  else if(s==="REV") v=v.filter(e=>e.reviewed_at&&!e.pending_reason&&e.status!=="superseded");
+  const fa=fv("announced"); if(fa) v=v.filter(e=>(`${d8(e.announced_date)} ${e.announced_date||""}`).toLowerCase().includes(fa));
+  const ft=fv("ticker"); if(ft) v=v.filter(e=>(e.ticker||"").toLowerCase().includes(ft));
+  const fn=fv("name"); if(fn) v=v.filter(e=>`${e.security_name||""} ${e.asx_name||""} ${e.entity_name||""} ${e.security_desc||""} ${e.ticker||""}`.toLowerCase().includes(fn));
+  const fe=fv("event"); if(fe) v=v.filter(e=>(e.display_name||"").toLowerCase().includes(fe));
+  const fg=fv("group"); if(fg) v=v.filter(e=>(e.event_group||"").toLowerCase().includes(fg));
+  const fnt=fv("note"); if(fnt) v=v.filter(e=>noteOf(e).toLowerCase().includes(fnt));
+  const fqEl=document.getElementById("freqSel"); const fq=fqEl?fqEl.value:""; if(fq) v=v.filter(e=>(FREQ[e.divi_freq]||"Not stated")===fq);
+  const fm=fv("amount"); if(fm) v=v.filter(e=>numMatch(e.amount_per_security,fm)||(e.currency||"").toLowerCase().includes(fm));
+  const rnv=fv("ratio_new"); if(rnv) v=v.filter(e=>numMatch(e.ratio_new,rnv));
+  const rov=fv("ratio_old"); if(rov) v=v.filter(e=>numMatch(e.ratio_old,rov));
+  const spv=fv("sub_price"); if(spv) v=v.filter(e=>e.sub_price&&numMatch(String(e.sub_price).replace(/,/g,"."),spv));
+  const fk=fv("wht"); if(fk) v=v.filter(e=>numMatch(e.wht_pct,fk));
+  const fx=fv("ex"); if(fx) v=v.filter(e=>(`${d8(e.ex_date)} ${e.ex_date||""}`).toLowerCase().includes(fx));
+  const fr2=fv("rec"); if(fr2) v=v.filter(e=>(`${d8(e.record_date)} ${e.record_date||""}`).toLowerCase().includes(fr2));
+  const fp=fv("pay"); if(fp) v=v.filter(e=>(`${d8(e.pay_date)} ${e.pay_date||""}`).toLowerCase().includes(fp));
+  const frv=fv("reinv"); if(frv) v=v.filter(e=>reinv(e).toLowerCase().includes(frv));
+  const fs=fv("stat"); if(fs) v=v.filter(e=>stOf(e)[1].toLowerCase().includes(fs));
+  const fmd=fv("mdate"); if(fmd) v=v.filter(e=>(`${d8(e.meeting_date)} ${e.meeting_date||""}`).toLowerCase().includes(fmd));
+  const f=KEYS[SORT.k];
+  VIEW=[...v].sort((a,b)=>{const x=f(a),y=f(b);return (x<y?-1:x>y?1:0)*SORT.dir;});
+  page=0; renderAll();
+}
+
+async function boot(){
+  DATA=await (await fetch(DP()+"events.json?ts="+Date.now())).json();
+  const run=DATA.scrape_runs&&DATA.scrape_runs[0];
+  document.getElementById("mkBtn").textContent=(MARKET==="nz"?"New Zealand":MARKET==="hk"?"Hong Kong":"Australia")+" ▾";
+  document.getElementById("strip").innerHTML=
+    `Last updated <b>${(DATA.generated_at||"").replace("T"," ").slice(0,16)||"—"}</b>`+
+    (MARKET==="nz"?` · NZ showcase Jun–Dec 2026 (coverage incomplete: six issuers' announcement lists are exchange-blocked) — ISIN and company name for every security are published by the exchange on its individual security page, e.g. <a href="https://www.nzx.com/companies/SML" target="_blank" rel="noopener">nzx.com/companies/SML</a>`:MARKET==="hk"?` · Hong Kong showcase Jun–Dec 2026 (dividend/distribution rows from HKEXnews prescribed forms EF001/EF002; meeting rows parsed from announcement titles; other event families in progress) — ISIN and names from the exchange's own <a href="https://www.hkex.com.hk/Market-Data/Securities-Prices/Equities?sc_lang=en" target="_blank" rel="noopener">List of Securities</a> (the EF forms print no ISINs)`:``);
+  if(new URLSearchParams(location.search).get("view")==="meet") SCOPE="meet";
+  applyHead();
+  document.getElementById("navCA").classList.toggle("on",SCOPE==="ca");
+  document.getElementById("navME").classList.toggle("on",SCOPE==="meet");
+  resetView();
+  document.querySelectorAll(".filters input,.filters select").forEach(el=>el.oninput=applyView);
+}
+function evsFor(list){
+  if(SCOPE==="meet") return list.map(e=>{
+    const tr=document.createElement("tr"); tr.className="trw";
+    const sd=(e.security_desc||"");
+    const co=e.asx_name||e.security_name||(/^\d{1,2}\s+[A-Za-z]+ \d{4}$/.test(sd)?"":(sd!==e.ticker?sd:""));
+    tr.innerHTML=`<td>${d8(e.announced_date)}</td>`+
+      `<td class="tk"><a href="${SEC_URL()}${encodeURIComponent(e.ticker)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${e.ticker}</a></td>`+
+      `<td class="co">${co||"—"}</td>`+
+      `<td>${e.display_name}</td>`+
+      `<td class="num">${d8(e.meeting_date)}</td>`;
+    tr.onclick=()=>detail(tr,e);
+    return tr;
+  });
+  return list.map(e=>{
+    const tr=document.createElement("tr"); tr.className="trw";
+    tr.innerHTML=`<td>${d8(e.announced_date)}</td><td class="tk"><a href="${SEC_URL()}${encodeURIComponent(e.ticker)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${e.ticker}</a></td><td class="co">${e.asx_name||e.security_name||e.entity_name||""}</td>
+      <td>${e.event_group||"—"}</td>
+      <td>${e.display_name}${e.estimated?' <span class="tag">estimated</span>':''}</td>
+      <td>${e.caev_code==='INTR'?'<span class="hint">n/a (interest)</span>':e.caev_code==='BIDS'?'<span class="hint">n/a (buy-back)</span>':['SPLR','SPLF'].includes(e.caev_code)?'<span class="hint">n/a (reorganisation)</span>':['DECR','SOFF'].includes(e.caev_code)?'<span class="hint">n/a (capital return)</span>':['RHTS'].includes(e.caev_code)?'<span class="hint">n/a (one-off offer)</span>':e.caev_code==='EXWA'?'<span class="hint">n/a (expiry)</span>':(FREQ[e.divi_freq]||'<span class="hint">not stated</span>')}</td>
+      <td class="num">${money(e)}${e.supp_amount?`<div class="sub">supplementary ${e.supp_amount}${e.supp_currency?" "+e.supp_currency:""}</div>`:""}</td><td class="num">${e.ratio_new!=null?e.ratio_new:"—"}</td><td class="num">${e.ratio_old!=null?e.ratio_old:"—"}</td><td class="num">${e.sub_price?`${e.sub_ccy||"AUD"} ${e.sub_price}`:"—"}</td><td class="num">${wht(e)}</td><td class="num">${d8(e.ex_date)}</td><td class="num">${d8(e.record_date)}</td><td class="num">${d8(e.pay_date)}</td>
+      <td class="num">${reinv(e)}</td><td class="notecell" title="${noteOf(e).replace(/"/g,'&quot;')}">${noteShort(e)}</td><td class="statcol ${stOf(e)[0]}" title="${stOf(e)[2]||''}">${stOf(e)[1]}</td>`;
+    tr.onclick=()=>detail(tr,e);
+    return tr;
+  });
+}
+let CURRENT_LABEL="";
+function renderAll(){
+  const tb=document.getElementById("tb"); tb.innerHTML="";
+  const size=+document.getElementById("pageSize").value;
+  evsFor(VIEW.slice(page*size,(page+1)*size)).forEach(r=>tb.appendChild(r));
+  document.getElementById("mode").textContent=CURRENT_LABEL;
+  const pg=document.getElementById("pager");
+  if(VIEW.length>size){
+    const from=page*size+1, to=Math.min((page+1)*size,VIEW.length);
+    pg.innerHTML=`<button class="btn" ${page===0?"disabled":""} onclick="page--;renderAll()">← Prev</button> showing ${from}–${to} of ${VIEW.length} <button class="btn" ${(page+1)*size>=VIEW.length?"disabled":""} onclick="page++;renderAll()">Next →</button>`;
+  } else pg.innerHTML="";
+}
+function allDates(){return [...new Set(EV().map(e=>e.announced_date))].sort().reverse()}
+function resetView(){
+  const sel=document.getElementById("dateSel");
+  const dates=allDates();
+  sel.innerHTML=`<option value="ALL" selected>All dates (${EV().length})</option>`+
+    dates.map(d=>`<option value="${d}">${d8(d)}</option>`).join("");
+  document.getElementById("q").value="";
+  document.getElementById("stSel").value="ALL";
+  const fq2=document.getElementById("freqSel"); if(fq2) fq2.value="";
+  document.querySelectorAll(".filters input").forEach(el=>el.value="");
+  document.querySelectorAll(".sarrow").forEach(a=>{a.textContent="";a.classList.remove("dim")});
+  SORT={k:"announced_date",dir:-1}; annCycle=false;
+  const ath=[...document.querySelectorAll("th")].find(t=>(t.getAttribute("onclick")||"").includes("'announced_date'"));
+  if(ath){ const a=ath.querySelector(".sarrow"); a.textContent="▼"; a.classList.add("dim"); a.title="default: announced date, newest first"; }
+  page=0; pickView();
+}
+function pickView(){
+  const v=document.getElementById("dateSel").value;
+  BASEV = v==="ALL" ? [...EV()] : EV().filter(e=>e.announced_date===v);
+  CURRENT_LABEL = `${v==="ALL"?"All dates":d8(v)} — ${BASEV.length} event(s)`;
+  applyView();
+}
+function searchQ(){
+  const q=document.getElementById("q").value.trim().toUpperCase();
+  if(!q)return resetView();
+  BASEV=EV().filter(e=>e.ticker.toUpperCase()===q);
+  CURRENT_LABEL=`Security history: ${q} — ${BASEV.length} event(s) in store`;
+  applyView();
+}
+async function detail(tr,e){
+  const nx=tr.nextElementSibling;
+  if(nx&&nx.classList.contains("detail")){nx.remove();return}
+  document.querySelectorAll("tr.detail").forEach(r=>r.remove());
+  const row=document.createElement("tr"); row.className="detail";
+  const cell=document.createElement("td"); cell.colSpan=document.querySelectorAll("#evTable thead tr:first-child th").length;
+  const file=`${DP()}mt564/${MARKET==="nz"?"NZ":MARKET==="hk"?"HK":""}${e.ann_id}_${e.ticker}.txt`;
+  const ex=MARKET==="nz"?"NZX":MARKET==="hk"?"HKEXnews":"ASX";
+  cell.innerHTML=`Source: ${ex} announcement ${e.ann_id} — <a href="${e.source_page}" target="_blank" rel="noopener">view at ${ex} ↗</a> &nbsp; <button class="btn" onclick="copyMsg(this)">⧉ Copy message</button>`+
+    (SCOPE==="meet"
+      ? (e.meeting_date?`<br>Meeting date: <b>${d8(e.meeting_date)}</b>`:"")+(e.summary_note?` — ${e.summary_note}`:"")
+      : (MARKET==="nz"
+        ? ""
+        : `<br>Dividend character: <b>${e.divi_freq?FREQ[e.divi_freq]:"not stated in the announcement"}</b>`+
+        (e.declared_period?` — declared on the form as relating to <i>${e.declared_period==="none_specific"?"no specific period within the financial year":e.declared_period}</i>`:""))+
+        (e.summary_note||e.pending_reason||e.franked_pct!=null||e.wht_pct!=null?`<br>Full note: ${noteOf(e)}`:""))+
+    (e.pending_reason?`<br><b style="color:var(--warn)">Pending human check:</b> ${e.pending_reason}`:"")+
+    (e.reviewed_at?`<br>Reviewed by operator: ${e.reviewed_at}`:"");
+  const pre=document.createElement("pre"); pre.textContent="loading…"; cell.appendChild(pre); row.appendChild(cell);
+  tr.after(row);
+  try{ const r=await fetch(file);
+    pre.textContent=r.ok?await r.text():"(no MT564 message generated for this event type — informational notice; see source page)";
+  }catch(_){ pre.textContent="(message file not generated for this event)" }
+}
+function copyMsg(btn){
+  const pre=btn.closest("td").querySelector("pre");
+  navigator.clipboard.writeText(pre.textContent).then(()=>{btn.textContent="✓ copied";setTimeout(()=>btn.textContent="⧉ Copy message",1500)});
+}
+boot();
+</script>
+</body>
+</html>

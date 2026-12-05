@@ -1,0 +1,16 @@
+:20C::CORP//03150290
+:23G:NEWM
+:22F::CAEV//SPLR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:22F::CAOP//SECU
+:98A::XDTE//2026-12-09
+:98A::LTRD//2026-12-08
+:98A::RDDT//2026-12-10
+:98A::PAYD//2026-12-17
+:92D::NEWO//1,/50,
+:16R:ADDINFO
+:70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION DUBAAZ EVERY 50 INTO 1; EFF 2026-12-07; ROUND Appendix 3A.3 - Notification of security consolidation or split; ON ISSUE 33,333,333 TO 666,667
+:16S:ADDINFO
+
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03150290) — see source page for original.

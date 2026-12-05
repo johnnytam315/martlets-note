@@ -1,0 +1,61 @@
+{
+ "generated_at": "2026-12-05T08:03:47",
+ "market": "HKEX",
+ "total_events": 7596,
+ "securities": 17067,
+ "first_ann": "2026-06-01",
+ "last_ann": "2026-12-04",
+ "link_rows": 11978,
+ "link_days": null,
+ "families": [
+  {
+   "name": "Notice of Meeting",
+   "events": 3387,
+   "first": "2026-06-01",
+   "last": "2026-12-04",
+   "code": "MEET"
+  },
+  {
+   "name": "Poll Results of Meeting",
+   "events": 2552,
+   "first": "2026-06-01",
+   "last": "2026-12-04",
+   "code": "OMET"
+  },
+  {
+   "name": "Fund Distribution",
+   "events": 1335,
+   "first": "2026-06-01",
+   "last": "2026-12-04",
+   "code": "DVCA"
+  },
+  {
+   "name": "Rights Issue",
+   "events": 254,
+   "first": "2026-06-02",
+   "last": "2026-12-04",
+   "code": "RHTS"
+  },
+  {
+   "name": "Cash Dividend with scrip option",
+   "events": 54,
+   "first": "2026-06-08",
+   "last": "2026-12-02",
+   "code": "DVOP"
+  },
+  {
+   "name": "Share sub-division",
+   "events": 13,
+   "first": "2026-06-26",
+   "last": "2026-11-09",
+   "code": "SPLF"
+  },
+  {
+   "name": "Share consolidation",
+   "events": 1,
+   "first": "2026-12-01",
+   "last": "2026-12-01",
+   "code": "SPLR"
+  }
+ ]
+}

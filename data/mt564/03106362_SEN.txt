@@ -1,0 +1,16 @@
+:20C::CORP//03106362
+:23G:NEWM
+:22F::CAEV//DECR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:22F::CAOP//CASH
+:98A::XDTE//20260730
+:98A::VALU//20260728
+:98A::RDTE//20260731
+:98A::PAYD//20260807
+:92F::GRSS//AUD0,21110000
+:16R:ADDINFO
+:70E::ADTX//ASX APPENDIX 3A.4 CASH RETURN OF CAPITAL SEN; PER SECURITY AUD 0,21110000; EFFECTIVE 20260728; SOURCE Senetas has a positive operating cash flow outlook, a strong balance sheet and a strong current cash balance which is in; ANNOUNCED 20260622
+:16S:ADDINFO
+
+SOURCE: ASX Appendix 3A.1 (announcement 03106362) — see source page for original.
