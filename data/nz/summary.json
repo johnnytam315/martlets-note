@@ -1,30 +1,30 @@
 {
- "generated_at": "2026-12-06T21:37:52",
+ "generated_at": "2026-12-07T05:03:40",
  "market": "NZX",
- "total_events": 505,
+ "total_events": 506,
  "securities": 323,
  "first_ann": "2026-06-01",
- "last_ann": "2026-12-03",
- "link_rows": 1145,
+ "last_ann": "2026-12-06",
+ "link_rows": 1146,
  "link_days": null,
  "families": [
   {
    "name": "Annual meeting",
-   "events": 350,
+   "events": 351,
    "first": "2026-06-01",
    "last": "2026-12-03",
    "code": "MEET"
   },
   {
    "name": "Repurchase / redemption",
-   "events": 68,
+   "events": 69,
    "first": "2026-06-07",
-   "last": "2026-12-03",
+   "last": "2026-12-06",
    "code": "DECR"
   },
   {
    "name": "Distribution (Half Year)",
-   "events": 55,
+   "events": 54,
    "first": "2026-06-02",
    "last": "2026-11-30",
    "code": "DVCA"
