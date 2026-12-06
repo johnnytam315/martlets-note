@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Martlet's Note — Market holidays &amp; non-trading days</title>
+<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon_48.png">
+<link rel="apple-touch-icon" href="assets/white_mark_180.png">
+<style>
+  :root{--bg:#0d1117;--panel:#161b22;--line:#2b3440;--txt:#e6edf3;--dim:#8b98a5;--acc:#4aa3ff;--ok:#3fb950;--warn:#d29922;--mono:Consolas,"JetBrains Mono",monospace;--detbg:#0a0e14;--pre:#c9d6e4;--hover:#1b2330;--btnfg:#0d1117;--card:#1c222b;--closed:#e5534b;--closedbg:rgba(229,83,75,.16);--earlybg:rgba(210,153,34,.18)}
+  [data-theme=light]{--bg:#f6f8fa;--panel:#ffffff;--line:#d0d7de;--txt:#1f2328;--dim:#57606a;--acc:#0969da;--ok:#1a7f37;--warn:#9a6700;--card:#eaeef2;--detbg:#eef2f6;--pre:#1f2328;--hover:#eaeef2;--btnfg:#ffffff;--closed:#cf222e;--closedbg:rgba(207,34,46,.10);--earlybg:rgba(154,103,0,.12)}
+  .thbtn{font-family:inherit;font-size:10.5px;border:1px solid var(--line);color:var(--dim);background:var(--panel);border-radius:99px;padding:3px 10px;cursor:pointer;vertical-align:middle}
+  .thbtn:hover{color:var(--txt)}
+  a.brand{text-decoration:none;color:inherit}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.5 "Segoe UI",system-ui,sans-serif}
+  .wrap{max-width:none;margin:0;padding:12px 16px}
+  header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+  .brand{display:flex;gap:10px;align-items:baseline}.brand h1{font-size:19px;margin:0}.jp{color:var(--dim);font-size:13px}
+  .mkt{display:inline-flex;gap:4px;align-items:center;border:1px solid var(--line);border-radius:8px;padding:4px 10px;background:var(--panel)}
+  .switch{display:flex;flex-wrap:wrap;gap:2px;align-items:center;margin:14px 0 4px;border-bottom:1px solid var(--line);padding-bottom:10px}
+  .switch a{color:var(--dim);text-decoration:none;font-size:13.5px;padding:6px 14px;border-radius:6px}
+  .switch a.on{color:var(--txt);background:var(--panel)}
+  .switch a:hover{color:var(--txt)}
+  .mktsep{color:var(--line);padding:0 8px}
+  .mkdrop{position:relative}
+  .mk{background:none;border:1px solid var(--line);border-radius:6px;color:var(--txt);font-size:13px;padding:6px 12px;cursor:pointer;font-family:inherit}
+  .mkmenu{display:none;position:absolute;top:110%;left:0;z-index:30;background:var(--panel);border:1px solid var(--line);border-radius:8px;min-width:340px;padding:6px;box-shadow:0 6px 20px rgba(0,0,0,.45)}
+  .mkmenu.open{display:block}
+  .mkmenu div{padding:7px 10px;font-size:12.5px;color:var(--dim);border-radius:6px}
+  .mkmenu div:hover{background:var(--card);color:var(--txt)}
+  .mkmenu div.planned:hover{background:transparent;color:var(--dim)}
+  .badge{font-size:10.5px;border:1px solid var(--warn);color:var(--warn);border-radius:99px;padding:2px 9px}
+  .strip{color:var(--dim);font-size:12.5px;margin:12px 0}.strip b{color:var(--txt)}
+  h2{font-size:15.5px;margin:22px 0 4px}
+  h2 small{color:var(--dim);font-weight:400;font-size:12px}
+  .legend{display:flex;flex-wrap:wrap;gap:14px;color:var(--dim);font-size:12px;margin:6px 0 2px}
+  .sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:5px}
+  .yearsw{display:flex;gap:4px;margin:10px 0 2px}
+  .yearsw button{background:var(--panel);border:1px solid var(--line);color:var(--dim);border-radius:6px;padding:5px 14px;font-size:13px;cursor:pointer;font-family:inherit}
+  .yearsw button.on{color:var(--txt);border-color:var(--acc)}
+  .calgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-top:10px}
+  .mo{border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:8px 9px}
+  .mo h3{margin:2px 0 6px;font-size:12.5px}
+  .mo .dow{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;color:var(--dim);font-size:9.5px;text-align:center}
+  .mo .days{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;margin-top:2px}
+  .mo .days span{display:block;text-align:center;font-size:11px;padding:3px 0;border-radius:4px;color:var(--dim)}
+  .mo .days span.hol{background:var(--closedbg);color:var(--closed);font-weight:700;border:1px solid var(--closed)}
+  .mo .days span.ear{background:var(--earlybg);color:var(--warn);font-weight:600;border:1px solid var(--warn)}
+  .mo .days span.opn{border:1px dashed var(--dim);color:var(--txt)}
+  table{width:100%;border-collapse:collapse;font-size:13px;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:8px}
+  th{font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.4px;color:var(--dim);text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}
+  td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  .dt{font:12.5px var(--mono);white-space:nowrap}
+  .s-c{color:var(--closed);font-weight:600;font-size:12px}
+  .s-e{color:var(--warn);font-weight:600;font-size:12px}
+  .s-o{color:var(--dim);font-size:12px}
+  .note{color:var(--dim);font-size:12px}
+  a{color:var(--acc)}
+  footer{border-top:1px solid var(--line);margin-top:20px;padding:12px 0 26px;font-size:11px;color:var(--dim)}
+  @media(max-width:900px){table{display:block;overflow-x:auto;white-space:nowrap}}
+</style>
+<script>
+try{if(localStorage.getItem('mn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}
+function toggleTheme(){var r=document.documentElement,l=r.getAttribute('data-theme')==='light';if(l)r.removeAttribute('data-theme');else r.setAttribute('data-theme','light');try{localStorage.setItem('mn-theme',l?'dark':'light')}catch(e){}themeInit();}
+function themeInit(){var b=document.getElementById('thBtn');if(b)b.textContent=(document.documentElement.getAttribute('data-theme')==='light')?'● Dark':'○ Light';var m=document.getElementById('markImg');if(m)m.src=(document.documentElement.getAttribute('data-theme')==='light')?'assets/navy_mark_512.png':'assets/white_mark_64.png';var l=document.getElementById('logoHome');if(l)l.href='index.html';}
+document.addEventListener('DOMContentLoaded',themeInit);
+</script></head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" id="logoHome" href="index.html"><img id="markImg" src="assets/white_mark_64.png" alt="Martlet's Note mark" style="height:30px;vertical-align:middle"><h1>Market Holidays</h1><span class="jp">exchange closures &amp; non-trading days</span></a>
+    <span style="display:inline-flex;gap:8px;align-items:center"><span class="badge">Prototype Demo Only</span><button class="thbtn" id="thBtn" onclick="toggleTheme()" title="Switch colour theme">○ Light</button></span>
+  </header>
+  <div class="switch">
+    <div class="mkdrop">
+      <button class="mk" onclick="document.getElementById('mkMenu').classList.toggle('open')">Markets ▾</button>
+      <div class="mkmenu" id="mkMenu">
+        <div onclick="location.href='index.html'"><b>Australia — ASX</b></div>
+        <div onclick="location.href='index.html?m=nz'"><b>New Zealand — NZX</b></div>
+        <div onclick="location.href='index.html?m=hk'"><b>Hong Kong — HKEX</b></div>
+        <div class="planned"><b>Singapore — SGX</b> <span style="font-size:10.5px;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:1px 7px">planned</span></div>
+        <div class="planned"><b>Vietnam — HOSE / HNX</b> <span style="font-size:10.5px;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:1px 7px">planned</span></div>
+      </div>
+    </div>
+    <span class="mktsep">|</span>
+    <a href="index.html">Corporate Actions</a>
+    <a href="index.html?view=meet">Meetings</a>
+    <span class="mktsep">|</span>
+    <a href="announcements.html">Announcements</a>
+    <a href="holidays.html" class="on">Holidays</a>
+    <a href="coverage.html">Coverage</a>
+    <a href="about.html">About</a>
+  </div>
+
+  <div class="strip" id="strip">loading…</div>
+  <div class="legend">
+    <span><span class="sw" style="background:var(--closedbg);border:1px solid var(--closed)"></span>Market closed</span>
+    <span><span class="sw" style="background:var(--earlybg);border:1px solid var(--warn)"></span>Early / abbreviated close</span>
+    <span><span class="sw" style="border:1px dashed var(--dim)"></span>Public holiday — market open</span>
+  </div>
+  <div class="yearsw" id="yearsw"></div>
+  <div id="body">loading holidays…</div>
+
+  <footer>
+    Every closure below is copied from the exchange's own published calendar —
+    nothing is inferred. Weekends (Sat/Sun) are non-trading days in all markets
+    and are not repeated here. Ad-hoc suspensions (e.g. typhoon days in Hong
+    Kong) are announced separately by the exchange and may not yet appear.
+    The exchange calendars are re-fetched every hour; the "Last Updated" time
+    above is the last successful fetch.
+  </footer>
+</div>
+<script>
+var DATA=null,YEAR=null;
+var MON=["January","February","March","April","May","June","July","August","September","October","November","December"];
+function esc(s){return (s==null?"":String(s)).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function years(){var ys={};DATA.markets.forEach(function(m){Object.keys(m.years).forEach(function(y){ys[y]=1})});return Object.keys(ys).sort()}
+function render(){
+  document.getElementById("yearsw").innerHTML=years().map(function(y){return '<button class="'+(y===YEAR?"on":"")+'" onclick="setYear(\''+y+'\')">'+y+'</button>'}).join("");
+  var h="",now=new Date();
+  DATA.markets.forEach(function(m){
+    var rows=(m.years[YEAR]||[]);
+    h+='<h2>'+esc(m.name)+' <small>· '+esc(m.tz)+' · '+rows.length+' special days in '+YEAR+'</small></h2>';
+    if(!rows.length){h+='<p class="note">No calendar data published for this year yet.</p>';return}
+    // calendar grid
+    var hol={};rows.forEach(function(r){hol[r.d]=r});
+    var y=+YEAR,g='<div class="calgrid">';
+    for(var mo=0;mo<12;mo++){
+      var first=new Date(y,mo,1),dow=(first.getDay()+6)%7,dim=new Date(y,mo+1,0).getDate();
+      g+='<div class="mo"><h3>'+MON[mo]+'</h3><div class="dow"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div><div class="days">';
+      for(var k=0;k<dow;k++)g+='<span></span>';
+      for(var d=1;d<=dim;d++){
+        var ds=y+"-"+("0"+(mo+1)).slice(-2)+"-"+("0"+d).slice(-2),r=hol[ds],cls="",tip="";
+        if(r){cls=r.s==="CLOSED"?' class="hol"':(r.s==="EARLY"?' class="ear"':' class="opn"');
+              tip=' title="'+esc(r.n)+(r.note?" — "+esc(r.note):"")+'"'}
+        g+='<span'+cls+tip+'>'+d+'</span>';
+      }
+      g+='</div></div>';
+    }
+    h+=g+'</div>';
+    // list table
+    h+='<table><thead><tr><th>Date</th><th>Day</th><th>Holiday / event</th><th>Market status</th><th>Note</th></tr></thead><tbody>';
+    rows.forEach(function(r){
+      var wd=new Date(r.d+"T12:00:00").toLocaleDateString("en-GB",{weekday:"long"});
+      var sc=r.s==="CLOSED"?'<span class="s-c">Closed</span>':(r.s==="EARLY"?'<span class="s-e">Early close</span>':'<span class="s-o">Open (observed)</span>');
+      h+='<tr><td class="dt">'+esc(r.d)+'</td><td>'+wd+'</td><td>'+esc(r.n||"")+'</td><td>'+sc+'</td><td class="note">'+esc(r.note||"")+'</td></tr>';
+    });
+    h+='</tbody></table>';
+  });
+  document.getElementById("body").innerHTML=h;
+}
+function setYear(y){YEAR=y;render()}
+fetch("data/holidays.json").then(function(r){return r.json()}).then(function(d){
+  DATA=d;var ys=years();
+  YEAR=(ys.indexOf(String(new Date().getFullYear()))>=0)?String(new Date().getFullYear()):ys[0];
+  document.getElementById("strip").innerHTML="Last Updated: <b>"+esc(DATA.generated)+"</b> (exchange calendars re-checked hourly)";
+  render();
+}).catch(function(e){document.getElementById("body").textContent="Could not load holidays data: "+e});
+</script>
+</body>
+</html>
