@@ -39,15 +39,22 @@
   .yearsw{display:flex;gap:4px;margin:10px 0 2px}
   .yearsw button{background:var(--panel);border:1px solid var(--line);color:var(--dim);border-radius:6px;padding:5px 14px;font-size:13px;cursor:pointer;font-family:inherit}
   .yearsw button.on{color:var(--txt);border-color:var(--acc)}
-  .calgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin-top:10px}
-  .mo{border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:8px 9px}
-  .mo h3{margin:2px 0 6px;font-size:12.5px}
-  .mo .dow{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;color:var(--dim);font-size:9.5px;text-align:center}
-  .mo .days{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;margin-top:2px}
-  .mo .days span{display:block;text-align:center;font-size:11px;padding:3px 0;border-radius:4px;color:var(--dim)}
-  .mo .days span.hol{background:var(--closedbg);color:var(--closed);font-weight:700;border:1px solid var(--closed)}
-  .mo .days span.ear{background:var(--earlybg);color:var(--warn);font-weight:600;border:1px solid var(--warn)}
-  .mo .days span.opn{border:1px dashed var(--dim);color:var(--txt)}
+  .monav{display:flex;gap:8px;align-items:center;margin:10px 0 6px}
+  .monav button{background:var(--panel);border:1px solid var(--line);color:var(--txt);border-radius:6px;padding:5px 12px;font-size:13px;cursor:pointer;font-family:inherit}
+  .monav .monlab{font-size:15px;font-weight:600;min-width:150px;text-align:center}
+  .monav .tdy{color:var(--dim);font-size:12px}
+  .cal1{max-width:980px;border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:10px 12px}
+  .cal1 .dow{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;color:var(--dim);font-size:10px;text-transform:uppercase;letter-spacing:.5px;text-align:center}
+  .cal1 .days{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:4px}
+  .cal1 .days span.cell{display:flex;flex-wrap:wrap;align-content:flex-start;gap:1px;min-height:44px;border:1px solid transparent;border-radius:6px;padding:3px 4px;font-size:11.5px;color:var(--dim);background:var(--bg)}
+  .cal1 .days span.cell b{width:100%;font-weight:400}
+  .cal1 .days span.cell.dim{background:transparent}
+  .cal1 .days span.cell.today{border-color:var(--acc)}
+  .chip{display:inline-block;height:14px;line-height:14px;font:9.5px var(--mono);border-radius:3px;padding:0 4px;margin:1px 1px auto 0;color:#fff;text-align:center}
+  .chip.au{background:#1f6feb}.chip.nz{background:#238636}.chip.hk{background:#8957e5}
+  .chip.ear{background:transparent;border:1px solid #1f6feb;color:#1f6feb}
+  .chip.nz.ear{border-color:#238636;color:#238636}.chip.hk.ear{border-color:#8957e5;color:#8957e5}
+  .chip.opn{background:transparent;border:1px dashed var(--dim);color:var(--dim)}
   table{width:100%;border-collapse:collapse;font-size:13px;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:8px}
   th{font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.4px;color:var(--dim);text-align:left;padding:9px 10px;border-bottom:1px solid var(--line)}
   td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
@@ -95,11 +102,11 @@ document.addEventListener('DOMContentLoaded',themeInit);
 
   <div class="strip" id="strip">loading…</div>
   <div class="legend">
-    <span><span class="sw" style="background:var(--closedbg);border:1px solid var(--closed)"></span>Market closed</span>
-    <span><span class="sw" style="background:var(--earlybg);border:1px solid var(--warn)"></span>Early / abbreviated close</span>
-    <span><span class="sw" style="border:1px dashed var(--dim)"></span>Public holiday — market open</span>
+    <span><span class="sw" style="background:#1f6feb"></span>Australia — ASX</span>
+    <span><span class="sw" style="background:#238636"></span>New Zealand — NZX</span>
+    <span><span class="sw" style="background:#8957e5"></span>Hong Kong — HKEX</span>
+    <span style="border-left:1px solid var(--line);padding-left:12px">solid = closed · outlined = early close · dashed = public holiday, market open</span>
   </div>
-  <div class="yearsw" id="yearsw"></div>
   <div id="body">loading holidays…</div>
 
   <footer>
@@ -112,48 +119,59 @@ document.addEventListener('DOMContentLoaded',themeInit);
   </footer>
 </div>
 <script>
-var DATA=null,YEAR=null;
+var DATA=null,VM=null;
 var MON=["January","February","March","April","May","June","July","August","September","October","November","December"];
+var MKS=[{k:"au",t:"ASX",n:"Australia — ASX"},{k:"nz",t:"NZX",n:"New Zealand — NZX"},{k:"hk",t:"HKEX",n:"Hong Kong — HKEX"}];
 function esc(s){return (s==null?"":String(s)).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
-function years(){var ys={};DATA.markets.forEach(function(m){Object.keys(m.years).forEach(function(y){ys[y]=1})});return Object.keys(ys).sort()}
+function p2(x){return ("0"+x).slice(-2)}
+function stTxt(s){return s==="CLOSED"?"Closed":(s==="EARLY"?"Early close":"Open (observed)")}
+function mv(d){VM.m+=d;if(VM.m<0){VM.m=11;VM.y--}if(VM.m>11){VM.m=0;VM.y++}render()}
+function goToday(){var t=new Date();VM={y:t.getFullYear(),m:t.getMonth()};render()}
 function render(){
-  document.getElementById("yearsw").innerHTML=years().map(function(y){return '<button class="'+(y===YEAR?"on":"")+'" onclick="setYear(\''+y+'\')">'+y+'</button>'}).join("");
-  var h="",now=new Date();
+  var y=VM.y,mo=VM.m,now=new Date();
+  var byDate={};
   DATA.markets.forEach(function(m){
-    var rows=(m.years[YEAR]||[]);
-    h+='<h2>'+esc(m.name)+' <small>· '+esc(m.tz)+' · '+rows.length+' special days in '+YEAR+'</small></h2>';
-    if(!rows.length){h+='<p class="note">No calendar data published for this year yet.</p>';return}
-    // calendar grid
-    var hol={};rows.forEach(function(r){hol[r.d]=r});
-    var y=+YEAR,g='<div class="calgrid">';
-    for(var mo=0;mo<12;mo++){
-      var first=new Date(y,mo,1),dow=(first.getDay()+6)%7,dim=new Date(y,mo+1,0).getDate();
-      g+='<div class="mo"><h3>'+MON[mo]+'</h3><div class="dow"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div><div class="days">';
-      for(var k=0;k<dow;k++)g+='<span></span>';
-      for(var d=1;d<=dim;d++){
-        var ds=y+"-"+("0"+(mo+1)).slice(-2)+"-"+("0"+d).slice(-2),r=hol[ds],cls="",tip="";
-        if(r){cls=r.s==="CLOSED"?' class="hol"':(r.s==="EARLY"?' class="ear"':' class="opn"');
-              tip=' title="'+esc(r.n)+(r.note?" — "+esc(r.note):"")+'"'}
-        g+='<span'+cls+tip+'>'+d+'</span>';
-      }
-      g+='</div></div>';
-    }
-    h+=g+'</div>';
-    // list table
-    h+='<table><thead><tr><th>Date</th><th>Day</th><th>Holiday / event</th><th>Market status</th><th>Note</th></tr></thead><tbody>';
-    rows.forEach(function(r){
-      var wd=new Date(r.d+"T12:00:00").toLocaleDateString("en-GB",{weekday:"long"});
-      var sc=r.s==="CLOSED"?'<span class="s-c">Closed</span>':(r.s==="EARLY"?'<span class="s-e">Early close</span>':'<span class="s-o">Open (observed)</span>');
-      h+='<tr><td class="dt">'+esc(r.d)+'</td><td>'+wd+'</td><td>'+esc(r.n||"")+'</td><td>'+sc+'</td><td class="note">'+esc(r.note||"")+'</td></tr>';
+    var ys=m.years[y]||[];
+    ys.forEach(function(r){
+      if(r.d.slice(5,7)===p2(mo+1)){(byDate[r.d]=byDate[r.d]||[]).push({m:m,r:r})}
     });
-    h+='</tbody></table>';
   });
+  var h='<div class="monav"><button onclick="mv(-1)" aria-label="previous month">◀</button>'
+      +'<span class="monlab">'+MON[mo]+' '+y+'</span>'
+      +'<button onclick="mv(1)" aria-label="next month">▶</button>'
+      +'<button class="tdy" onclick="goToday()">Today</button>'
+      +'<span class="note">'+Object.keys(byDate).length+' days with market closures/short sessions this month</span></div>';
+  var first=new Date(y,mo,1),dow=(first.getDay()+6)%7,dim=new Date(y,mo+1,0).getDate();
+  h+='<div class="cal1"><div class="dow"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div><div class="days">';
+  for(var k=0;k<dow;k++)h+='<span class="cell dim"></span>';
+  for(var d=1;d<=dim;d++){
+    var ds=y+"-"+p2(mo+1)+"-"+p2(d),ent=byDate[ds]||[];
+    var isT=(now.getFullYear()===y&&now.getMonth()===mo&&now.getDate()===d);
+    var tip=ent.map(function(e){return e.m.name+": "+(e.r.n||"")+" ("+stTxt(e.r.s)+(e.r.note?"; "+e.r.note:"")+")"}).join("\n");
+    h+='<span class="cell'+(isT?" today":"")+'"'+(tip?' title="'+esc(tip)+'"':'')+'><b>'+d+'</b>';
+    ent.forEach(function(e){
+      var cls=e.r.s==="EARLY"?" ear":(e.r.s==="OPEN"?" opn":"");
+      h+='<i class="chip '+e.m.key+cls+'">'+({au:"ASX",nz:"NZX",hk:"HKEX"}[e.m.key])+'</i>';
+    });
+    h+='</span>';
+  }
+  h+='</div></div>';
+  // month list
+  var rows=[];Object.keys(byDate).sort().forEach(function(ds){byDate[ds].forEach(function(e){rows.push({ds:ds,e:e})})});
+  h+='<table><thead><tr><th>Date</th><th>Day</th><th>Market</th><th>Holiday / event</th><th>Market status</th><th>Note</th></tr></thead><tbody>';
+  rows.forEach(function(x){
+    var wd=new Date(x.ds+"T12:00:00").toLocaleDateString("en-GB",{weekday:"long"});
+    var s=x.e.r.s;
+    var sc=s==="CLOSED"?'<span class="s-c">Closed</span>':(s==="EARLY"?'<span class="s-e">Early close</span>':'<span class="s-o">Open (observed)</span>');
+    h+='<tr><td class="dt">'+esc(x.ds)+'</td><td>'+wd+'</td><td>'+esc(x.e.m.name)+'</td><td>'+esc(x.e.r.n||"")+'</td><td>'+sc+'</td><td class="note">'+esc(x.e.r.note||"")+'</td></tr>';
+  });
+  if(!rows.length)h+='<tr><td colspan="6" class="note">No holiday data published for this month yet.</td></tr>';
+  h+='</tbody></table>';
   document.getElementById("body").innerHTML=h;
 }
-function setYear(y){YEAR=y;render()}
 fetch("data/holidays.json").then(function(r){return r.json()}).then(function(d){
-  DATA=d;var ys=years();
-  YEAR=(ys.indexOf(String(new Date().getFullYear()))>=0)?String(new Date().getFullYear()):ys[0];
+  DATA=d;
+  var t=new Date();VM={y:t.getFullYear(),m:t.getMonth()};
   document.getElementById("strip").innerHTML="Last Updated: <b>"+esc(DATA.generated)+"</b> (exchange calendars re-checked hourly)";
   render();
 }).catch(function(e){document.getElementById("body").textContent="Could not load holidays data: "+e});
