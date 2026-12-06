@@ -1,0 +1,19 @@
+:20C::CORP//03151742
+:23G:NEWM
+:22F::CAEV//MEET
+:22F::CAMV//VOLU
+:25D::PROC//COMP
+:22F::CAOP//CONN
+:22F::CAOP//CONY
+:22F::CAOP//ABST
+:22F::CAOP//NOAC
+:22F::CAOP//PROX
+:22F::CAOP//SPLI
+:98A::MEET//20261130
+:98C::RDTE//20261128
+:94G::MEET//Virtual/online meeting
+:16R:ADDINFO
+:70E::ADTX//13 OCTOBER 2026; TIME 10:00AM (WST); PLACE VIRTUAL/ONLINE MEETING; AGENDA (10): 1: REMUNERATION REPORT ..................................................................................................4; 2: RE-ELECTION OF MR KONG LEE AS DIRECTOR .......................................................................5; 3: RE-ELECTION OF MR RUSSELL CLARK AS DIRECTOR ...................................................................5; 4: APPOINTMENT OF GRANT THORNTON AS AUDITOR
+:16S:ADDINFO
+
+SOURCE: ASX Appendix 3A.1 (announcement 03151742) — see source page for original.

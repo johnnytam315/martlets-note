@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-06T21:37:47",
+ "generated_at": "2026-12-07T04:52:06",
  "market": "ASX",
- "total_events": 5812,
+ "total_events": 7474,
  "securities": 574,
- "first_ann": "2021-08-16",
+ "first_ann": "2021-07-09",
  "last_ann": "2026-12-03",
  "link_rows": 122153,
  "link_days": 236,
  "families": [
   {
    "name": "Annual general meeting",
-   "events": 1638,
+   "events": 3023,
    "first": "2026-01-05",
    "last": "2026-12-02",
    "code": "MEET"
@@ -31,7 +31,7 @@
   },
   {
    "name": "General meeting",
-   "events": 682,
+   "events": 751,
    "first": "2026-01-02",
    "last": "2026-12-01",
    "code": "OMET"
@@ -44,11 +44,25 @@
    "code": "SPLR"
   },
   {
+   "name": "Buy-back - Employee/Selective",
+   "events": 389,
+   "first": "2021-07-09",
+   "last": "2026-12-02",
+   "code": "BIDS"
+  },
+  {
    "name": "Interest Payment",
-   "events": 224,
+   "events": 225,
    "first": "2026-01-06",
-   "last": "2026-11-24",
+   "last": "2026-12-03",
    "code": "INTR"
+  },
+  {
+   "name": "Extraordinary general meeting",
+   "events": 211,
+   "first": "2026-01-02",
+   "last": "2026-11-24",
+   "code": "XMET"
   },
   {
    "name": "Entitlement offer (rights)",
@@ -56,20 +70,6 @@
    "first": "2026-01-07",
    "last": "2026-12-01",
    "code": "RHTS"
-  },
-  {
-   "name": "Extraordinary general meeting",
-   "events": 198,
-   "first": "2026-01-02",
-   "last": "2026-11-17",
-   "code": "XMET"
-  },
-  {
-   "name": "Buy-back - Employee/Selective",
-   "events": 195,
-   "first": "2021-08-16",
-   "last": "2026-12-02",
-   "code": "BIDS"
   },
   {
    "name": "Cash Dividend (update)",
