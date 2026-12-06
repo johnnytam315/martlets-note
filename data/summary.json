@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-05T02:25:49",
+ "generated_at": "2026-12-06T08:13:40",
  "market": "ASX",
- "total_events": 3101,
- "securities": 112,
+ "total_events": 3470,
+ "securities": 381,
  "first_ann": "2021-08-16",
  "last_ann": "2026-12-03",
  "link_rows": 122153,
@@ -37,6 +37,13 @@
    "code": "INTR"
   },
   {
+   "name": "Cash Dividend",
+   "events": 216,
+   "first": "2026-01-02",
+   "last": "2026-12-01",
+   "code": "DVCA"
+  },
+  {
    "name": "Entitlement offer (rights)",
    "events": 210,
    "first": "2026-01-07",
@@ -49,6 +56,13 @@
    "first": "2026-01-02",
    "last": "2026-11-17",
    "code": "XMET"
+  },
+  {
+   "name": "Cash Dividend (update)",
+   "events": 146,
+   "first": "2026-01-05",
+   "last": "2026-12-02",
+   "code": "DVOP"
   },
   {
    "name": "Buy-back - Employee/Selective",
@@ -65,18 +79,18 @@
    "code": "EXWA"
   },
   {
-   "name": "Return of Capital (in-specie)",
-   "events": 19,
-   "first": "2026-03-23",
-   "last": "2026-11-24",
-   "code": "SOFF"
+   "name": "Cash Dividend (update)",
+   "events": 40,
+   "first": "2026-01-02",
+   "last": "2026-12-02",
+   "code": "DRIP"
   },
   {
-   "name": "Cash Dividend",
-   "events": 18,
-   "first": "2026-11-25",
-   "last": "2026-12-01",
-   "code": "DVCA"
+   "name": "Return of Capital (in-specie)",
+   "events": 20,
+   "first": "2026-03-23",
+   "last": "2026-12-03",
+   "code": "SOFF"
   },
   {
    "name": "Bonus issue",
@@ -93,25 +107,11 @@
    "code": "DECR"
   },
   {
-   "name": "Cash Dividend (update)",
-   "events": 12,
-   "first": "2026-11-25",
-   "last": "2026-12-02",
-   "code": "DVOP"
-  },
-  {
    "name": "Court meeting",
    "events": 6,
    "first": "2026-02-10",
    "last": "2026-12-03",
    "code": "CMET"
-  },
-  {
-   "name": "Cash Dividend (update)",
-   "events": 4,
-   "first": "2026-11-25",
-   "last": "2026-12-02",
-   "code": "DRIP"
   }
  ]
 }
