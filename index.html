@@ -421,7 +421,7 @@ async function detail(tr,e){
   document.querySelectorAll("tr.detail").forEach(r=>r.remove());
   const row=document.createElement("tr"); row.className="detail";
   const cell=document.createElement("td"); cell.colSpan=document.querySelectorAll("#evTable thead tr:first-child th").length;
-  const file=`${DP()}mt564/${MARKET==="nz"?"NZ":MARKET==="hk"?"HK":""}${e.ann_id}_${e.ticker}.txt`;
+  const file=`${DP()}mt564/${e.mtfile||((MARKET==="nz"?"NZ":MARKET==="hk"?"HK":"")+e.ann_id+"_"+e.ticker+".txt")}`;
   const ex=MARKET==="nz"?"NZX":MARKET==="hk"?"HKEXnews":"ASX";
   cell.innerHTML=`Source: ${ex} announcement ${e.ann_id} — <a href="${e.source_page}" target="_blank" rel="noopener">view at ${ex} ↗</a> &nbsp; <button class="btn" onclick="copyMsg(this)">⧉ Copy message</button>`+
     (SCOPE==="meet"

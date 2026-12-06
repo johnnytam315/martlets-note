@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T13:22:15",
+ "generated_at": "2026-12-06T21:37:52",
  "market": "NZX",
  "note": "Academic experiment. Verify against the exchange original — used at your own risk. NZ showcase: Jun-Dec 2026 (coverage incomplete: six issuers' announcement lists are blocked by the exchange for automated fetching; their events may be missing). ISIN and company name for any NZX security are published by the exchange on its individual security page, e.g. https://www.nzx.com/companies/SML.",
  "events": [
@@ -43,7 +43,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ484977_DGL.txt"
   },
   {
    "ann_id": 484980,
@@ -85,7 +86,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ484980_GNZ.txt"
   },
   {
    "ann_id": 484982,
@@ -127,7 +129,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ484982_SML.txt"
   },
   {
    "ann_id": 485043,
@@ -169,7 +172,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ485043_SML.txt"
   },
   {
    "ann_id": 484894,
@@ -211,7 +215,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ484894_GNZ.txt"
   },
   {
    "ann_id": 484812,
@@ -253,7 +258,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ484812_GNZ.txt"
   },
   {
    "ann_id": 484825,
@@ -295,7 +301,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ484825_PCT.txt"
   },
   {
    "ann_id": 484741,
@@ -337,7 +344,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ484741_GNZ.txt"
   },
   {
    "ann_id": 484736,
@@ -379,7 +387,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ484736_PCT.txt"
   },
   {
    "ann_id": 484724,
@@ -421,7 +430,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484724_PHL.txt"
   },
   {
    "ann_id": 484635,
@@ -463,7 +473,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ484635_GNZ.txt"
   },
   {
    "ann_id": 484639,
@@ -505,7 +516,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ484639_PCT.txt"
   },
   {
    "ann_id": 484623,
@@ -547,7 +559,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ484623_WHS.txt"
   },
   {
    "ann_id": 484554,
@@ -589,7 +602,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ484554_GNZ.txt"
   },
   {
    "ann_id": 484542,
@@ -631,7 +645,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ484542_MKR.txt"
   },
   {
    "ann_id": 484536,
@@ -673,7 +688,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ484536_SCT.txt"
   },
   {
    "ann_id": 484543,
@@ -715,7 +731,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ484543_SCT.txt"
   },
   {
    "ann_id": 484561,
@@ -757,7 +774,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ484561_WHS.txt"
   },
   {
    "ann_id": 484560,
@@ -799,7 +817,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484560_WKSHA.txt"
   },
   {
    "ann_id": 484461,
@@ -841,7 +860,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ484461_GNZ.txt"
   },
   {
    "ann_id": 484428,
@@ -883,7 +903,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ484428_KMD.txt"
   },
   {
    "ann_id": 484361,
@@ -925,7 +946,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ484361_GNZ.txt"
   },
   {
    "ann_id": 484363,
@@ -967,7 +989,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ484363_KMD.txt"
   },
   {
    "ann_id": 484329,
@@ -1009,7 +1032,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484329_BRM.txt"
   },
   {
    "ann_id": 484328,
@@ -1051,7 +1075,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484328_KFL.txt"
   },
   {
    "ann_id": 484330,
@@ -1093,7 +1118,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484330_MLN.txt"
   },
   {
    "ann_id": 484243,
@@ -1135,7 +1161,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ484243_STU.txt"
   },
   {
    "ann_id": 484274,
@@ -1177,7 +1204,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ484274_STU.txt"
   },
   {
    "ann_id": 484179,
@@ -1219,7 +1247,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484179_GNZ.txt"
   },
   {
    "ann_id": 484235,
@@ -1261,7 +1290,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ484235_LOC.txt"
   },
   {
    "ann_id": 484134,
@@ -1303,7 +1333,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484134_AGG.txt"
   },
   {
    "ann_id": 484115,
@@ -1345,7 +1376,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484115_APA.txt"
   },
   {
    "ann_id": 484120,
@@ -1387,7 +1419,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484120_ASD.txt"
   },
   {
    "ann_id": 484121,
@@ -1429,7 +1462,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484121_ASP.txt"
   },
   {
    "ann_id": 484122,
@@ -1471,7 +1505,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484122_ASR.txt"
   },
   {
    "ann_id": 484117,
@@ -1513,7 +1548,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484117_AUS.txt"
   },
   {
    "ann_id": 484148,
@@ -1555,7 +1591,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484148_BOT.txt"
   },
   {
    "ann_id": 484144,
@@ -1597,7 +1634,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484144_BTC.txt"
   },
   {
    "ann_id": 484127,
@@ -1639,7 +1677,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484127_DIV.txt"
   },
   {
    "ann_id": 484149,
@@ -1651,7 +1690,7 @@
    "display_name": "Taxable bonus issue (Half Year,Bonus Issue,Taxable)",
    "event_kind": "bonus",
    "estimated": 0,
-   "amount_per_security": "0.00149260",
+   "amount_per_security": "0.01288445",
    "currency": "NZD",
    "franked_pct": null,
    "tax_rate": null,
@@ -1674,14 +1713,15 @@
    "divi_freq": null,
    "pending_reason": null,
    "reviewed_at": null,
-   "summary_note": "imputed 28%; credit per security 0.00041793; PIE excluded amount 0.00000000; DRP applies; NRWT applies for non-resident holders (holder-dependent; DTA may reduce)",
+   "summary_note": "gross taxable per security 0.00149260 (bonus issue component not taxable); imputed 28%; credit per security 0.00041793; PIE excluded amount 0.00000000; DRP applies; NRWT applies for non-resident holders (holder-dependent; DTA may reduce)",
    "meeting_date": null,
    "ratio_new": null,
    "ratio_old": null,
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484149_EMF.txt"
   },
   {
    "ann_id": 484147,
@@ -1723,7 +1763,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484147_EMG.txt"
   },
   {
    "ann_id": 484146,
@@ -1765,7 +1806,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484146_ESG.txt"
   },
   {
    "ann_id": 484119,
@@ -1807,7 +1849,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484119_EUF.txt"
   },
   {
    "ann_id": 484145,
@@ -1849,7 +1892,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484145_EUG.txt"
   },
   {
    "ann_id": 484126,
@@ -1891,7 +1935,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484126_FNZ.txt"
   },
   {
    "ann_id": 484132,
@@ -1933,7 +1978,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484132_GBF.txt"
   },
   {
    "ann_id": 484131,
@@ -1975,7 +2021,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484131_GGB.txt"
   },
   {
    "ann_id": 484139,
@@ -2017,7 +2064,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484139_GLD.txt"
   },
   {
    "ann_id": 484142,
@@ -2029,7 +2077,7 @@
    "display_name": "Taxable bonus issue (Half Year,Bonus Issue,Taxable)",
    "event_kind": "bonus",
    "estimated": 0,
-   "amount_per_security": "0.13453912",
+   "amount_per_security": "0.05164951",
    "currency": "NZD",
    "franked_pct": null,
    "tax_rate": null,
@@ -2052,14 +2100,15 @@
    "divi_freq": null,
    "pending_reason": null,
    "reviewed_at": null,
-   "summary_note": "imputed 28%; credit per security 0.03767095; PIE excluded amount 0.00000000; DRP applies; NRWT applies for non-resident holders (holder-dependent; DTA may reduce)",
+   "summary_note": "gross taxable per security 0.13453912 (bonus issue component not taxable); imputed 28%; credit per security 0.03767095; PIE excluded amount 0.00000000; DRP applies; NRWT applies for non-resident holders (holder-dependent; DTA may reduce)",
    "meeting_date": null,
    "ratio_new": null,
    "ratio_old": null,
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484142_GPR.txt"
   },
   {
    "ann_id": 484143,
@@ -2071,7 +2120,7 @@
    "display_name": "Taxable bonus issue (Half Year,Bonus Issue,Taxable)",
    "event_kind": "bonus",
    "estimated": 0,
-   "amount_per_security": "0.04165082",
+   "amount_per_security": "0.06310057",
    "currency": "NZD",
    "franked_pct": null,
    "tax_rate": null,
@@ -2094,14 +2143,15 @@
    "divi_freq": null,
    "pending_reason": null,
    "reviewed_at": null,
-   "summary_note": "imputed 28%; credit per security 0.01166223; PIE excluded amount 0.00000000; DRP applies; NRWT applies for non-resident holders (holder-dependent; DTA may reduce)",
+   "summary_note": "gross taxable per security 0.04165082 (bonus issue component not taxable); imputed 28%; credit per security 0.01166223; PIE excluded amount 0.00000000; DRP applies; NRWT applies for non-resident holders (holder-dependent; DTA may reduce)",
    "meeting_date": null,
    "ratio_new": null,
    "ratio_old": null,
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484143_INF.txt"
   },
   {
    "ann_id": 484138,
@@ -2143,7 +2193,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484138_JPN.txt"
   },
   {
    "ann_id": 484140,
@@ -2185,7 +2236,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484140_LIV.txt"
   },
   {
    "ann_id": 484130,
@@ -2227,7 +2279,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484130_MDZ.txt"
   },
   {
    "ann_id": 484125,
@@ -2269,7 +2322,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484125_MZY.txt"
   },
   {
    "ann_id": 484158,
@@ -2311,7 +2365,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ484158_NFF.txt"
   },
   {
    "ann_id": 484137,
@@ -2353,7 +2408,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484137_NGB.txt"
   },
   {
    "ann_id": 484128,
@@ -2395,7 +2451,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484128_NPF.txt"
   },
   {
    "ann_id": 484112,
@@ -2407,7 +2464,7 @@
    "display_name": "Taxable bonus issue (Full Year,Quarterly,Bonus Issue,Taxable)",
    "event_kind": "bonus",
    "estimated": 0,
-   "amount_per_security": "0.02708763",
+   "amount_per_security": "0.01950309",
    "currency": "NZD",
    "franked_pct": null,
    "tax_rate": null,
@@ -2430,14 +2487,15 @@
    "divi_freq": null,
    "pending_reason": null,
    "reviewed_at": null,
-   "summary_note": "imputed 28%; credit per security 0.00758454; RWT per security 0.00000000; PIE excluded amount 0.00000000; DRP applies; NRWT applies for non-resident holders (holder-dependent; DTA may reduce)",
+   "summary_note": "gross taxable per security 0.02708763 (bonus issue component not taxable); imputed 28%; credit per security 0.00758454; RWT per security 0.00000000; PIE excluded amount 0.00000000; DRP applies; NRWT applies for non-resident holders (holder-dependent; DTA may reduce)",
    "meeting_date": null,
    "ratio_new": null,
    "ratio_old": null,
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484112_NZB.txt"
   },
   {
    "ann_id": 484118,
@@ -2479,7 +2537,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484118_NZC.txt"
   },
   {
    "ann_id": 484123,
@@ -2521,7 +2580,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484123_NZG.txt"
   },
   {
    "ann_id": 484124,
@@ -2563,7 +2623,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484124_OZY.txt"
   },
   {
    "ann_id": 484153,
@@ -2605,7 +2666,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ484153_PCT.txt"
   },
   {
    "ann_id": 484107,
@@ -2647,7 +2709,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ484107_SKT.txt"
   },
   {
    "ann_id": 484129,
@@ -2689,7 +2752,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484129_TNZ.txt"
   },
   {
    "ann_id": 484141,
@@ -2701,7 +2765,7 @@
    "display_name": "Taxable bonus issue (Half Year,Bonus Issue,Taxable)",
    "event_kind": "bonus",
    "estimated": 0,
-   "amount_per_security": "0.01181830",
+   "amount_per_security": "0.02007936",
    "currency": "NZD",
    "franked_pct": null,
    "tax_rate": null,
@@ -2724,14 +2788,15 @@
    "divi_freq": null,
    "pending_reason": null,
    "reviewed_at": null,
-   "summary_note": "imputed 28%; credit per security 0.00330912; PIE excluded amount 0.00000000; DRP applies; NRWT applies for non-resident holders (holder-dependent; DTA may reduce)",
+   "summary_note": "gross taxable per security 0.01181830 (bonus issue component not taxable); imputed 28%; credit per security 0.00330912; PIE excluded amount 0.00000000; DRP applies; NRWT applies for non-resident holders (holder-dependent; DTA may reduce)",
    "meeting_date": null,
    "ratio_new": null,
    "ratio_old": null,
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484141_TWF.txt"
   },
   {
    "ann_id": 484114,
@@ -2773,7 +2838,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484114_TWH.txt"
   },
   {
    "ann_id": 484133,
@@ -2815,7 +2881,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484133_USA.txt"
   },
   {
    "ann_id": 484113,
@@ -2827,7 +2894,7 @@
    "display_name": "Taxable bonus issue (Half Year,Bonus Issue,Taxable)",
    "event_kind": "bonus",
    "estimated": 0,
-   "amount_per_security": "0.14936344",
+   "amount_per_security": "0.05693676",
    "currency": "NZD",
    "franked_pct": null,
    "tax_rate": null,
@@ -2850,14 +2917,15 @@
    "divi_freq": null,
    "pending_reason": null,
    "reviewed_at": null,
-   "summary_note": "imputed 28%; credit per security 0.04182176; PIE excluded amount 0.00000000; DRP applies; NRWT applies for non-resident holders (holder-dependent; DTA may reduce)",
+   "summary_note": "gross taxable per security 0.14936344 (bonus issue component not taxable); imputed 28%; credit per security 0.04182176; PIE excluded amount 0.00000000; DRP applies; NRWT applies for non-resident holders (holder-dependent; DTA may reduce)",
    "meeting_date": null,
    "ratio_new": null,
    "ratio_old": null,
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484113_USF.txt"
   },
   {
    "ann_id": 484135,
@@ -2899,7 +2967,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484135_USG.txt"
   },
   {
    "ann_id": 484116,
@@ -2941,7 +3010,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484116_USH.txt"
   },
   {
    "ann_id": 484110,
@@ -2953,7 +3023,7 @@
    "display_name": "Taxable bonus issue (Half Year,Bonus Issue,Taxable)",
    "event_kind": "bonus",
    "estimated": 0,
-   "amount_per_security": "0.08520861",
+   "amount_per_security": "0.03829317",
    "currency": "NZD",
    "franked_pct": null,
    "tax_rate": null,
@@ -2976,14 +3046,15 @@
    "divi_freq": null,
    "pending_reason": null,
    "reviewed_at": null,
-   "summary_note": "imputed 28%; credit per security 0.02385841; PIE excluded amount 0.00000000; DRP applies; NRWT applies for non-resident holders (holder-dependent; DTA may reduce)",
+   "summary_note": "gross taxable per security 0.08520861 (bonus issue component not taxable); imputed 28%; credit per security 0.02385841; PIE excluded amount 0.00000000; DRP applies; NRWT applies for non-resident holders (holder-dependent; DTA may reduce)",
    "meeting_date": null,
    "ratio_new": null,
    "ratio_old": null,
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484110_USM.txt"
   },
   {
    "ann_id": 484108,
@@ -2995,7 +3066,7 @@
    "display_name": "Taxable bonus issue (Half Year,Bonus Issue,Taxable)",
    "event_kind": "bonus",
    "estimated": 0,
-   "amount_per_security": "0.06098547",
+   "amount_per_security": "0.02978062",
    "currency": "NZD",
    "franked_pct": null,
    "tax_rate": null,
@@ -3018,14 +3089,15 @@
    "divi_freq": null,
    "pending_reason": null,
    "reviewed_at": null,
-   "summary_note": "imputed 28%; credit per security 0.01707593; PIE excluded amount 0.00000000; DRP applies; NRWT applies for non-resident holders (holder-dependent; DTA may reduce)",
+   "summary_note": "gross taxable per security 0.06098547 (bonus issue component not taxable); imputed 28%; credit per security 0.01707593; PIE excluded amount 0.00000000; DRP applies; NRWT applies for non-resident holders (holder-dependent; DTA may reduce)",
    "meeting_date": null,
    "ratio_new": null,
    "ratio_old": null,
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484108_USS.txt"
   },
   {
    "ann_id": 484136,
@@ -3067,7 +3139,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484136_UST.txt"
   },
   {
    "ann_id": 484109,
@@ -3079,7 +3152,7 @@
    "display_name": "Taxable bonus issue (Half Year,Bonus Issue,Taxable)",
    "event_kind": "bonus",
    "estimated": 0,
-   "amount_per_security": "0.01422520",
+   "amount_per_security": "0.03699244",
    "currency": "NZD",
    "franked_pct": null,
    "tax_rate": null,
@@ -3102,14 +3175,15 @@
    "divi_freq": null,
    "pending_reason": null,
    "reviewed_at": null,
-   "summary_note": "imputed 28%; credit per security 0.00398306; PIE excluded amount 0.00000000; DRP applies; NRWT applies for non-resident holders (holder-dependent; DTA may reduce)",
+   "summary_note": "gross taxable per security 0.01422520 (bonus issue component not taxable); imputed 28%; credit per security 0.00398306; PIE excluded amount 0.00000000; DRP applies; NRWT applies for non-resident holders (holder-dependent; DTA may reduce)",
    "meeting_date": null,
    "ratio_new": null,
    "ratio_old": null,
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484109_USV.txt"
   },
   {
    "ann_id": 484016,
@@ -3151,7 +3225,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ484016_ALF.txt"
   },
   {
    "ann_id": 484018,
@@ -3193,7 +3268,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ484018_ATM.txt"
   },
   {
    "ann_id": 484032,
@@ -3235,7 +3311,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ484032_BRW.txt"
   },
   {
    "ann_id": 484058,
@@ -3277,7 +3354,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484058_ISIN.txt"
   },
   {
    "ann_id": 484048,
@@ -3319,33 +3397,34 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ484048_MEX.txt"
   },
   {
    "ann_id": 484055,
    "ticker": "SKT",
    "isin": "NZSKTE0001S6",
-   "security_desc": null,
-   "entity_name": null,
-   "caev_code": "MEET",
-   "display_name": "Annual meeting",
-   "event_kind": "meeting",
+   "security_desc": "Ordinary Shares",
+   "entity_name": "Sky Network Television Limited",
+   "caev_code": "DVCA",
+   "display_name": "Distribution",
+   "event_kind": "ordinary",
    "estimated": 0,
-   "amount_per_security": null,
-   "currency": null,
-   "franked_pct": null,
+   "amount_per_security": "0.08800000",
+   "currency": "NZD",
+   "franked_pct": "28",
    "tax_rate": null,
    "drp": 0,
    "bsp": 0,
    "election_date": null,
-   "ex_date": null,
-   "record_date": null,
-   "pay_date": null,
+   "ex_date": "20261203",
+   "record_date": "20261204",
+   "pay_date": "20261218",
    "announced_date": "20261119",
    "status": "parsed",
    "update_of": null,
-   "supp_amount": null,
-   "supp_currency": null,
+   "supp_amount": "0.01552941",
+   "supp_currency": "NZD",
    "source_page": "https://www.nzx.com/announcements/484055",
    "asx_name": "Sky Network Television Limited",
    "security_name": "Sky Network Television Limited Ordinary Shares",
@@ -3354,14 +3433,15 @@
    "divi_freq": null,
    "pending_reason": null,
    "reviewed_at": null,
-   "summary_note": null,
+   "summary_note": "imputed 28%; RWT per security 0.00611111; PIE excluded amount 0.00000000; NRWT applies for non-resident holders (holder-dependent; DTA may reduce)",
    "meeting_date": "20261120",
    "ratio_new": null,
    "ratio_old": null,
    "sub_price": null,
    "sub_ccy": null,
-   "wht_pct": null,
-   "event_group": "Meeting"
+   "wht_pct": 30.0,
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ484055_SKT.txt"
   },
   {
    "ann_id": 483946,
@@ -3403,7 +3483,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483946_ALF.txt"
   },
   {
    "ann_id": 483945,
@@ -3445,7 +3526,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483945_ATM.txt"
   },
   {
    "ann_id": 483938,
@@ -3487,7 +3569,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483938_FWL.txt"
   },
   {
    "ann_id": 483861,
@@ -3529,7 +3612,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483861_SAN.txt"
   },
   {
    "ann_id": 483765,
@@ -3571,7 +3655,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483765_NPH.txt"
   },
   {
    "ann_id": 483706,
@@ -3613,7 +3698,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483706_FCG.txt"
   },
   {
    "ann_id": 483754,
@@ -3655,7 +3741,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483754_FCG.txt"
   },
   {
    "ann_id": 483707,
@@ -3697,7 +3784,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483707_FSF.txt"
   },
   {
    "ann_id": 483755,
@@ -3739,7 +3827,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483755_FSF.txt"
   },
   {
    "ann_id": 483681,
@@ -3781,7 +3870,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ483681_PFI.txt"
   },
   {
    "ann_id": 483603,
@@ -3823,7 +3913,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483603_ANZ.txt"
   },
   {
    "ann_id": 483614,
@@ -3865,7 +3956,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483614_HBL.txt"
   },
   {
    "ann_id": 483667,
@@ -3907,7 +3999,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483667_HBL.txt"
   },
   {
    "ann_id": 483615,
@@ -3949,7 +4042,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483615_HGH.txt"
   },
   {
    "ann_id": 483668,
@@ -3991,7 +4085,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483668_HGH.txt"
   },
   {
    "ann_id": 483506,
@@ -4033,7 +4128,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483506_DOW.txt"
   },
   {
    "ann_id": 483505,
@@ -4075,7 +4171,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483505_ENS.txt"
   },
   {
    "ann_id": 483540,
@@ -4117,7 +4214,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483540_FCG.txt"
   },
   {
    "ann_id": 483593,
@@ -4159,7 +4257,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483593_FCG.txt"
   },
   {
    "ann_id": 483541,
@@ -4201,7 +4300,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483541_FSF.txt"
   },
   {
    "ann_id": 483594,
@@ -4243,7 +4343,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483594_FSF.txt"
   },
   {
    "ann_id": 483507,
@@ -4285,7 +4386,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483507_WKS.txt"
   },
   {
    "ann_id": 483451,
@@ -4327,7 +4429,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483451_DOW.txt"
   },
   {
    "ann_id": 483420,
@@ -4369,7 +4472,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483420_FCG.txt"
   },
   {
    "ann_id": 483421,
@@ -4411,7 +4515,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483421_FSF.txt"
   },
   {
    "ann_id": 483431,
@@ -4453,7 +4558,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483431_TEM.txt"
   },
   {
    "ann_id": 483442,
@@ -4495,7 +4601,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483442_VHP.txt"
   },
   {
    "ann_id": 483452,
@@ -4537,7 +4644,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483452_WKS.txt"
   },
   {
    "ann_id": 483348,
@@ -4579,7 +4687,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483348_HLG.txt"
   },
   {
    "ann_id": 483319,
@@ -4621,7 +4730,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ483319_LGF080.txt"
   },
   {
    "ann_id": 483403,
@@ -4663,7 +4773,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ483403_VHP.txt"
   },
   {
    "ann_id": 483405,
@@ -4705,7 +4816,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483405_VHP.txt"
   },
   {
    "ann_id": 483233,
@@ -4742,12 +4854,13 @@
    "reviewed_at": null,
    "summary_note": "stapled shares were consolidated into 16 (the reason for change must be identified here) stapled shares as approved by board resolution and announced on 30 October 2026",
    "meeting_date": null,
-   "ratio_new": null,
-   "ratio_old": null,
+   "ratio_new": "16",
+   "ratio_old": "17",
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Share consolidation / subdivision"
+   "event_group": "Share consolidation / subdivision",
+   "mtfile": "NZ483233_PCT.txt"
   },
   {
    "ann_id": 483231,
@@ -4789,7 +4902,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483231_STU.txt"
   },
   {
    "ann_id": 483208,
@@ -4831,7 +4945,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483208_CMO.txt"
   },
   {
    "ann_id": 483210,
@@ -4873,7 +4988,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483210_CMO.txt"
   },
   {
    "ann_id": 483215,
@@ -4915,7 +5031,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483215_LOC.txt"
   },
   {
    "ann_id": 483212,
@@ -4957,7 +5074,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483212_MLN.txt"
   },
   {
    "ann_id": 483207,
@@ -4999,7 +5117,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483207_SPK.txt"
   },
   {
    "ann_id": 483223,
@@ -5041,7 +5160,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483223_THL.txt"
   },
   {
    "ann_id": 483150,
@@ -5083,7 +5203,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483150_MLN.txt"
   },
   {
    "ann_id": 483148,
@@ -5125,7 +5246,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483148_SPK.txt"
   },
   {
    "ann_id": 483199,
@@ -5167,7 +5289,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483199_THL.txt"
   },
   {
    "ann_id": 483045,
@@ -5209,7 +5332,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483045_CNU.txt"
   },
   {
    "ann_id": 483060,
@@ -5251,7 +5375,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483060_DGL.txt"
   },
   {
    "ann_id": 483058,
@@ -5293,7 +5418,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ483058_SML.txt"
   },
   {
    "ann_id": 482990,
@@ -5335,7 +5461,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482990_CNU.txt"
   },
   {
    "ann_id": 482991,
@@ -5377,7 +5504,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482991_WBC.txt"
   },
   {
    "ann_id": 482808,
@@ -5419,7 +5547,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ482808_WBC.txt"
   },
   {
    "ann_id": 482817,
@@ -5461,7 +5590,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482817_WBC.txt"
   },
   {
    "ann_id": 482776,
@@ -5503,7 +5633,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482776_BRM.txt"
   },
   {
    "ann_id": 482784,
@@ -5545,7 +5676,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ482784_TAH.txt"
   },
   {
    "ann_id": 482761,
@@ -5587,7 +5719,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482761_BRM.txt"
   },
   {
    "ann_id": 482637,
@@ -5629,7 +5762,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482637_FRW.txt"
   },
   {
    "ann_id": 482645,
@@ -5671,7 +5805,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482645_FRW.txt"
   },
   {
    "ann_id": 482634,
@@ -5713,7 +5848,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482634_MEE.txt"
   },
   {
    "ann_id": 482643,
@@ -5755,7 +5891,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482643_MOV.txt"
   },
   {
    "ann_id": 482697,
@@ -5797,7 +5934,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ482697_PCT.txt"
   },
   {
    "ann_id": 482631,
@@ -5839,7 +5977,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482631_POT.txt"
   },
   {
    "ann_id": 482641,
@@ -5881,7 +6020,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482641_POT.txt"
   },
   {
    "ann_id": 482775,
@@ -5923,7 +6063,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482775_SMI.txt"
   },
   {
    "ann_id": 482693,
@@ -5965,7 +6106,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482693_WHS.txt"
   },
   {
    "ann_id": 482537,
@@ -6007,7 +6149,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482537_CVT.txt"
   },
   {
    "ann_id": 482568,
@@ -6049,7 +6192,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482568_CVT.txt"
   },
   {
    "ann_id": 482569,
@@ -6091,7 +6235,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482569_CVT.txt"
   },
   {
    "ann_id": 482573,
@@ -6133,7 +6278,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482573_FRW.txt"
   },
   {
    "ann_id": 482623,
@@ -6175,7 +6321,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482623_MEE.txt"
   },
   {
    "ann_id": 482630,
@@ -6217,7 +6364,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482630_MOV.txt"
   },
   {
    "ann_id": 482550,
@@ -6259,7 +6407,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482550_SPN.txt"
   },
   {
    "ann_id": 482570,
@@ -6301,7 +6450,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482570_SPN.txt"
   },
   {
    "ann_id": 482461,
@@ -6343,7 +6493,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482461_SCT.txt"
   },
   {
    "ann_id": 482532,
@@ -6385,7 +6536,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482532_SPN.txt"
   },
   {
    "ann_id": 482376,
@@ -6427,7 +6579,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482376_MEX.txt"
   },
   {
    "ann_id": 482377,
@@ -6469,7 +6622,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482377_WBC.txt"
   },
   {
    "ann_id": 482355,
@@ -6511,7 +6665,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482355_WIN.txt"
   },
   {
    "ann_id": 482277,
@@ -6553,7 +6708,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482277_IAG.txt"
   },
   {
    "ann_id": 482282,
@@ -6595,7 +6751,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482282_MHJ.txt"
   },
   {
    "ann_id": 482269,
@@ -6637,7 +6794,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482269_SDL.txt"
   },
   {
    "ann_id": 482347,
@@ -6679,7 +6837,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482347_WIN.txt"
   },
   {
    "ann_id": 482168,
@@ -6721,7 +6880,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482168_EBO.txt"
   },
   {
    "ann_id": 482159,
@@ -6763,7 +6923,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482159_FBI.txt"
   },
   {
    "ann_id": 482160,
@@ -6805,7 +6966,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482160_FBU.txt"
   },
   {
    "ann_id": 482163,
@@ -6847,7 +7009,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482163_GNE.txt"
   },
   {
    "ann_id": 482261,
@@ -6889,7 +7052,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482261_PCT.txt"
   },
   {
    "ann_id": 482198,
@@ -6931,7 +7095,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482198_SDL.txt"
   },
   {
    "ann_id": 482169,
@@ -6973,7 +7138,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482169_SKC.txt"
   },
   {
    "ann_id": 482157,
@@ -7015,7 +7181,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482157_SKL.txt"
   },
   {
    "ann_id": 482167,
@@ -7057,7 +7224,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482167_SKL.txt"
   },
   {
    "ann_id": 482083,
@@ -7099,7 +7267,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482083_ATM.txt"
   },
   {
    "ann_id": 482073,
@@ -7141,7 +7310,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482073_BRW.txt"
   },
   {
    "ann_id": 482102,
@@ -7183,7 +7353,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482102_FBI.txt"
   },
   {
    "ann_id": 482103,
@@ -7225,7 +7396,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482103_FBU.txt"
   },
   {
    "ann_id": 482155,
@@ -7267,7 +7439,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482155_NPH.txt"
   },
   {
    "ann_id": 482070,
@@ -7309,7 +7482,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482070_RUA.txt"
   },
   {
    "ann_id": 482120,
@@ -7351,7 +7525,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482120_RUA.txt"
   },
   {
    "ann_id": 482107,
@@ -7393,7 +7568,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482107_SKC.txt"
   },
   {
    "ann_id": 482085,
@@ -7435,7 +7611,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482085_SKT.txt"
   },
   {
    "ann_id": 482105,
@@ -7477,7 +7654,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482105_VSL.txt"
   },
   {
    "ann_id": 482108,
@@ -7519,7 +7697,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482108_VSL.txt"
   },
   {
    "ann_id": 481997,
@@ -7561,7 +7740,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481997_GNE.txt"
   },
   {
    "ann_id": 481995,
@@ -7603,7 +7783,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481995_MEL.txt"
   },
   {
    "ann_id": 482066,
@@ -7645,7 +7826,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482066_MEL.txt"
   },
   {
    "ann_id": 482052,
@@ -7687,7 +7869,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482052_PFI.txt"
   },
   {
    "ann_id": 482067,
@@ -7729,7 +7912,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ482067_PFI.txt"
   },
   {
    "ann_id": 481975,
@@ -7771,7 +7955,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481975_FCG.txt"
   },
   {
    "ann_id": 481976,
@@ -7813,7 +7998,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481976_FSF.txt"
   },
   {
    "ann_id": 481974,
@@ -7855,7 +8041,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481974_KMD.txt"
   },
   {
    "ann_id": 481909,
@@ -7897,7 +8084,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481909_SML.txt"
   },
   {
    "ann_id": 481821,
@@ -7939,7 +8127,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481821_SEK.txt"
   },
   {
    "ann_id": 481827,
@@ -7981,7 +8170,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481827_SEK.txt"
   },
   {
    "ann_id": 481903,
@@ -8023,7 +8213,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481903_WBC.txt"
   },
   {
    "ann_id": 481744,
@@ -8065,7 +8256,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481744_FCG.txt"
   },
   {
    "ann_id": 481745,
@@ -8107,7 +8299,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481745_FSF.txt"
   },
   {
    "ann_id": 481760,
@@ -8149,7 +8342,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481760_HBL.txt"
   },
   {
    "ann_id": 481761,
@@ -8191,7 +8385,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481761_HGH.txt"
   },
   {
    "ann_id": 481594,
@@ -8233,7 +8428,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481594_FWL.txt"
   },
   {
    "ann_id": 481572,
@@ -8275,7 +8471,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ481572_LGF080.txt"
   },
   {
    "ann_id": 481649,
@@ -8317,7 +8514,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481649_PGW.txt"
   },
   {
    "ann_id": 481322,
@@ -8359,7 +8557,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481322_ALF.txt"
   },
   {
    "ann_id": 481340,
@@ -8401,7 +8600,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481340_LOC.txt"
   },
   {
    "ann_id": 481270,
@@ -8443,7 +8643,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481270_DOW.txt"
   },
   {
    "ann_id": 481271,
@@ -8485,7 +8686,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481271_WKS.txt"
   },
   {
    "ann_id": 481186,
@@ -8527,7 +8729,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481186_THL.txt"
   },
   {
    "ann_id": 481103,
@@ -8569,7 +8772,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481103_MKR.txt"
   },
   {
    "ann_id": 481109,
@@ -8611,7 +8815,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481109_MLN.txt"
   },
   {
    "ann_id": 481095,
@@ -8653,7 +8858,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481095_VHP.txt"
   },
   {
    "ann_id": 481018,
@@ -8695,7 +8901,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ481018_AFI.txt"
   },
   {
    "ann_id": 480979,
@@ -8737,7 +8944,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480979_IPR.txt"
   },
   {
    "ann_id": 480997,
@@ -8779,7 +8987,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480997_SPK.txt"
   },
   {
    "ann_id": 480971,
@@ -8821,7 +9030,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480971_AFI.txt"
   },
   {
    "ann_id": 480878,
@@ -8863,7 +9073,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480878_BAI.txt"
   },
   {
    "ann_id": 480892,
@@ -8905,7 +9116,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480892_HBL.txt"
   },
   {
    "ann_id": 480893,
@@ -8947,7 +9159,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480893_HGH.txt"
   },
   {
    "ann_id": 480793,
@@ -8989,7 +9202,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480793_CCC.txt"
   },
   {
    "ann_id": 480794,
@@ -9031,7 +9245,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480794_CNU.txt"
   },
   {
    "ann_id": 480869,
@@ -9073,7 +9288,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480869_HBL.txt"
   },
   {
    "ann_id": 480870,
@@ -9115,7 +9331,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480870_HGH.txt"
   },
   {
    "ann_id": 480817,
@@ -9157,7 +9374,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480817_MEE.txt"
   },
   {
    "ann_id": 480781,
@@ -9199,7 +9417,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480781_TWL.txt"
   },
   {
    "ann_id": 480809,
@@ -9241,7 +9460,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480809_TWL.txt"
   },
   {
    "ann_id": 480697,
@@ -9283,7 +9503,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ480697_LGF060.txt"
   },
   {
    "ann_id": 480695,
@@ -9325,7 +9546,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480695_POT.txt"
   },
   {
    "ann_id": 480724,
@@ -9367,7 +9589,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480724_SVR.txt"
   },
   {
    "ann_id": 480777,
@@ -9409,7 +9632,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480777_SVR.txt"
   },
   {
    "ann_id": 480699,
@@ -9451,7 +9675,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ480699_WBCPJ.txt"
   },
   {
    "ann_id": 480698,
@@ -9493,7 +9718,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ480698_WBCPK.txt"
   },
   {
    "ann_id": 480700,
@@ -9535,7 +9761,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ480700_WBCPL.txt"
   },
   {
    "ann_id": 480701,
@@ -9577,7 +9804,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ480701_WBCPM.txt"
   },
   {
    "ann_id": 480632,
@@ -9619,7 +9847,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480632_BRM.txt"
   },
   {
    "ann_id": 480635,
@@ -9661,7 +9890,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480635_CVT.txt"
   },
   {
    "ann_id": 480636,
@@ -9703,7 +9933,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480636_MOV.txt"
   },
   {
    "ann_id": 480616,
@@ -9745,7 +9976,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480616_WIN.txt"
   },
   {
    "ann_id": 480603,
@@ -9787,7 +10019,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480603_AFC.txt"
   },
   {
    "ann_id": 480604,
@@ -9829,7 +10062,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480604_AFC.txt"
   },
   {
    "ann_id": 480506,
@@ -9871,7 +10105,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480506_AIR.txt"
   },
   {
    "ann_id": 480526,
@@ -9913,7 +10148,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480526_AIR.txt"
   },
   {
    "ann_id": 480498,
@@ -9955,7 +10191,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480498_BFG.txt"
   },
   {
    "ann_id": 480516,
@@ -9997,7 +10234,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480516_BFG.txt"
   },
   {
    "ann_id": 480511,
@@ -10039,7 +10277,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480511_PYS.txt"
   },
   {
    "ann_id": 480517,
@@ -10081,7 +10320,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480517_PYS.txt"
   },
   {
    "ann_id": 480510,
@@ -10123,7 +10363,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480510_VCT.txt"
   },
   {
    "ann_id": 480592,
@@ -10165,7 +10406,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480592_VCT.txt"
   },
   {
    "ann_id": 480437,
@@ -10207,7 +10449,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480437_CVT.txt"
   },
   {
    "ann_id": 480447,
@@ -10249,7 +10492,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480447_FRW.txt"
   },
   {
    "ann_id": 480417,
@@ -10291,7 +10535,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480417_LIC.txt"
   },
   {
    "ann_id": 480495,
@@ -10333,7 +10578,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480495_SDL.txt"
   },
   {
    "ann_id": 480312,
@@ -10375,7 +10621,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480312_BRW.txt"
   },
   {
    "ann_id": 480336,
@@ -10417,7 +10664,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ480336_GNZ.txt"
   },
   {
    "ann_id": 480343,
@@ -10459,7 +10707,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480343_LIC.txt"
   },
   {
    "ann_id": 480308,
@@ -10501,7 +10750,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480308_MHJ.txt"
   },
   {
    "ann_id": 480315,
@@ -10543,7 +10793,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480315_MPG.txt"
   },
   {
    "ann_id": 480319,
@@ -10585,7 +10836,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480319_MPG.txt"
   },
   {
    "ann_id": 480317,
@@ -10627,7 +10879,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480317_RUA.txt"
   },
   {
    "ann_id": 480337,
@@ -10669,7 +10922,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480337_SKC.txt"
   },
   {
    "ann_id": 480303,
@@ -10711,7 +10965,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480303_WCO.txt"
   },
   {
    "ann_id": 480235,
@@ -10753,7 +11008,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ480235_GNZ.txt"
   },
   {
    "ann_id": 480244,
@@ -10795,7 +11051,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480244_WCO.txt"
   },
   {
    "ann_id": 480162,
@@ -10837,7 +11094,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ480162_GNZ.txt"
   },
   {
    "ann_id": 480149,
@@ -10879,7 +11137,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480149_VSL.txt"
   },
   {
    "ann_id": 480139,
@@ -10921,7 +11180,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480139_IAG.txt"
   },
   {
    "ann_id": 480087,
@@ -10963,7 +11223,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480087_MCY.txt"
   },
   {
    "ann_id": 480141,
@@ -11005,7 +11266,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480141_MCY.txt"
   },
   {
    "ann_id": 480001,
@@ -11047,7 +11309,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480001_EBO.txt"
   },
   {
    "ann_id": 480021,
@@ -11089,7 +11352,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480021_FBI.txt"
   },
   {
    "ann_id": 480022,
@@ -11131,7 +11395,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480022_FBU.txt"
   },
   {
    "ann_id": 480008,
@@ -11173,7 +11438,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480008_FCG.txt"
   },
   {
    "ann_id": 480009,
@@ -11215,7 +11481,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480009_FSF.txt"
   },
   {
    "ann_id": 480011,
@@ -11257,7 +11524,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480011_GNE.txt"
   },
   {
    "ann_id": 480012,
@@ -11299,7 +11567,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ480012_GNZ.txt"
   },
   {
    "ann_id": 480010,
@@ -11341,7 +11610,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480010_MEL.txt"
   },
   {
    "ann_id": 480039,
@@ -11383,7 +11653,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480039_PFI.txt"
   },
   {
    "ann_id": 480036,
@@ -11425,7 +11696,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ480036_SPN.txt"
   },
   {
    "ann_id": 479907,
@@ -11467,7 +11739,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ479907_CEN.txt"
   },
   {
    "ann_id": 479938,
@@ -11509,7 +11782,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ479938_GNZ.txt"
   },
   {
    "ann_id": 479908,
@@ -11551,7 +11825,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ479908_NTL.txt"
   },
   {
    "ann_id": 479920,
@@ -11593,7 +11868,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ479920_NTL.txt"
   },
   {
    "ann_id": 479939,
@@ -11635,7 +11911,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ479939_SEK.txt"
   },
   {
    "ann_id": 479858,
@@ -11677,7 +11954,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ479858_ATM.txt"
   },
   {
    "ann_id": 479824,
@@ -11719,7 +11997,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ479824_BGH.txt"
   },
   {
    "ann_id": 479854,
@@ -11761,7 +12040,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ479854_CEN.txt"
   },
   {
    "ann_id": 479839,
@@ -11803,7 +12083,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ479839_GNZ.txt"
   },
   {
    "ann_id": 479842,
@@ -11845,7 +12126,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ479842_SKL.txt"
   },
   {
    "ann_id": 479742,
@@ -11887,7 +12169,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ479742_AIA.txt"
   },
   {
    "ann_id": 479817,
@@ -11929,7 +12212,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ479817_ARB.txt"
   },
   {
    "ann_id": 479823,
@@ -11971,7 +12255,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ479823_ARB.txt"
   },
   {
    "ann_id": 479762,
@@ -12013,7 +12298,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ479762_GNZ.txt"
   },
   {
    "ann_id": 479727,
@@ -12055,7 +12341,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ479727_LGF060.txt"
   },
   {
    "ann_id": 479655,
@@ -12097,7 +12384,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ479655_GNZ.txt"
   },
   {
    "ann_id": 479633,
@@ -12139,7 +12427,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ479633_IKE.txt"
   },
   {
    "ann_id": 479572,
@@ -12181,7 +12470,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ479572_GNZ.txt"
   },
   {
    "ann_id": 479560,
@@ -12223,7 +12513,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ479560_SKT.txt"
   },
   {
    "ann_id": 479484,
@@ -12265,7 +12556,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ479484_GNZ.txt"
   },
   {
    "ann_id": 479541,
@@ -12307,7 +12599,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ479541_IKE.txt"
   },
   {
    "ann_id": 479401,
@@ -12349,7 +12642,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ479401_GNZ.txt"
   },
   {
    "ann_id": 479321,
@@ -12391,7 +12685,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ479321_GNZ.txt"
   },
   {
    "ann_id": 479244,
@@ -12433,7 +12728,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ479244_GNZ.txt"
   },
   {
    "ann_id": 479240,
@@ -12475,7 +12771,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ479240_IPR.txt"
   },
   {
    "ann_id": 479165,
@@ -12517,7 +12814,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ479165_GNZ.txt"
   },
   {
    "ann_id": 479174,
@@ -12559,7 +12857,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ479174_LOC.txt"
   },
   {
    "ann_id": 479150,
@@ -12601,7 +12900,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ479150_MHJ.txt"
   },
   {
    "ann_id": 479233,
@@ -12643,7 +12943,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ479233_WCO.txt"
   },
   {
    "ann_id": 479086,
@@ -12685,7 +12986,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ479086_GNZ.txt"
   },
   {
    "ann_id": 479077,
@@ -12727,7 +13029,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ479077_LOC.txt"
   },
   {
    "ann_id": 479000,
@@ -12769,7 +13072,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ479000_BAI.txt"
   },
   {
    "ann_id": 479005,
@@ -12811,7 +13115,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ479005_BRM.txt"
   },
   {
    "ann_id": 478967,
@@ -12853,7 +13158,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ478967_GNZ.txt"
   },
   {
    "ann_id": 478983,
@@ -12895,7 +13201,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ478983_GNZ.txt"
   },
   {
    "ann_id": 478998,
@@ -12937,7 +13244,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ478998_LOC.txt"
   },
   {
    "ann_id": 479006,
@@ -12979,7 +13287,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ479006_MLN.txt"
   },
   {
    "ann_id": 478968,
@@ -13021,7 +13330,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478968_TWL.txt"
   },
   {
    "ann_id": 478912,
@@ -13063,7 +13373,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478912_FWL.txt"
   },
   {
    "ann_id": 478916,
@@ -13105,7 +13416,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ478916_GNZ.txt"
   },
   {
    "ann_id": 478900,
@@ -13147,7 +13459,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ478900_LGF060.txt"
   },
   {
    "ann_id": 478918,
@@ -13189,7 +13502,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478918_NTL.txt"
   },
   {
    "ann_id": 478905,
@@ -13231,7 +13545,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ478905_SPG.txt"
   },
   {
    "ann_id": 478963,
@@ -13273,7 +13588,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478963_TRU.txt"
   },
   {
    "ann_id": 478820,
@@ -13315,7 +13631,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ478820_GNZ.txt"
   },
   {
    "ann_id": 478842,
@@ -13357,7 +13674,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478842_HBL.txt"
   },
   {
    "ann_id": 478843,
@@ -13399,7 +13717,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478843_HGH.txt"
   },
   {
    "ann_id": 478844,
@@ -13441,7 +13760,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478844_SVR.txt"
   },
   {
    "ann_id": 478824,
@@ -13483,7 +13803,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478824_TWL.txt"
   },
   {
    "ann_id": 478807,
@@ -13525,7 +13846,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478807_AGL.txt"
   },
   {
    "ann_id": 478812,
@@ -13567,7 +13889,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ478812_FWL.txt"
   },
   {
    "ann_id": 478800,
@@ -13609,7 +13932,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478800_AGL.txt"
   },
   {
    "ann_id": 478746,
@@ -13651,7 +13975,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478746_BGH.txt"
   },
   {
    "ann_id": 478705,
@@ -13693,7 +14018,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478705_BLT.txt"
   },
   {
    "ann_id": 478727,
@@ -13735,7 +14061,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ478727_DGL.txt"
   },
   {
    "ann_id": 478719,
@@ -13777,7 +14104,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ478719_GNZ.txt"
   },
   {
    "ann_id": 478704,
@@ -13819,7 +14147,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478704_PHL.txt"
   },
   {
    "ann_id": 478710,
@@ -13861,7 +14190,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478710_PYS.txt"
   },
   {
    "ann_id": 478801,
@@ -13903,7 +14233,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478801_SDL.txt"
   },
   {
    "ann_id": 478730,
@@ -13945,7 +14276,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ478730_WKSHA.txt"
   },
   {
    "ann_id": 478700,
@@ -13987,7 +14319,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478700_BLT.txt"
   },
   {
    "ann_id": 478622,
@@ -14029,7 +14362,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ478622_GNZ.txt"
   },
   {
    "ann_id": 478602,
@@ -14071,7 +14405,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478602_TAH.txt"
   },
   {
    "ann_id": 478614,
@@ -14113,7 +14448,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478614_TAH.txt"
   },
   {
    "ann_id": 478597,
@@ -14155,7 +14491,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478597_AIR.txt"
   },
   {
    "ann_id": 478547,
@@ -14197,7 +14534,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478547_BFG.txt"
   },
   {
    "ann_id": 478523,
@@ -14239,7 +14577,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478523_FPH.txt"
   },
   {
    "ann_id": 478524,
@@ -14281,7 +14620,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ478524_GNZ.txt"
   },
   {
    "ann_id": 478525,
@@ -14323,7 +14663,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ478525_KPG.txt"
   },
   {
    "ann_id": 478427,
@@ -14365,7 +14706,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ478427_BRM.txt"
   },
   {
    "ann_id": 478465,
@@ -14407,7 +14749,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478465_FPH.txt"
   },
   {
    "ann_id": 478453,
@@ -14449,7 +14792,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ478453_GNZ.txt"
   },
   {
    "ann_id": 478426,
@@ -14491,7 +14835,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ478426_KFL.txt"
   },
   {
    "ann_id": 478428,
@@ -14533,7 +14878,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ478428_MLN.txt"
   },
   {
    "ann_id": 478422,
@@ -14575,7 +14921,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478422_SKO.txt"
   },
   {
    "ann_id": 478357,
@@ -14617,7 +14964,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478357_AFC.txt"
   },
   {
    "ann_id": 478351,
@@ -14659,7 +15007,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ478351_GNZ.txt"
   },
   {
    "ann_id": 478419,
@@ -14701,7 +15050,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478419_MPG.txt"
   },
   {
    "ann_id": 478353,
@@ -14743,7 +15093,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478353_SKO.txt"
   },
   {
    "ann_id": 478341,
@@ -14785,7 +15136,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ478341_AGG.txt"
   },
   {
    "ann_id": 478340,
@@ -14827,7 +15179,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ478340_ASF.txt"
   },
   {
    "ann_id": 478337,
@@ -14869,7 +15222,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ478337_GBF.txt"
   },
   {
    "ann_id": 478336,
@@ -14911,7 +15265,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ478336_GGB.txt"
   },
   {
    "ann_id": 478342,
@@ -14953,7 +15308,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ478342_NGB.txt"
   },
   {
    "ann_id": 478338,
@@ -14995,7 +15351,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ478338_NZB.txt"
   },
   {
    "ann_id": 478339,
@@ -15037,7 +15394,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ478339_NZC.txt"
   },
   {
    "ann_id": 478263,
@@ -15079,7 +15437,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478263_AFC.txt"
   },
   {
    "ann_id": 478282,
@@ -15121,7 +15480,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478282_CCC.txt"
   },
   {
    "ann_id": 478252,
@@ -15163,7 +15523,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478252_GEN.txt"
   },
   {
    "ann_id": 478266,
@@ -15205,7 +15566,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478266_GEN.txt"
   },
   {
    "ann_id": 478285,
@@ -15247,7 +15609,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478285_GEN.txt"
   },
   {
    "ann_id": 478267,
@@ -15289,7 +15652,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ478267_GNZ.txt"
   },
   {
    "ann_id": 478257,
@@ -15331,7 +15695,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ478257_IPL.txt"
   },
   {
    "ann_id": 478253,
@@ -15373,7 +15738,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478253_PEB.txt"
   },
   {
    "ann_id": 478265,
@@ -15415,7 +15781,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478265_PEB.txt"
   },
   {
    "ann_id": 478152,
@@ -15457,7 +15824,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ478152_GNZ.txt"
   },
   {
    "ann_id": 478145,
@@ -15499,7 +15867,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478145_MFB.txt"
   },
   {
    "ann_id": 478139,
@@ -15541,7 +15910,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ478139_SEK.txt"
   },
   {
    "ann_id": 478177,
@@ -15583,7 +15953,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478177_SKL.txt"
   },
   {
    "ann_id": 478137,
@@ -15625,7 +15996,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478137_TRA.txt"
   },
   {
    "ann_id": 478074,
@@ -15667,7 +16039,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478074_CEN.txt"
   },
   {
    "ann_id": 478067,
@@ -15709,7 +16082,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ478067_GNZ.txt"
   },
   {
    "ann_id": 478061,
@@ -15751,7 +16125,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478061_IFT.txt"
   },
   {
    "ann_id": 478086,
@@ -15793,7 +16168,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478086_IFT.txt"
   },
   {
    "ann_id": 478134,
@@ -15835,7 +16211,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478134_MFB.txt"
   },
   {
    "ann_id": 477992,
@@ -15877,7 +16254,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ477992_GNZ.txt"
   },
   {
    "ann_id": 477986,
@@ -15919,7 +16297,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ477986_LGF060.txt"
   },
   {
    "ann_id": 477995,
@@ -15961,7 +16340,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477995_MCY.txt"
   },
   {
    "ann_id": 478057,
@@ -16003,7 +16383,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ478057_VCT.txt"
   },
   {
    "ann_id": 477912,
@@ -16045,7 +16426,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ477912_GNZ.txt"
   },
   {
    "ann_id": 477860,
@@ -16087,7 +16469,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477860_ARB.txt"
   },
   {
    "ann_id": 477842,
@@ -16129,7 +16512,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ477842_GNZ.txt"
   },
   {
    "ann_id": 477859,
@@ -16171,7 +16555,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477859_PFI.txt"
   },
   {
    "ann_id": 477839,
@@ -16213,7 +16598,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477839_PHL.txt"
   },
   {
    "ann_id": 477838,
@@ -16255,7 +16641,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477838_TCM.txt"
   },
   {
    "ann_id": 477760,
@@ -16297,7 +16684,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ477760_GNZ.txt"
   },
   {
    "ann_id": 477771,
@@ -16339,7 +16727,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477771_PYS.txt"
   },
   {
    "ann_id": 477758,
@@ -16381,7 +16770,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477758_RAD.txt"
   },
   {
    "ann_id": 477762,
@@ -16423,7 +16813,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477762_TCM.txt"
   },
   {
    "ann_id": 477775,
@@ -16465,7 +16856,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ477775_VHP.txt"
   },
   {
    "ann_id": 477681,
@@ -16507,7 +16899,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ477681_GNZ.txt"
   },
   {
    "ann_id": 477744,
@@ -16549,7 +16942,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477744_IKE.txt"
   },
   {
    "ann_id": 477696,
@@ -16591,7 +16985,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477696_RAD.txt"
   },
   {
    "ann_id": 477619,
@@ -16633,7 +17028,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ477619_GNZ.txt"
   },
   {
    "ann_id": 477597,
@@ -16675,7 +17071,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477597_SVR.txt"
   },
   {
    "ann_id": 477522,
@@ -16717,7 +17114,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ477522_GNZ.txt"
   },
   {
    "ann_id": 477517,
@@ -16759,7 +17157,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477517_KFL.txt"
   },
   {
    "ann_id": 477518,
@@ -16801,7 +17200,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477518_TWL.txt"
   },
   {
    "ann_id": 477430,
@@ -16843,7 +17243,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 0.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ477430_APL.txt"
   },
   {
    "ann_id": 477436,
@@ -16885,7 +17286,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477436_APL.txt"
   },
   {
    "ann_id": 477441,
@@ -16927,7 +17329,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477441_APL.txt"
   },
   {
    "ann_id": 477437,
@@ -16969,7 +17372,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477437_BPG.txt"
   },
   {
    "ann_id": 477452,
@@ -17011,7 +17415,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ477452_GNZ.txt"
   },
   {
    "ann_id": 477460,
@@ -17053,7 +17458,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477460_KFL.txt"
   },
   {
    "ann_id": 477357,
@@ -17095,7 +17501,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477357_BPG.txt"
   },
   {
    "ann_id": 477370,
@@ -17137,7 +17544,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ477370_GNZ.txt"
   },
   {
    "ann_id": 477371,
@@ -17179,7 +17587,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477371_MEL.txt"
   },
   {
    "ann_id": 477382,
@@ -17221,7 +17630,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ477382_OCA.txt"
   },
   {
    "ann_id": 477367,
@@ -17263,7 +17673,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477367_TRU.txt"
   },
   {
    "ann_id": 477199,
@@ -17305,7 +17716,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477199_AGL.txt"
   },
   {
    "ann_id": 477205,
@@ -17347,7 +17759,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ477205_ANB170.txt"
   },
   {
    "ann_id": 477224,
@@ -17389,7 +17802,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477224_GEN.txt"
   },
   {
    "ann_id": 477190,
@@ -17431,7 +17845,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477190_POT.txt"
   },
   {
    "ann_id": 477135,
@@ -17473,7 +17888,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ477135_GNZ.txt"
   },
   {
    "ann_id": 477186,
@@ -17515,7 +17931,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ477186_LGF060.txt"
   },
   {
    "ann_id": 477117,
@@ -17557,7 +17974,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477117_AFT.txt"
   },
   {
    "ann_id": 477113,
@@ -17599,7 +18017,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477113_LIC.txt"
   },
   {
    "ann_id": 477123,
@@ -17641,7 +18060,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ477123_TAH.txt"
   },
   {
    "ann_id": 477037,
@@ -17683,7 +18103,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477037_AFT.txt"
   },
   {
    "ann_id": 477017,
@@ -17725,7 +18146,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477017_DGL.txt"
   },
   {
    "ann_id": 477048,
@@ -17767,7 +18189,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477048_MFT.txt"
   },
   {
    "ann_id": 477023,
@@ -17809,7 +18232,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477023_OCA.txt"
   },
   {
    "ann_id": 477033,
@@ -17851,7 +18275,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ477033_OCA.txt"
   },
   {
    "ann_id": 476943,
@@ -17893,7 +18318,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476943_BLT.txt"
   },
   {
    "ann_id": 476950,
@@ -17935,7 +18361,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476950_TAH.txt"
   },
   {
    "ann_id": 476949,
@@ -17977,7 +18404,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476949_TCM.txt"
   },
   {
    "ann_id": 476891,
@@ -18019,7 +18447,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476891_CCC.txt"
   },
   {
    "ann_id": 476832,
@@ -18061,7 +18490,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476832_RYM.txt"
   },
   {
    "ann_id": 476828,
@@ -18103,7 +18533,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476828_VCT.txt"
   },
   {
    "ann_id": 476754,
@@ -18145,7 +18576,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476754_GNZ.txt"
   },
   {
    "ann_id": 476782,
@@ -18187,7 +18619,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476782_RYM.txt"
   },
   {
    "ann_id": 476692,
@@ -18229,7 +18662,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476692_GNZ.txt"
   },
   {
    "ann_id": 476698,
@@ -18271,7 +18705,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476698_PEB.txt"
   },
   {
    "ann_id": 476699,
@@ -18313,7 +18748,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476699_SKO.txt"
   },
   {
    "ann_id": 476611,
@@ -18355,7 +18791,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476611_AIR.txt"
   },
   {
    "ann_id": 476619,
@@ -18397,7 +18834,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476619_FPH.txt"
   },
   {
    "ann_id": 476638,
@@ -18439,7 +18877,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476638_WCO.txt"
   },
   {
    "ann_id": 476543,
@@ -18481,7 +18920,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476543_CEN.txt"
   },
   {
    "ann_id": 476538,
@@ -18523,7 +18963,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476538_MCY.txt"
   },
   {
    "ann_id": 476609,
@@ -18565,7 +19006,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476609_RAD.txt"
   },
   {
    "ann_id": 476534,
@@ -18607,7 +19049,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476534_VCT.txt"
   },
   {
    "ann_id": 476480,
@@ -18649,7 +19092,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476480_TRU.txt"
   },
   {
    "ann_id": 476457,
@@ -18691,7 +19135,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476457_BGH.txt"
   },
   {
    "ann_id": 476390,
@@ -18733,7 +19178,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ476390_LGF060.txt"
   },
   {
    "ann_id": 476318,
@@ -18775,7 +19221,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476318_IFT.txt"
   },
   {
    "ann_id": 476325,
@@ -18817,7 +19264,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476325_MFB.txt"
   },
   {
    "ann_id": 476104,
@@ -18859,7 +19307,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476104_AGL.txt"
   },
   {
    "ann_id": 476097,
@@ -18901,7 +19350,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476097_GXH.txt"
   },
   {
    "ann_id": 476116,
@@ -18943,7 +19393,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476116_TCM.txt"
   },
   {
    "ann_id": 476046,
@@ -18985,7 +19436,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ476046_GXH.txt"
   },
   {
    "ann_id": 475995,
@@ -19027,7 +19479,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ475995_ARB.txt"
   },
   {
    "ann_id": 475969,
@@ -19069,7 +19522,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ475969_TEM.txt"
   },
   {
    "ann_id": 475867,
@@ -19111,7 +19565,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ475867_SPG.txt"
   },
   {
    "ann_id": 475938,
@@ -19153,7 +19608,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ475938_TRA.txt"
   },
   {
    "ann_id": 475793,
@@ -19195,7 +19651,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ475793_APL.txt"
   },
   {
    "ann_id": 475790,
@@ -19237,7 +19694,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ475790_GEN.txt"
   },
   {
    "ann_id": 475857,
@@ -19279,7 +19737,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ475857_RAD.txt"
   },
   {
    "ann_id": 475859,
@@ -19321,7 +19780,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ475859_SPG.txt"
   },
   {
    "ann_id": 475660,
@@ -19363,7 +19823,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ475660_BLT.txt"
   },
   {
    "ann_id": 475662,
@@ -19405,7 +19866,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ475662_BPG.txt"
   },
   {
    "ann_id": 475707,
@@ -19447,7 +19909,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ475707_LGF060.txt"
   },
   {
    "ann_id": 475561,
@@ -19489,7 +19952,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ475561_AFT.txt"
   },
   {
    "ann_id": 475577,
@@ -19531,7 +19995,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ475577_GNZ.txt"
   },
   {
    "ann_id": 475499,
@@ -19573,7 +20038,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Share consolidation / subdivision"
+   "event_group": "Share consolidation / subdivision",
+   "mtfile": "NZ475499_KMD.txt"
   },
   {
    "ann_id": 475473,
@@ -19615,7 +20081,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ475473_TRU.txt"
   },
   {
    "ann_id": 475329,
@@ -19657,7 +20124,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ475329_IPL.txt"
   },
   {
    "ann_id": 475333,
@@ -19699,7 +20167,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ475333_SKO.txt"
   },
   {
    "ann_id": 475320,
@@ -19741,7 +20210,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ475320_IPL.txt"
   },
   {
    "ann_id": 475255,
@@ -19783,7 +20253,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ475255_MFT.txt"
   },
   {
    "ann_id": 475250,
@@ -19825,7 +20296,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ475250_OCA.txt"
   },
   {
    "ann_id": 475251,
@@ -19867,7 +20339,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ475251_SKO.txt"
   },
   {
    "ann_id": 475180,
@@ -19909,7 +20382,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ475180_TCM.txt"
   },
   {
    "ann_id": 475097,
@@ -19951,7 +20425,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ475097_GXH.txt"
   },
   {
    "ann_id": 475084,
@@ -19993,7 +20468,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ475084_RYM.txt"
   },
   {
    "ann_id": 475072,
@@ -20035,7 +20511,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ475072_WBCPJ.txt"
   },
   {
    "ann_id": 475073,
@@ -20077,7 +20554,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ475073_WBCPK.txt"
   },
   {
    "ann_id": 475075,
@@ -20119,7 +20597,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ475075_WBCPL.txt"
   },
   {
    "ann_id": 475076,
@@ -20161,7 +20640,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ475076_WBCPM.txt"
   },
   {
    "ann_id": 474989,
@@ -20203,7 +20683,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ474989_ATM.txt"
   },
   {
    "ann_id": 474975,
@@ -20245,7 +20726,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ474975_ERD.txt"
   },
   {
    "ann_id": 474988,
@@ -20287,7 +20769,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ474988_ERD.txt"
   },
   {
    "ann_id": 474901,
@@ -20329,7 +20812,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ474901_ARG.txt"
   },
   {
    "ann_id": 474899,
@@ -20371,7 +20855,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ474899_CRP.txt"
   },
   {
    "ann_id": 474969,
@@ -20413,7 +20898,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ474969_KFL.txt"
   },
   {
    "ann_id": 474898,
@@ -20455,7 +20941,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ474898_KPG.txt"
   },
   {
    "ann_id": 474891,
@@ -20497,7 +20984,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ474891_KPG.txt"
   },
   {
    "ann_id": 474892,
@@ -20539,7 +21027,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ474892_LGF060.txt"
   },
   {
    "ann_id": 474893,
@@ -20581,7 +21070,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ474893_LGF060.txt"
   },
   {
    "ann_id": 474818,
@@ -20623,7 +21113,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ474818_LGF060.txt"
   },
   {
    "ann_id": 474699,
@@ -20665,7 +21156,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ474699_APL.txt"
   },
   {
    "ann_id": 474566,
@@ -20707,7 +21199,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ474566_BPG.txt"
   },
   {
    "ann_id": 474554,
@@ -20749,7 +21242,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ474554_LOC.txt"
   },
   {
    "ann_id": 474463,
@@ -20791,7 +21285,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ474463_LOC.txt"
   },
   {
    "ann_id": 474365,
@@ -20833,7 +21328,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ474365_LOC.txt"
   },
   {
    "ann_id": 474364,
@@ -20875,7 +21371,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ474364_TRA.txt"
   },
   {
    "ann_id": 474002,
@@ -20917,7 +21414,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Repurchase / redemption"
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ474002_LOC.txt"
   },
   {
    "ann_id": 474007,
@@ -20959,7 +21457,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ474007_PHL.txt"
   },
   {
    "ann_id": 474006,
@@ -21001,7 +21500,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ474006_RAD.txt"
   },
   {
    "ann_id": 473868,
@@ -21043,7 +21543,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ473868_IFT.txt"
   },
   {
    "ann_id": 473828,
@@ -21085,7 +21586,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ473828_RYM.txt"
   },
   {
    "ann_id": 473840,
@@ -21127,7 +21629,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ473840_SPG.txt"
   },
   {
    "ann_id": 473761,
@@ -21169,7 +21672,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": 30.0,
-   "event_group": "Cash payment to holders"
+   "event_group": "Cash payment to holders",
+   "mtfile": "NZ473761_SCL.txt"
   },
   {
    "ann_id": 473673,
@@ -21211,7 +21715,8 @@
    "sub_price": null,
    "sub_ccy": null,
    "wht_pct": null,
-   "event_group": "Meeting"
+   "event_group": "Meeting",
+   "mtfile": "NZ473673_OCA.txt"
   }
  ],
  "securities": [
