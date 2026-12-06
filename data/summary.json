@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-06T08:13:40",
+ "generated_at": "2026-12-06T14:12:14",
  "market": "ASX",
- "total_events": 3470,
- "securities": 381,
+ "total_events": 5750,
+ "securities": 574,
  "first_ann": "2021-08-16",
  "last_ann": "2026-12-03",
  "link_rows": 122153,
@@ -10,23 +10,37 @@
  "families": [
   {
    "name": "Annual general meeting",
-   "events": 1052,
+   "events": 1638,
    "first": "2026-01-05",
    "last": "2026-12-02",
    "code": "MEET"
   },
   {
+   "name": "Special Dividend",
+   "events": 1052,
+   "first": "2026-01-02",
+   "last": "2026-12-03",
+   "code": "DVCA"
+  },
+  {
+   "name": "Cash Dividend (update)",
+   "events": 813,
+   "first": "2026-01-05",
+   "last": "2026-12-03",
+   "code": "DVOP"
+  },
+  {
    "name": "General meeting",
-   "events": 649,
+   "events": 682,
    "first": "2026-01-02",
    "last": "2026-12-01",
    "code": "OMET"
   },
   {
    "name": "Stock Consolidation",
-   "events": 486,
+   "events": 494,
    "first": "2026-01-02",
-   "last": "2026-11-24",
+   "last": "2026-12-03",
    "code": "SPLR"
   },
   {
@@ -37,13 +51,6 @@
    "code": "INTR"
   },
   {
-   "name": "Cash Dividend",
-   "events": 216,
-   "first": "2026-01-02",
-   "last": "2026-12-01",
-   "code": "DVCA"
-  },
-  {
    "name": "Entitlement offer (rights)",
    "events": 210,
    "first": "2026-01-07",
@@ -52,17 +59,17 @@
   },
   {
    "name": "Extraordinary general meeting",
-   "events": 185,
+   "events": 198,
    "first": "2026-01-02",
    "last": "2026-11-17",
    "code": "XMET"
   },
   {
    "name": "Cash Dividend (update)",
-   "events": 146,
-   "first": "2026-01-05",
+   "events": 176,
+   "first": "2026-01-02",
    "last": "2026-12-02",
-   "code": "DVOP"
+   "code": "DRIP"
   },
   {
    "name": "Buy-back - Employee/Selective",
@@ -77,13 +84,6 @@
    "first": "2026-01-02",
    "last": "2026-12-02",
    "code": "EXWA"
-  },
-  {
-   "name": "Cash Dividend (update)",
-   "events": 40,
-   "first": "2026-01-02",
-   "last": "2026-12-02",
-   "code": "DRIP"
   },
   {
    "name": "Return of Capital (in-specie)",
@@ -108,7 +108,7 @@
   },
   {
    "name": "Court meeting",
-   "events": 6,
+   "events": 7,
    "first": "2026-02-10",
    "last": "2026-12-03",
    "code": "CMET"
