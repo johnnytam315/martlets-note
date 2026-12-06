@@ -8,6 +8,10 @@
 <link rel="apple-touch-icon" href="assets/white_mark_180.png">
 <style>
   :root{--bg:#0d1117;--panel:#161b22;--line:#2b3440;--txt:#e6edf3;--dim:#8b98a5;--acc:#4aa3ff;--ok:#3fb950;--warn:#d29922;--mono:Consolas,"JetBrains Mono",monospace}
+  [data-theme=light]{--bg:#f6f8fa;--panel:#ffffff;--line:#d0d7de;--txt:#1f2328;--dim:#57606a;--acc:#0969da;--ok:#1a7f37;--warn:#9a6700;--card:#eaeef2}
+  .thbtn{font-family:inherit;font-size:10.5px;border:1px solid var(--line);color:var(--dim);background:var(--panel);border-radius:99px;padding:3px 10px;cursor:pointer;vertical-align:middle}
+  .thbtn:hover{color:var(--txt)}
+  a.brand{text-decoration:none;color:inherit}
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.6 "Segoe UI",system-ui,sans-serif}
   .wrap{max-width:none;margin:0;padding:12px 16px}
@@ -48,12 +52,17 @@
   footer{border-top:1px solid var(--line);margin-top:26px;padding:12px 0 26px;font-size:11px;color:var(--dim)}
   .fill{border:1px dashed var(--line);border-radius:8px;padding:12px 14px;color:var(--dim);font-size:12.5px}
 </style>
-</head>
+<script>
+try{if(localStorage.getItem('mn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}
+function toggleTheme(){var r=document.documentElement,l=r.getAttribute('data-theme')==='light';if(l)r.removeAttribute('data-theme');else r.setAttribute('data-theme','light');try{localStorage.setItem('mn-theme',l?'dark':'light')}catch(e){}themeInit();}
+function themeInit(){var b=document.getElementById('thBtn');if(b)b.textContent=(document.documentElement.getAttribute('data-theme')==='light')?'● Dark':'○ Light';var m=document.getElementById('markImg');if(m)m.src=(document.documentElement.getAttribute('data-theme')==='light')?'assets/navy_mark_512.png':'assets/white_mark_64.png';var l=document.getElementById('logoHome');if(l)l.href='index.html?m='+((typeof MARKET!=='undefined'&&MARKET)||'au');}
+document.addEventListener('DOMContentLoaded',themeInit);
+</script></head>
 <body>
 <div class="wrap">
   <header>
-    <div class="brand"><img src="assets/white_mark_64.png" alt="Martlet's Note mark" style="height:30px;vertical-align:middle"><h1>About</h1><span class="jp">announcements, distilled</span></div>
-    <span class="badge">Prototype Demo Only</span>
+    <a class="brand" id="logoHome" href="index.html"><img id="markImg" src="assets/white_mark_64.png" alt="Martlet's Note mark" style="height:30px;vertical-align:middle"><h1>About</h1><span class="jp">announcements, distilled</span></a>
+    <span style="display:inline-flex;gap:8px;align-items:center"><span class="badge">Prototype Demo Only</span><button class="thbtn" id="thBtn" onclick="toggleTheme()" title="Switch colour theme">○ Light</button></span>
   </header>
   <div class="switch">
     <div class="mkdrop">

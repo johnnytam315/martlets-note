@@ -8,6 +8,10 @@
 <link rel="apple-touch-icon" href="assets/white_mark_180.png">
 <style>
   :root{--bg:#0d1117;--panel:#161b22;--line:#2b3440;--txt:#e6edf3;--dim:#8b98a5;--acc:#4aa3ff;--warn:#d29922;--mono:Consolas,"JetBrains Mono",monospace}
+  [data-theme=light]{--bg:#f6f8fa;--panel:#ffffff;--line:#d0d7de;--txt:#1f2328;--dim:#57606a;--acc:#0969da;--ok:#1a7f37;--warn:#9a6700;--card:#eaeef2}
+  .thbtn{font-family:inherit;font-size:10.5px;border:1px solid var(--line);color:var(--dim);background:var(--panel);border-radius:99px;padding:3px 10px;cursor:pointer;vertical-align:middle}
+  .thbtn:hover{color:var(--txt)}
+  a.brand{text-decoration:none;color:inherit}
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.5 "Segoe UI",system-ui,sans-serif}
   .wrap{max-width:1150px;margin:0 auto;padding:16px}
@@ -52,12 +56,17 @@
   footer{border-top:1px solid var(--line);margin-top:20px;padding:12px 0 26px;font-size:11px;color:var(--dim)}
   @media(max-width:900px){table.list{display:block;overflow-x:auto;white-space:nowrap}}
 </style>
-</head>
+<script>
+try{if(localStorage.getItem('mn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}
+function toggleTheme(){var r=document.documentElement,l=r.getAttribute('data-theme')==='light';if(l)r.removeAttribute('data-theme');else r.setAttribute('data-theme','light');try{localStorage.setItem('mn-theme',l?'dark':'light')}catch(e){}themeInit();}
+function themeInit(){var b=document.getElementById('thBtn');if(b)b.textContent=(document.documentElement.getAttribute('data-theme')==='light')?'● Dark':'○ Light';var m=document.getElementById('markImg');if(m)m.src=(document.documentElement.getAttribute('data-theme')==='light')?'assets/navy_mark_512.png':'assets/white_mark_64.png';var l=document.getElementById('logoHome');if(l)l.href='index.html?m='+((typeof MARKET!=='undefined'&&MARKET)||'au');}
+document.addEventListener('DOMContentLoaded',themeInit);
+</script></head>
 <body>
 <div class="wrap">
   <header>
-    <div class="brand"><img src="assets/white_mark_64.png" alt="Martlet's Note mark" style="height:30px;vertical-align:middle"><h1>All announcements</h1><span class="jp">Martlet's Note log — links only, no files hosted</span></div>
-    <span class="badge">Prototype Demo Only</span>
+    <a class="brand" id="logoHome" href="index.html"><img id="markImg" src="assets/white_mark_64.png" alt="Martlet's Note mark" style="height:30px;vertical-align:middle"><h1>All announcements</h1><span class="jp">Martlet's Note log — links only, no files hosted</span></a>
+    <span style="display:inline-flex;gap:8px;align-items:center"><span class="badge">Prototype Demo Only</span><button class="thbtn" id="thBtn" onclick="toggleTheme()" title="Switch colour theme">○ Light</button></span>
   </header>
   <div class="switch">
     <div class="mkdrop">
@@ -159,10 +168,7 @@ async function boot(){
     SIMPLE=(await (await fetch(`data/${MARKET}/events.json?ts=`+Date.now())).json()).announcements||[];
     const s=await (await fetch(`data/${MARKET}/summary.json?ts=`+Date.now())).json().catch(()=>null);
     document.getElementById("strip").innerHTML=
-      `Last updated <b>${((s&&s.generated_at)||"").replace("T"," ").slice(0,16)||"—"}</b>`+
-      ` · <b>${MKT_NAME}</b> — latest <b>${SIMPLE.length}</b> announcements in our harvest`+
-      (s?` (window ${String(s.first_ann).replace(/(\d{4})-(\d{2})-(\d{2})/,"$3/$2/$1")} → ${String(s.last_ann).replace(/(\d{4})-(\d{2})-(\d{2})/,"$3/$2/$1")})`:"")+
-      `; the corporate-actions view covers the full window. Links point to the exchange originals.`;
+      `Last Updated: <b>${((s&&s.generated_at)||"").replace("T"," ").slice(0,16)||"—"}</b>`;
     const ds=SIMPLE.map(r=>r.ann_date).filter(Boolean).sort();
     const f=document.getElementById("dFrom"), t=document.getElementById("dTo");
     if(ds.length){ f.min=t.min=v8i(ds[0]); f.max=t.max=v8i(ds[ds.length-1]); }
@@ -171,7 +177,7 @@ async function boot(){
   }
   META=await (await fetch("data/links/meta.json?ts="+Date.now())).json();
   document.getElementById("strip").innerHTML=
-    `Last updated <b>${(META.updated_at||"").replace("T"," ").slice(0,16)}</b>`;
+    `Last Updated: <b>${(META.updated_at||"").replace("T"," ").slice(0,16)}</b>`;
   const days=[...META.days].sort((a,b)=>a.date<b.date?-1:1);
   const f=document.getElementById("dFrom"), t=document.getElementById("dTo");
   if(days.length){ f.min=t.min=days[0].date.replace(/(\d{4})(\d{2})(\d{2})/,"$1-$2-$3");
