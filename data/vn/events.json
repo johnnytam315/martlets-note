@@ -1,0 +1,3510 @@
+{
+ "generated_at": "2026-12-07T17:36:41",
+ "market": "VSDC",
+ "note": "Academic experiment. Verify against the notice original — used at your own risk. Vietnam showcase: built from public announcements of VSDC (Vietnam Depository and Clearing Corporation), the national central securities deposit, which publishes one corporate-action calendar for HOSE, HNX and UPCoM. Notices are issued in Vietnamese on prescribed templates; event names below are our translation, amounts are VND (Vietnamese dong; source format dot-thousands, comma-decimal kept verbatim). Ex-dates are not published by VSDC and are left blank. Bond principal repayment and share-buyback families are not covered yet.",
+ "events": [],
+ "securities": [],
+ "announcements": [
+  {
+   "ann_id": "202882",
+   "ann_date": "20261207",
+   "ticker": "SJ1",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202882"
+  },
+  {
+   "ann_id": "202742",
+   "ann_date": "20261207",
+   "ticker": "MBSL12602",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202742"
+  },
+  {
+   "ann_id": "201923",
+   "ann_date": "20261207",
+   "ticker": "MSF12405",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201923"
+  },
+  {
+   "ann_id": "202245",
+   "ann_date": "20261207",
+   "ticker": "BID12375",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202245"
+  },
+  {
+   "ann_id": "201147",
+   "ann_date": "20261207",
+   "ticker": "TSO12503",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201147"
+  },
+  {
+   "ann_id": "202735",
+   "ann_date": "20261207",
+   "ticker": "MBS12601",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202735"
+  },
+  {
+   "ann_id": "202909",
+   "ann_date": "20261207",
+   "ticker": "VBA12105",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202909"
+  },
+  {
+   "ann_id": "203171",
+   "ann_date": "20261207",
+   "ticker": "VJC12406",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/203171"
+  },
+  {
+   "ann_id": "203172",
+   "ann_date": "20261207",
+   "ticker": "VJC12505",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/203172"
+  },
+  {
+   "ann_id": "202603",
+   "ann_date": "20261204",
+   "ticker": "BVDB21063",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202603"
+  },
+  {
+   "ann_id": "202604",
+   "ann_date": "20261204",
+   "ticker": "BVDB21078",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202604"
+  },
+  {
+   "ann_id": "202605",
+   "ann_date": "20261204",
+   "ticker": "BVDB21093",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202605"
+  },
+  {
+   "ann_id": "202675",
+   "ann_date": "20261204",
+   "ticker": "G36",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202675"
+  },
+  {
+   "ann_id": "202878",
+   "ann_date": "20261204",
+   "ticker": "IDP",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202878"
+  },
+  {
+   "ann_id": "202755",
+   "ann_date": "20261204",
+   "ticker": "WSS",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202755"
+  },
+  {
+   "ann_id": "202214",
+   "ann_date": "20261204",
+   "ticker": "TDR12602",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202214"
+  },
+  {
+   "ann_id": "202895",
+   "ann_date": "20261204",
+   "ticker": "VHM12607",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202895"
+  },
+  {
+   "ann_id": "202754",
+   "ann_date": "20261204",
+   "ticker": "SZC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202754"
+  },
+  {
+   "ann_id": "202897",
+   "ann_date": "20261204",
+   "ticker": "VHM12609",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202897"
+  },
+  {
+   "ann_id": "202681",
+   "ann_date": "20261203",
+   "ticker": "VAB125034",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202681"
+  },
+  {
+   "ann_id": "202118",
+   "ann_date": "20261203",
+   "ticker": "SPM",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202118"
+  },
+  {
+   "ann_id": "202578",
+   "ann_date": "20261203",
+   "ticker": "VDS12602",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202578"
+  },
+  {
+   "ann_id": "202225",
+   "ann_date": "20261203",
+   "ticker": "MBB12512",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202225"
+  },
+  {
+   "ann_id": "202601",
+   "ann_date": "20261203",
+   "ticker": "BVDB20086",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202601"
+  },
+  {
+   "ann_id": "202576",
+   "ann_date": "20261203",
+   "ticker": "HDB12431",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202576"
+  },
+  {
+   "ann_id": "202602",
+   "ann_date": "20261203",
+   "ticker": "BVDB20101",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202602"
+  },
+  {
+   "ann_id": "202396",
+   "ann_date": "20261203",
+   "ticker": "GND",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202396"
+  },
+  {
+   "ann_id": "203057",
+   "ann_date": "20261203",
+   "ticker": "DDN",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/203057"
+  },
+  {
+   "ann_id": "202497",
+   "ann_date": "20261202",
+   "ticker": "MTA",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202497"
+  },
+  {
+   "ann_id": "202034",
+   "ann_date": "20261202",
+   "ticker": "MPY",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202034"
+  },
+  {
+   "ann_id": "202526",
+   "ann_date": "20261202",
+   "ticker": "TD2232114",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202526"
+  },
+  {
+   "ann_id": "202803",
+   "ann_date": "20261202",
+   "ticker": "TA9",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202803"
+  },
+  {
+   "ann_id": "202573",
+   "ann_date": "20261202",
+   "ticker": "VNZ",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202573"
+  },
+  {
+   "ann_id": "202815",
+   "ann_date": "20261202",
+   "ticker": "TPB12604",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202815"
+  },
+  {
+   "ann_id": "201918",
+   "ann_date": "20261202",
+   "ticker": "MSF12404",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201918"
+  },
+  {
+   "ann_id": "202224",
+   "ann_date": "20261202",
+   "ticker": "MBB12430",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202224"
+  },
+  {
+   "ann_id": "202591",
+   "ann_date": "20261202",
+   "ticker": "BVBS15177",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202591"
+  },
+  {
+   "ann_id": "202222",
+   "ann_date": "20261202",
+   "ticker": "MBB12429",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202222"
+  },
+  {
+   "ann_id": "202574",
+   "ann_date": "20261201",
+   "ticker": "HDB12332",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202574"
+  },
+  {
+   "ann_id": "202524",
+   "ann_date": "20261201",
+   "ticker": "TD1929181",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202524"
+  },
+  {
+   "ann_id": "202525",
+   "ann_date": "20261201",
+   "ticker": "TD2333122",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202525"
+  },
+  {
+   "ann_id": "202671",
+   "ann_date": "20261201",
+   "ticker": "VAB12301",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202671"
+  },
+  {
+   "ann_id": "202589",
+   "ann_date": "20261201",
+   "ticker": "BVBS17065",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202589"
+  },
+  {
+   "ann_id": "202672",
+   "ann_date": "20261201",
+   "ticker": "VAB12301",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202672"
+  },
+  {
+   "ann_id": "202226",
+   "ann_date": "20261201",
+   "ticker": "MBB12530",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202226"
+  },
+  {
+   "ann_id": "202165",
+   "ann_date": "20261201",
+   "ticker": "PSL",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202165"
+  },
+  {
+   "ann_id": "202507",
+   "ann_date": "20261201",
+   "ticker": "BCM12402",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202507"
+  },
+  {
+   "ann_id": "202887",
+   "ann_date": "20261201",
+   "ticker": "SWC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202887"
+  },
+  {
+   "ann_id": "202886",
+   "ann_date": "20261130",
+   "ticker": "VPX",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202886"
+  },
+  {
+   "ann_id": "201443",
+   "ann_date": "20261130",
+   "ticker": "CVRE2605",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201443"
+  },
+  {
+   "ann_id": "201578",
+   "ann_date": "20261130",
+   "ticker": "CVIC2602",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201578"
+  },
+  {
+   "ann_id": "202579",
+   "ann_date": "20261130",
+   "ticker": "HDB12513",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202579"
+  },
+  {
+   "ann_id": "201420",
+   "ann_date": "20261130",
+   "ticker": "CVPB2613",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201420"
+  },
+  {
+   "ann_id": "201468",
+   "ann_date": "20261130",
+   "ticker": "CVJC2604",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201468"
+  },
+  {
+   "ann_id": "202597",
+   "ann_date": "20261130",
+   "ticker": "BVDB19064",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202597"
+  },
+  {
+   "ann_id": "201646",
+   "ann_date": "20261130",
+   "ticker": "CHPG2619",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201646"
+  },
+  {
+   "ann_id": "202221",
+   "ann_date": "20261130",
+   "ticker": "MBB12428",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202221"
+  },
+  {
+   "ann_id": "201454",
+   "ann_date": "20261130",
+   "ticker": "CSTB2612",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201454"
+  },
+  {
+   "ann_id": "202800",
+   "ann_date": "20261127",
+   "ticker": "SBT426026",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202800"
+  },
+  {
+   "ann_id": "202809",
+   "ann_date": "20261127",
+   "ticker": "SGA12301",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202809"
+  },
+  {
+   "ann_id": "202764",
+   "ann_date": "20261127",
+   "ticker": "GDA",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202764"
+  },
+  {
+   "ann_id": "202802",
+   "ann_date": "20261127",
+   "ticker": "OCB12530",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202802"
+  },
+  {
+   "ann_id": "202397",
+   "ann_date": "20261127",
+   "ticker": "IRC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202397"
+  },
+  {
+   "ann_id": "202018",
+   "ann_date": "20261127",
+   "ticker": "ISG",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202018"
+  },
+  {
+   "ann_id": "202506",
+   "ann_date": "20261127",
+   "ticker": "APG12501",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202506"
+  },
+  {
+   "ann_id": "202649",
+   "ann_date": "20261127",
+   "ticker": "BVH",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202649"
+  },
+  {
+   "ann_id": "202669",
+   "ann_date": "20261127",
+   "ticker": "PVS",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202669"
+  },
+  {
+   "ann_id": "202737",
+   "ann_date": "20261127",
+   "ticker": "APM12501",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202737"
+  },
+  {
+   "ann_id": "202682",
+   "ann_date": "20261126",
+   "ticker": "CMV",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202682"
+  },
+  {
+   "ann_id": "202582",
+   "ann_date": "20261126",
+   "ticker": "VDSL12604",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202582"
+  },
+  {
+   "ann_id": "202026",
+   "ann_date": "20261126",
+   "ticker": "KLB125031",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202026"
+  },
+  {
+   "ann_id": "202753",
+   "ann_date": "20261126",
+   "ticker": "DMX",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202753"
+  },
+  {
+   "ann_id": "202326",
+   "ann_date": "20261126",
+   "ticker": "MBB12425",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202326"
+  },
+  {
+   "ann_id": "202442",
+   "ann_date": "20261126",
+   "ticker": "CPH",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202442"
+  },
+  {
+   "ann_id": "202751",
+   "ann_date": "20261126",
+   "ticker": "TMI12304",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202751"
+  },
+  {
+   "ann_id": "202223",
+   "ann_date": "20261126",
+   "ticker": "CTG12339",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202223"
+  },
+  {
+   "ann_id": "202738",
+   "ann_date": "20261126",
+   "ticker": "NSH",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202738"
+  },
+  {
+   "ann_id": "202231",
+   "ann_date": "20261126",
+   "ticker": "MBB12529",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202231"
+  },
+  {
+   "ann_id": "202489",
+   "ann_date": "20261125",
+   "ticker": "SMB",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202489"
+  },
+  {
+   "ann_id": "202683",
+   "ann_date": "20261125",
+   "ticker": "PS1L12601",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202683"
+  },
+  {
+   "ann_id": "202670",
+   "ann_date": "20261125",
+   "ticker": "ECF12502",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202670"
+  },
+  {
+   "ann_id": "202739",
+   "ann_date": "20261125",
+   "ticker": "BHD12401",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202739"
+  },
+  {
+   "ann_id": "202623",
+   "ann_date": "20261125",
+   "ticker": "IPA12405",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202623"
+  },
+  {
+   "ann_id": "201906",
+   "ann_date": "20261125",
+   "ticker": "BID12211",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201906"
+  },
+  {
+   "ann_id": "202344",
+   "ann_date": "20261125",
+   "ticker": "AFX",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202344"
+  },
+  {
+   "ann_id": "201917",
+   "ann_date": "20261125",
+   "ticker": "MSF12403",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201917"
+  },
+  {
+   "ann_id": "202205",
+   "ann_date": "20261125",
+   "ticker": "NHV",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202205"
+  },
+  {
+   "ann_id": "202230",
+   "ann_date": "20261125",
+   "ticker": "MBB12528",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202230"
+  },
+  {
+   "ann_id": "202801",
+   "ann_date": "20261124",
+   "ticker": "OCB12530",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202801"
+  },
+  {
+   "ann_id": "202678",
+   "ann_date": "20261124",
+   "ticker": "OCB12530",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202678"
+  },
+  {
+   "ann_id": "201151",
+   "ann_date": "20261123",
+   "ticker": "TSO12604",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201151"
+  },
+  {
+   "ann_id": "202106",
+   "ann_date": "20261123",
+   "ticker": "CTG12419",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202106"
+  },
+  {
+   "ann_id": "202229",
+   "ann_date": "20261123",
+   "ticker": "MBB12527",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202229"
+  },
+  {
+   "ann_id": "202622",
+   "ann_date": "20261123",
+   "ticker": "MNB425035",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202622"
+  },
+  {
+   "ann_id": "201557",
+   "ann_date": "20261123",
+   "ticker": "SSA12105",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201557"
+  },
+  {
+   "ann_id": "202516",
+   "ann_date": "20261123",
+   "ticker": "HAM",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202516"
+  },
+  {
+   "ann_id": "201274",
+   "ann_date": "20261123",
+   "ticker": "TD2328101",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201274"
+  },
+  {
+   "ann_id": "202011",
+   "ann_date": "20261123",
+   "ticker": "MVB",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202011"
+  },
+  {
+   "ann_id": "201344",
+   "ann_date": "20261123",
+   "ticker": "BVBS17064",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201344"
+  },
+  {
+   "ann_id": "201978",
+   "ann_date": "20261123",
+   "ticker": "TIX",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201978"
+  },
+  {
+   "ann_id": "202504",
+   "ann_date": "20261120",
+   "ticker": "BAB12510",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202504"
+  },
+  {
+   "ann_id": "202443",
+   "ann_date": "20261120",
+   "ticker": "ORS12502",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202443"
+  },
+  {
+   "ann_id": "202155",
+   "ann_date": "20261120",
+   "ticker": "KSV",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202155"
+  },
+  {
+   "ann_id": "202408",
+   "ann_date": "20261120",
+   "ticker": "TPB12447",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202408"
+  },
+  {
+   "ann_id": "202069",
+   "ann_date": "20261120",
+   "ticker": "MH3",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202069"
+  },
+  {
+   "ann_id": "202393",
+   "ann_date": "20261120",
+   "ticker": "SZB",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202393"
+  },
+  {
+   "ann_id": "201476",
+   "ann_date": "20261120",
+   "ticker": "VJC12335",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201476"
+  },
+  {
+   "ann_id": "201955",
+   "ann_date": "20261120",
+   "ticker": "MQN",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201955"
+  },
+  {
+   "ann_id": "201342",
+   "ann_date": "20261120",
+   "ticker": "BVBS20120",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201342"
+  },
+  {
+   "ann_id": "201343",
+   "ann_date": "20261120",
+   "ticker": "BVBS20126",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201343"
+  },
+  {
+   "ann_id": "201483",
+   "ann_date": "20261119",
+   "ticker": "VJC12309",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201483"
+  },
+  {
+   "ann_id": "201677",
+   "ann_date": "20261119",
+   "ticker": "PVB",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201677"
+  },
+  {
+   "ann_id": "202025",
+   "ann_date": "20261119",
+   "ticker": "MBN",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202025"
+  },
+  {
+   "ann_id": "201623",
+   "ann_date": "20261119",
+   "ticker": "CTG12338",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201623"
+  },
+  {
+   "ann_id": "202390",
+   "ann_date": "20261119",
+   "ticker": "NLG12501",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202390"
+  },
+  {
+   "ann_id": "202422",
+   "ann_date": "20261119",
+   "ticker": "TPB12445",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202422"
+  },
+  {
+   "ann_id": "202129",
+   "ann_date": "20261119",
+   "ticker": "DLT",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202129"
+  },
+  {
+   "ann_id": "201273",
+   "ann_date": "20261119",
+   "ticker": "TD2035028",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201273"
+  },
+  {
+   "ann_id": "202674",
+   "ann_date": "20261119",
+   "ticker": "DSD",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202674"
+  },
+  {
+   "ann_id": "201364",
+   "ann_date": "20261118",
+   "ticker": "BVDB21076",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201364"
+  },
+  {
+   "ann_id": "201477",
+   "ann_date": "20261118",
+   "ticker": "VJC12334",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201477"
+  },
+  {
+   "ann_id": "201271",
+   "ann_date": "20261118",
+   "ticker": "TD2136030",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201271"
+  },
+  {
+   "ann_id": "201365",
+   "ann_date": "20261118",
+   "ticker": "BVDB21091",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201365"
+  },
+  {
+   "ann_id": "202211",
+   "ann_date": "20261118",
+   "ticker": "CMW",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202211"
+  },
+  {
+   "ann_id": "202237",
+   "ann_date": "20261118",
+   "ticker": "TSL12101",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202237"
+  },
+  {
+   "ann_id": "202238",
+   "ann_date": "20261118",
+   "ticker": "TSL12102",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202238"
+  },
+  {
+   "ann_id": "201362",
+   "ann_date": "20261118",
+   "ticker": "BVDB21061",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201362"
+  },
+  {
+   "ann_id": "202029",
+   "ann_date": "20261118",
+   "ticker": "NSC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202029"
+  },
+  {
+   "ann_id": "201146",
+   "ann_date": "20261118",
+   "ticker": "TSO12502",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201146"
+  },
+  {
+   "ann_id": "201339",
+   "ann_date": "20261117",
+   "ticker": "BVBS23246",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201339"
+  },
+  {
+   "ann_id": "202098",
+   "ann_date": "20261117",
+   "ticker": "TIN",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202098"
+  },
+  {
+   "ann_id": "202219",
+   "ann_date": "20261117",
+   "ticker": "PRT",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202219"
+  },
+  {
+   "ann_id": "202327",
+   "ann_date": "20261117",
+   "ticker": "SHS12503",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202327"
+  },
+  {
+   "ann_id": "201340",
+   "ann_date": "20261117",
+   "ticker": "BVBS23272",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201340"
+  },
+  {
+   "ann_id": "201341",
+   "ann_date": "20261117",
+   "ticker": "BVBS25022",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201341"
+  },
+  {
+   "ann_id": "202115",
+   "ann_date": "20261117",
+   "ticker": "TPQ12104",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202115"
+  },
+  {
+   "ann_id": "201338",
+   "ann_date": "20261117",
+   "ticker": "BVBS17063",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201338"
+  },
+  {
+   "ann_id": "201358",
+   "ann_date": "20261117",
+   "ticker": "BVDB20085",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201358"
+  },
+  {
+   "ann_id": "202040",
+   "ann_date": "20261117",
+   "ticker": "TCB12524",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202040"
+  },
+  {
+   "ann_id": "201864",
+   "ann_date": "20261116",
+   "ticker": "KNCL12601",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201864"
+  },
+  {
+   "ann_id": "201927",
+   "ann_date": "20261116",
+   "ticker": "GIL",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201927"
+  },
+  {
+   "ann_id": "202752",
+   "ann_date": "20261116",
+   "ticker": "SSA12104",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202752"
+  },
+  {
+   "ann_id": "202162",
+   "ann_date": "20261116",
+   "ticker": "TPB12333",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202162"
+  },
+  {
+   "ann_id": "201728",
+   "ann_date": "20261116",
+   "ticker": "TNG124027",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201728"
+  },
+  {
+   "ann_id": "202028",
+   "ann_date": "20261116",
+   "ticker": "CPT12201",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202028"
+  },
+  {
+   "ann_id": "202174",
+   "ann_date": "20261116",
+   "ticker": "BID12556",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202174"
+  },
+  {
+   "ann_id": "201671",
+   "ann_date": "20261116",
+   "ticker": "MTV",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201671"
+  },
+  {
+   "ann_id": "201269",
+   "ann_date": "20261116",
+   "ticker": "TD2535029",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201269"
+  },
+  {
+   "ann_id": "201354",
+   "ann_date": "20261116",
+   "ticker": "BVDB19042",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201354"
+  },
+  {
+   "ann_id": "201859",
+   "ann_date": "20261113",
+   "ticker": "VCB12105",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201859"
+  },
+  {
+   "ann_id": "201889",
+   "ann_date": "20261113",
+   "ticker": "BID12513",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201889"
+  },
+  {
+   "ann_id": "201812",
+   "ann_date": "20261113",
+   "ticker": "VBA12104",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201812"
+  },
+  {
+   "ann_id": "201837",
+   "ann_date": "20261113",
+   "ticker": "LBM",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201837"
+  },
+  {
+   "ann_id": "202082",
+   "ann_date": "20261113",
+   "ticker": "VEA",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202082"
+  },
+  {
+   "ann_id": "201475",
+   "ann_date": "20261113",
+   "ticker": "VJC12405",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201475"
+  },
+  {
+   "ann_id": "202119",
+   "ann_date": "20261113",
+   "ticker": "BPB12101",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202119"
+  },
+  {
+   "ann_id": "201932",
+   "ann_date": "20261113",
+   "ticker": "BID12370",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201932"
+  },
+  {
+   "ann_id": "202179",
+   "ann_date": "20261113",
+   "ticker": "UDJ",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202179"
+  },
+  {
+   "ann_id": "201862",
+   "ann_date": "20261113",
+   "ticker": "BID12557",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201862"
+  },
+  {
+   "ann_id": "201793",
+   "ann_date": "20261112",
+   "ticker": "VHM12606",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201793"
+  },
+  {
+   "ann_id": "201845",
+   "ann_date": "20261112",
+   "ticker": "HDB12509",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201845"
+  },
+  {
+   "ann_id": "201675",
+   "ann_date": "20261112",
+   "ticker": "TCB12523",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201675"
+  },
+  {
+   "ann_id": "202039",
+   "ann_date": "20261112",
+   "ticker": "GMX",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202039"
+  },
+  {
+   "ann_id": "201268",
+   "ann_date": "20261112",
+   "ticker": "TD2131019",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201268"
+  },
+  {
+   "ann_id": "202079",
+   "ann_date": "20261112",
+   "ticker": "NTP",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202079"
+  },
+  {
+   "ann_id": "202089",
+   "ann_date": "20261112",
+   "ticker": "BNC12501",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202089"
+  },
+  {
+   "ann_id": "202090",
+   "ann_date": "20261112",
+   "ticker": "BNC12502",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202090"
+  },
+  {
+   "ann_id": "202108",
+   "ann_date": "20261112",
+   "ticker": "LPB12514",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202108"
+  },
+  {
+   "ann_id": "201861",
+   "ann_date": "20261112",
+   "ticker": "WCS",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201861"
+  },
+  {
+   "ann_id": "201704",
+   "ann_date": "20261111",
+   "ticker": "TNG",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201704"
+  },
+  {
+   "ann_id": "202015",
+   "ann_date": "20261111",
+   "ticker": "TPB12547",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202015"
+  },
+  {
+   "ann_id": "201266",
+   "ann_date": "20261111",
+   "ticker": "TD2237126",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201266"
+  },
+  {
+   "ann_id": "201267",
+   "ann_date": "20261111",
+   "ticker": "TD2232112",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201267"
+  },
+  {
+   "ann_id": "201674",
+   "ann_date": "20261111",
+   "ticker": "PTC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201674"
+  },
+  {
+   "ann_id": "201737",
+   "ann_date": "20261111",
+   "ticker": "NPM12209",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201737"
+  },
+  {
+   "ann_id": "201247",
+   "ann_date": "20261111",
+   "ticker": "NUE",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201247"
+  },
+  {
+   "ann_id": "201694",
+   "ann_date": "20261111",
+   "ticker": "NAG",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201694"
+  },
+  {
+   "ann_id": "202020",
+   "ann_date": "20261111",
+   "ticker": "TPB12442",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202020"
+  },
+  {
+   "ann_id": "202023",
+   "ann_date": "20261111",
+   "ticker": "VPI",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202023"
+  },
+  {
+   "ann_id": "201561",
+   "ann_date": "20261110",
+   "ticker": "NKG",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201561"
+  },
+  {
+   "ann_id": "201602",
+   "ann_date": "20261110",
+   "ticker": "CTF",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201602"
+  },
+  {
+   "ann_id": "201933",
+   "ann_date": "20261110",
+   "ticker": "PIS",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201933"
+  },
+  {
+   "ann_id": "201684",
+   "ann_date": "20261110",
+   "ticker": "BID12552",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201684"
+  },
+  {
+   "ann_id": "201743",
+   "ann_date": "20261110",
+   "ticker": "VCB12103",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201743"
+  },
+  {
+   "ann_id": "201331",
+   "ann_date": "20261110",
+   "ticker": "BVBS23270",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201331"
+  },
+  {
+   "ann_id": "201698",
+   "ann_date": "20261110",
+   "ticker": "HAN",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201698"
+  },
+  {
+   "ann_id": "201919",
+   "ann_date": "20261110",
+   "ticker": "MSF12601",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201919"
+  },
+  {
+   "ann_id": "201265",
+   "ann_date": "20261110",
+   "ticker": "TD1828119",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201265"
+  },
+  {
+   "ann_id": "201781",
+   "ann_date": "20261110",
+   "ticker": "CHS",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201781"
+  },
+  {
+   "ann_id": "201700",
+   "ann_date": "20261109",
+   "ticker": "HEV",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201700"
+  },
+  {
+   "ann_id": "201313",
+   "ann_date": "20261109",
+   "ticker": "F8812506",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201313"
+  },
+  {
+   "ann_id": "201465",
+   "ann_date": "20261109",
+   "ticker": "CVPB2610",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201465"
+  },
+  {
+   "ann_id": "201739",
+   "ann_date": "20261109",
+   "ticker": "NPM12304",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201739"
+  },
+  {
+   "ann_id": "201463",
+   "ann_date": "20261109",
+   "ticker": "CSTB2609",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201463"
+  },
+  {
+   "ann_id": "201834",
+   "ann_date": "20261109",
+   "ticker": "RBC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201834"
+  },
+  {
+   "ann_id": "201644",
+   "ann_date": "20261109",
+   "ticker": "CSHB2608",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201644"
+  },
+  {
+   "ann_id": "201457",
+   "ann_date": "20261109",
+   "ticker": "CFPT2613",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201457"
+  },
+  {
+   "ann_id": "201740",
+   "ann_date": "20261109",
+   "ticker": "NPM12305",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201740"
+  },
+  {
+   "ann_id": "201738",
+   "ann_date": "20261109",
+   "ticker": "NPM12303",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201738"
+  },
+  {
+   "ann_id": "201021",
+   "ann_date": "20261106",
+   "ticker": "EIB12403",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201021"
+  },
+  {
+   "ann_id": "201022",
+   "ann_date": "20261106",
+   "ticker": "EIB12404",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201022"
+  },
+  {
+   "ann_id": "201799",
+   "ann_date": "20261106",
+   "ticker": "TPB12326",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201799"
+  },
+  {
+   "ann_id": "201575",
+   "ann_date": "20261106",
+   "ticker": "QNT",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201575"
+  },
+  {
+   "ann_id": "201954",
+   "ann_date": "20261106",
+   "ticker": "FCN12601",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201954"
+  },
+  {
+   "ann_id": "201410",
+   "ann_date": "20261106",
+   "ticker": "TTZ",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201410"
+  },
+  {
+   "ann_id": "201874",
+   "ann_date": "20261106",
+   "ticker": "TV6",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201874"
+  },
+  {
+   "ann_id": "201734",
+   "ann_date": "20261106",
+   "ticker": "QTP",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201734"
+  },
+  {
+   "ann_id": "201191",
+   "ann_date": "20261106",
+   "ticker": "BID12506",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201191"
+  },
+  {
+   "ann_id": "201024",
+   "ann_date": "20261105",
+   "ticker": "SGN",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201024"
+  },
+  {
+   "ann_id": "200750",
+   "ann_date": "20261105",
+   "ticker": "SZG",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200750"
+  },
+  {
+   "ann_id": "201479",
+   "ann_date": "20261105",
+   "ticker": "VJC12332",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201479"
+  },
+  {
+   "ann_id": "201437",
+   "ann_date": "20261105",
+   "ticker": "LLP12301",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201437"
+  },
+  {
+   "ann_id": "201726",
+   "ann_date": "20261105",
+   "ticker": "HDB12508",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201726"
+  },
+  {
+   "ann_id": "201516",
+   "ann_date": "20261105",
+   "ticker": "TPB12440",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201516"
+  },
+  {
+   "ann_id": "201149",
+   "ann_date": "20261105",
+   "ticker": "TSO12602",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201149"
+  },
+  {
+   "ann_id": "201656",
+   "ann_date": "20261105",
+   "ticker": "PNT",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201656"
+  },
+  {
+   "ann_id": "201111",
+   "ann_date": "20261105",
+   "ticker": "VIC12506",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201111"
+  },
+  {
+   "ann_id": "201448",
+   "ann_date": "20261105",
+   "ticker": "CTS",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201448"
+  },
+  {
+   "ann_id": "201798",
+   "ann_date": "20261104",
+   "ticker": "ENC12401",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201798"
+  },
+  {
+   "ann_id": "201433",
+   "ann_date": "20261104",
+   "ticker": "SBH",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201433"
+  },
+  {
+   "ann_id": "201480",
+   "ann_date": "20261104",
+   "ticker": "VJC12331",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201480"
+  },
+  {
+   "ann_id": "201777",
+   "ann_date": "20261104",
+   "ticker": "HGI",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201777"
+  },
+  {
+   "ann_id": "201810",
+   "ann_date": "20261104",
+   "ticker": "VNS",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201810"
+  },
+  {
+   "ann_id": "201519",
+   "ann_date": "20261104",
+   "ticker": "ASG12501",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201519"
+  },
+  {
+   "ann_id": "201324",
+   "ann_date": "20261104",
+   "ticker": "BVBS15173",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201324"
+  },
+  {
+   "ann_id": "201447",
+   "ann_date": "20261104",
+   "ticker": "VTM",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201447"
+  },
+  {
+   "ann_id": "201548",
+   "ann_date": "20261104",
+   "ticker": "ISH",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201548"
+  },
+  {
+   "ann_id": "201690",
+   "ann_date": "20261104",
+   "ticker": "C69",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201690"
+  },
+  {
+   "ann_id": "201699",
+   "ann_date": "20261103",
+   "ticker": "G36",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201699"
+  },
+  {
+   "ann_id": "201321",
+   "ann_date": "20261103",
+   "ticker": "BVBS17061",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201321"
+  },
+  {
+   "ann_id": "201322",
+   "ann_date": "20261103",
+   "ticker": "BVBS17092",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201322"
+  },
+  {
+   "ann_id": "201323",
+   "ann_date": "20261103",
+   "ticker": "BVBS22249",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201323"
+  },
+  {
+   "ann_id": "201770",
+   "ann_date": "20261103",
+   "ticker": "TCB",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201770"
+  },
+  {
+   "ann_id": "201390",
+   "ann_date": "20261103",
+   "ticker": "HND",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201390"
+  },
+  {
+   "ann_id": "201522",
+   "ann_date": "20261103",
+   "ticker": "TPB12546",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201522"
+  },
+  {
+   "ann_id": "201703",
+   "ann_date": "20261103",
+   "ticker": "SLS",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201703"
+  },
+  {
+   "ann_id": "201669",
+   "ann_date": "20261103",
+   "ticker": "CII425021",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201669"
+  },
+  {
+   "ann_id": "201521",
+   "ann_date": "20261103",
+   "ticker": "TPB12546",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201521"
+  },
+  {
+   "ann_id": "201028",
+   "ann_date": "20261102",
+   "ticker": "PRC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201028"
+  },
+  {
+   "ann_id": "200975",
+   "ann_date": "20261102",
+   "ticker": "CLW",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200975"
+  },
+  {
+   "ann_id": "201320",
+   "ann_date": "20261102",
+   "ticker": "BVBS23187",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201320"
+  },
+  {
+   "ann_id": "202810",
+   "ann_date": "20261102",
+   "ticker": "SMC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/202810"
+  },
+  {
+   "ann_id": "201621",
+   "ann_date": "20261102",
+   "ticker": "VDS",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201621"
+  },
+  {
+   "ann_id": "201116",
+   "ann_date": "20261102",
+   "ticker": "PMJ",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201116"
+  },
+  {
+   "ann_id": "201562",
+   "ann_date": "20261102",
+   "ticker": "SMC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201562"
+  },
+  {
+   "ann_id": "201347",
+   "ann_date": "20261102",
+   "ticker": "BVDB15251",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201347"
+  },
+  {
+   "ann_id": "201670",
+   "ann_date": "20261102",
+   "ticker": "BCM12503",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201670"
+  },
+  {
+   "ann_id": "201608",
+   "ann_date": "20261102",
+   "ticker": "TAU12502",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201608"
+  },
+  {
+   "ann_id": "201218",
+   "ann_date": "20261030",
+   "ticker": "ANV",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201218"
+  },
+  {
+   "ann_id": "201636",
+   "ann_date": "20261030",
+   "ticker": "NED",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201636"
+  },
+  {
+   "ann_id": "201084",
+   "ann_date": "20261030",
+   "ticker": "SJG",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201084"
+  },
+  {
+   "ann_id": "201641",
+   "ann_date": "20261030",
+   "ticker": "TCB",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201641"
+  },
+  {
+   "ann_id": "201234",
+   "ann_date": "20261030",
+   "ticker": "MSR12304",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201234"
+  },
+  {
+   "ann_id": "201470",
+   "ann_date": "20261030",
+   "ticker": "VHM12502",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201470"
+  },
+  {
+   "ann_id": "201508",
+   "ann_date": "20261030",
+   "ticker": "GHC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201508"
+  },
+  {
+   "ann_id": "201517",
+   "ann_date": "20261030",
+   "ticker": "TPB12545",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201517"
+  },
+  {
+   "ann_id": "201568",
+   "ann_date": "20261030",
+   "ticker": "LPB12412",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201568"
+  },
+  {
+   "ann_id": "201514",
+   "ann_date": "20261030",
+   "ticker": "NT2",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201514"
+  },
+  {
+   "ann_id": "200992",
+   "ann_date": "20261029",
+   "ticker": "SGJ12303",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200992"
+  },
+  {
+   "ann_id": "200824",
+   "ann_date": "20261029",
+   "ticker": "CTG12418",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200824"
+  },
+  {
+   "ann_id": "201315",
+   "ann_date": "20261029",
+   "ticker": "F88126015",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201315"
+  },
+  {
+   "ann_id": "201088",
+   "ann_date": "20261029",
+   "ticker": "VIC12505",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201088"
+  },
+  {
+   "ann_id": "201560",
+   "ann_date": "20261029",
+   "ticker": "DSH",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201560"
+  },
+  {
+   "ann_id": "201258",
+   "ann_date": "20261029",
+   "ticker": "DAC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201258"
+  },
+  {
+   "ann_id": "201481",
+   "ann_date": "20261029",
+   "ticker": "VJC12330",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201481"
+  },
+  {
+   "ann_id": "201482",
+   "ann_date": "20261029",
+   "ticker": "VJC12329",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201482"
+  },
+  {
+   "ann_id": "201211",
+   "ann_date": "20261029",
+   "ticker": "TAH",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201211"
+  },
+  {
+   "ann_id": "201372",
+   "ann_date": "20261029",
+   "ticker": "VPB12514",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201372"
+  },
+  {
+   "ann_id": "200393",
+   "ann_date": "20261028",
+   "ticker": "CHPG2621",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200393"
+  },
+  {
+   "ann_id": "200342",
+   "ann_date": "20261028",
+   "ticker": "CSHB2610",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200342"
+  },
+  {
+   "ann_id": "201000",
+   "ann_date": "20261028",
+   "ticker": "BAF",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201000"
+  },
+  {
+   "ann_id": "200650",
+   "ann_date": "20261028",
+   "ticker": "VAF",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200650"
+  },
+  {
+   "ann_id": "200392",
+   "ann_date": "20261028",
+   "ticker": "CFPT2616",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200392"
+  },
+  {
+   "ann_id": "200425",
+   "ann_date": "20261028",
+   "ticker": "CSTB2614",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200425"
+  },
+  {
+   "ann_id": "200335",
+   "ann_date": "20261028",
+   "ticker": "CHDB2606",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200335"
+  },
+  {
+   "ann_id": "200345",
+   "ann_date": "20261028",
+   "ticker": "CSSB2607",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200345"
+  },
+  {
+   "ann_id": "200334",
+   "ann_date": "20261028",
+   "ticker": "CVJC2602",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200334"
+  },
+  {
+   "ann_id": "200386",
+   "ann_date": "20261028",
+   "ticker": "CVIC2606",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200386"
+  },
+  {
+   "ann_id": "200096",
+   "ann_date": "20261027",
+   "ticker": "BVBS17091",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200096"
+  },
+  {
+   "ann_id": "201017",
+   "ann_date": "20261027",
+   "ticker": "VCP",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201017"
+  },
+  {
+   "ann_id": "200095",
+   "ann_date": "20261027",
+   "ticker": "BVBS17060",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200095"
+  },
+  {
+   "ann_id": "201319",
+   "ann_date": "20261027",
+   "ticker": "BVBS22248",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201319"
+  },
+  {
+   "ann_id": "201179",
+   "ann_date": "20261027",
+   "ticker": "VPI12501",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201179"
+  },
+  {
+   "ann_id": "201087",
+   "ann_date": "20261027",
+   "ticker": "VIC12504",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201087"
+  },
+  {
+   "ann_id": "201248",
+   "ann_date": "20261027",
+   "ticker": "IPA12404",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201248"
+  },
+  {
+   "ann_id": "201242",
+   "ann_date": "20261027",
+   "ticker": "VHM12603",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201242"
+  },
+  {
+   "ann_id": "201432",
+   "ann_date": "20261027",
+   "ticker": "TIN",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201432"
+  },
+  {
+   "ann_id": "201090",
+   "ann_date": "20261027",
+   "ticker": "VGS",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201090"
+  },
+  {
+   "ann_id": "200346",
+   "ann_date": "20261026",
+   "ticker": "CTCB2601",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200346"
+  },
+  {
+   "ann_id": "200341",
+   "ann_date": "20261026",
+   "ticker": "CSTB2604",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200341"
+  },
+  {
+   "ann_id": "200897",
+   "ann_date": "20261026",
+   "ticker": "BTG",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200897"
+  },
+  {
+   "ann_id": "201026",
+   "ann_date": "20261026",
+   "ticker": "BSA",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201026"
+  },
+  {
+   "ann_id": "200391",
+   "ann_date": "20261026",
+   "ticker": "CMWG2604",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200391"
+  },
+  {
+   "ann_id": "200333",
+   "ann_date": "20261026",
+   "ticker": "CHPG2604",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200333"
+  },
+  {
+   "ann_id": "200424",
+   "ann_date": "20261026",
+   "ticker": "CMBB2604",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200424"
+  },
+  {
+   "ann_id": "200895",
+   "ann_date": "20261026",
+   "ticker": "TTT",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200895"
+  },
+  {
+   "ann_id": "200983",
+   "ann_date": "20261026",
+   "ticker": "ADG",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200983"
+  },
+  {
+   "ann_id": "201246",
+   "ann_date": "20261026",
+   "ticker": "VMD",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201246"
+  },
+  {
+   "ann_id": "200939",
+   "ann_date": "20261023",
+   "ticker": "DTK",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200939"
+  },
+  {
+   "ann_id": "200985",
+   "ann_date": "20261023",
+   "ticker": "DDB",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200985"
+  },
+  {
+   "ann_id": "200165",
+   "ann_date": "20261023",
+   "ticker": "TL1535302",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200165"
+  },
+  {
+   "ann_id": "200166",
+   "ann_date": "20261023",
+   "ticker": "TD2027010",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200166"
+  },
+  {
+   "ann_id": "201231",
+   "ann_date": "20261023",
+   "ticker": "HTL12501",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201231"
+  },
+  {
+   "ann_id": "201300",
+   "ann_date": "20261023",
+   "ticker": "ACB12413",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201300"
+  },
+  {
+   "ann_id": "201250",
+   "ann_date": "20261023",
+   "ticker": "DWC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201250"
+  },
+  {
+   "ann_id": "201236",
+   "ann_date": "20261023",
+   "ticker": "MCP",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201236"
+  },
+  {
+   "ann_id": "201221",
+   "ann_date": "20261023",
+   "ticker": "MCC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201221"
+  },
+  {
+   "ann_id": "201389",
+   "ann_date": "20261023",
+   "ticker": "VUA",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201389"
+  },
+  {
+   "ann_id": "200501",
+   "ann_date": "20261022",
+   "ticker": "SBH",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200501"
+  },
+  {
+   "ann_id": "200164",
+   "ann_date": "20261022",
+   "ticker": "TD2126162",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200164"
+  },
+  {
+   "ann_id": "201064",
+   "ann_date": "20261022",
+   "ticker": "FHT12401",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201064"
+  },
+  {
+   "ann_id": "201284",
+   "ann_date": "20261022",
+   "ticker": "TGI12403",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201284"
+  },
+  {
+   "ann_id": "201083",
+   "ann_date": "20261022",
+   "ticker": "TMG",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201083"
+  },
+  {
+   "ann_id": "201067",
+   "ann_date": "20261022",
+   "ticker": "VPM12401",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201067"
+  },
+  {
+   "ann_id": "201110",
+   "ann_date": "20261022",
+   "ticker": "VHM12615",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201110"
+  },
+  {
+   "ann_id": "201085",
+   "ann_date": "20261022",
+   "ticker": "HPT",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201085"
+  },
+  {
+   "ann_id": "201285",
+   "ann_date": "20261022",
+   "ticker": "TGI12404",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201285"
+  },
+  {
+   "ann_id": "201192",
+   "ann_date": "20261022",
+   "ticker": "AAS",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201192"
+  },
+  {
+   "ann_id": "200844",
+   "ann_date": "20261021",
+   "ticker": "TCT",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200844"
+  },
+  {
+   "ann_id": "200743",
+   "ann_date": "20261021",
+   "ticker": "SPB",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200743"
+  },
+  {
+   "ann_id": "201134",
+   "ann_date": "20261021",
+   "ticker": "VTT",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201134"
+  },
+  {
+   "ann_id": "201212",
+   "ann_date": "20261021",
+   "ticker": "OCB12528",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201212"
+  },
+  {
+   "ann_id": "201096",
+   "ann_date": "20261021",
+   "ticker": "TCI",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201096"
+  },
+  {
+   "ann_id": "201219",
+   "ann_date": "20261021",
+   "ticker": "ORS",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201219"
+  },
+  {
+   "ann_id": "201193",
+   "ann_date": "20261021",
+   "ticker": "CTP",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201193"
+  },
+  {
+   "ann_id": "201188",
+   "ann_date": "20261021",
+   "ticker": "VFS",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201188"
+  },
+  {
+   "ann_id": "201062",
+   "ann_date": "20261021",
+   "ticker": "DLT",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201062"
+  },
+  {
+   "ann_id": "201176",
+   "ann_date": "20261021",
+   "ticker": "STW",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201176"
+  },
+  {
+   "ann_id": "200085",
+   "ann_date": "20261020",
+   "ticker": "BVBS16410",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200085"
+  },
+  {
+   "ann_id": "200862",
+   "ann_date": "20261020",
+   "ticker": "CJC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200862"
+  },
+  {
+   "ann_id": "200947",
+   "ann_date": "20261020",
+   "ticker": "SSC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200947"
+  },
+  {
+   "ann_id": "201030",
+   "ann_date": "20261020",
+   "ticker": "IDT12401",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201030"
+  },
+  {
+   "ann_id": "200991",
+   "ann_date": "20261020",
+   "ticker": "TPB12315",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200991"
+  },
+  {
+   "ann_id": "200149",
+   "ann_date": "20261020",
+   "ticker": "ACB12412",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200149"
+  },
+  {
+   "ann_id": "200084",
+   "ann_date": "20261020",
+   "ticker": "BVBS23186",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200084"
+  },
+  {
+   "ann_id": "200163",
+   "ann_date": "20261020",
+   "ticker": "TD2434027",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200163"
+  },
+  {
+   "ann_id": "200086",
+   "ann_date": "20261020",
+   "ticker": "BVBS22247",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200086"
+  },
+  {
+   "ann_id": "201019",
+   "ann_date": "20261019",
+   "ticker": "STC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201019"
+  },
+  {
+   "ann_id": "201016",
+   "ann_date": "20261019",
+   "ticker": "VTH",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201016"
+  },
+  {
+   "ann_id": "200374",
+   "ann_date": "20261019",
+   "ticker": "MBB12106",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200374"
+  },
+  {
+   "ann_id": "200748",
+   "ann_date": "20261019",
+   "ticker": "HEJ",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200748"
+  },
+  {
+   "ann_id": "200943",
+   "ann_date": "20261019",
+   "ticker": "SEP",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200943"
+  },
+  {
+   "ann_id": "200990",
+   "ann_date": "20261019",
+   "ticker": "TPB12543",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200990"
+  },
+  {
+   "ann_id": "200838",
+   "ann_date": "20261019",
+   "ticker": "CTG12417",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200838"
+  },
+  {
+   "ann_id": "200351",
+   "ann_date": "20261019",
+   "ticker": "MBB12107",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200351"
+  },
+  {
+   "ann_id": "201018",
+   "ann_date": "20261019",
+   "ticker": "CPT12201",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201018"
+  },
+  {
+   "ann_id": "200730",
+   "ann_date": "20261019",
+   "ticker": "SBA",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200730"
+  },
+  {
+   "ann_id": "200347",
+   "ann_date": "20261016",
+   "ticker": "CTCB2522",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200347"
+  },
+  {
+   "ann_id": "201051",
+   "ann_date": "20261016",
+   "ticker": "DWC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201051"
+  },
+  {
+   "ann_id": "200946",
+   "ann_date": "20261016",
+   "ticker": "NNT",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200946"
+  },
+  {
+   "ann_id": "200340",
+   "ann_date": "20261016",
+   "ticker": "CVPB2531",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200340"
+  },
+  {
+   "ann_id": "200390",
+   "ann_date": "20261016",
+   "ticker": "CSTB2536",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200390"
+  },
+  {
+   "ann_id": "201053",
+   "ann_date": "20261016",
+   "ticker": "CFV",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201053"
+  },
+  {
+   "ann_id": "200799",
+   "ann_date": "20261016",
+   "ticker": "HDB12423",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200799"
+  },
+  {
+   "ann_id": "201020",
+   "ann_date": "20261016",
+   "ticker": "TV4",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201020"
+  },
+  {
+   "ann_id": "201023",
+   "ann_date": "20261016",
+   "ticker": "LPB12513",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201023"
+  },
+  {
+   "ann_id": "200851",
+   "ann_date": "20261015",
+   "ticker": "GCF",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200851"
+  },
+  {
+   "ann_id": "200752",
+   "ann_date": "20261015",
+   "ticker": "DRL",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200752"
+  },
+  {
+   "ann_id": "200790",
+   "ann_date": "20261015",
+   "ticker": "TBC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200790"
+  },
+  {
+   "ann_id": "201052",
+   "ann_date": "20261015",
+   "ticker": "BMV",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201052"
+  },
+  {
+   "ann_id": "200567",
+   "ann_date": "20261015",
+   "ticker": "ALC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200567"
+  },
+  {
+   "ann_id": "201056",
+   "ann_date": "20261015",
+   "ticker": "SGG12101",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201056"
+  },
+  {
+   "ann_id": "201057",
+   "ann_date": "20261015",
+   "ticker": "MZG",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201057"
+  },
+  {
+   "ann_id": "200986",
+   "ann_date": "20261015",
+   "ticker": "TPB12542",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200986"
+  },
+  {
+   "ann_id": "200809",
+   "ann_date": "20261015",
+   "ticker": "TRA",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200809"
+  },
+  {
+   "ann_id": "200891",
+   "ann_date": "20261015",
+   "ticker": "HVT",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200891"
+  },
+  {
+   "ann_id": "201001",
+   "ann_date": "20261014",
+   "ticker": "PVM",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/201001"
+  },
+  {
+   "ann_id": "200938",
+   "ann_date": "20261014",
+   "ticker": "VPX",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200938"
+  },
+  {
+   "ann_id": "200162",
+   "ann_date": "20261014",
+   "ticker": "TD2232111",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200162"
+  },
+  {
+   "ann_id": "200940",
+   "ann_date": "20261014",
+   "ticker": "DSE125018",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200940"
+  },
+  {
+   "ann_id": "200949",
+   "ann_date": "20261014",
+   "ticker": "LPB12511",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200949"
+  },
+  {
+   "ann_id": "200794",
+   "ann_date": "20261014",
+   "ticker": "TPB12541",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200794"
+  },
+  {
+   "ann_id": "200816",
+   "ann_date": "20261014",
+   "ticker": "VBB12102",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200816"
+  },
+  {
+   "ann_id": "200795",
+   "ann_date": "20261014",
+   "ticker": "TPB12541",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200795"
+  },
+  {
+   "ann_id": "200846",
+   "ann_date": "20261014",
+   "ticker": "HAG12601",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200846"
+  },
+  {
+   "ann_id": "200919",
+   "ann_date": "20261014",
+   "ticker": "TCO",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200919"
+  },
+  {
+   "ann_id": "200081",
+   "ann_date": "20261013",
+   "ticker": "BVBS22246",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200081"
+  },
+  {
+   "ann_id": "200690",
+   "ann_date": "20261013",
+   "ticker": "PTV",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200690"
+  },
+  {
+   "ann_id": "200769",
+   "ann_date": "20261013",
+   "ticker": "QTA12302",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200769"
+  },
+  {
+   "ann_id": "200908",
+   "ann_date": "20261013",
+   "ticker": "KHX",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200908"
+  },
+  {
+   "ann_id": "200918",
+   "ann_date": "20261013",
+   "ticker": "TPQ12103",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200918"
+  },
+  {
+   "ann_id": "200080",
+   "ann_date": "20261013",
+   "ticker": "BVBS16409",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200080"
+  },
+  {
+   "ann_id": "200362",
+   "ann_date": "20261013",
+   "ticker": "TKA",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200362"
+  },
+  {
+   "ann_id": "200160",
+   "ann_date": "20261013",
+   "ticker": "TD1934192",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200160"
+  },
+  {
+   "ann_id": "200238",
+   "ann_date": "20261013",
+   "ticker": "NTH",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200238"
+  },
+  {
+   "ann_id": "200148",
+   "ann_date": "20261013",
+   "ticker": "ACB12411",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200148"
+  },
+  {
+   "ann_id": "200692",
+   "ann_date": "20261012",
+   "ticker": "DPR",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200692"
+  },
+  {
+   "ann_id": "200843",
+   "ann_date": "20261012",
+   "ticker": "HTC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200843"
+  },
+  {
+   "ann_id": "200472",
+   "ann_date": "20261012",
+   "ticker": "MTD12501",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200472"
+  },
+  {
+   "ann_id": "200649",
+   "ann_date": "20261012",
+   "ticker": "AST",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200649"
+  },
+  {
+   "ann_id": "200558",
+   "ann_date": "20261012",
+   "ticker": "BTP",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200558"
+  },
+  {
+   "ann_id": "200088",
+   "ann_date": "20261012",
+   "ticker": "BVDB15248",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200088"
+  },
+  {
+   "ann_id": "199371",
+   "ann_date": "20261012",
+   "ticker": "MSN123014",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/199371"
+  },
+  {
+   "ann_id": "200195",
+   "ann_date": "20261012",
+   "ticker": "VDS12603",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200195"
+  },
+  {
+   "ann_id": "199741",
+   "ann_date": "20261012",
+   "ticker": "BID12366",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/199741"
+  },
+  {
+   "ann_id": "200078",
+   "ann_date": "20261012",
+   "ticker": "BVBS18230",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200078"
+  },
+  {
+   "ann_id": "200744",
+   "ann_date": "20261009",
+   "ticker": "CII12403",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200744"
+  },
+  {
+   "ann_id": "200861",
+   "ann_date": "20261009",
+   "ticker": "BSI",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200861"
+  },
+  {
+   "ann_id": "200569",
+   "ann_date": "20261009",
+   "ticker": "CCS",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200569"
+  },
+  {
+   "ann_id": "200157",
+   "ann_date": "20261009",
+   "ticker": "TD1429095",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200157"
+  },
+  {
+   "ann_id": "200853",
+   "ann_date": "20261009",
+   "ticker": "TGI12302",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200853"
+  },
+  {
+   "ann_id": "200892",
+   "ann_date": "20261009",
+   "ticker": "SHS",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200892"
+  },
+  {
+   "ann_id": "200159",
+   "ann_date": "20261009",
+   "ticker": "TD2050036",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200159"
+  },
+  {
+   "ann_id": "199928",
+   "ann_date": "20261009",
+   "ticker": "VJC12404",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/199928"
+  },
+  {
+   "ann_id": "200309",
+   "ann_date": "20261009",
+   "ticker": "LHT12404",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200309"
+  },
+  {
+   "ann_id": "200852",
+   "ann_date": "20261009",
+   "ticker": "TGI12301",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200852"
+  },
+  {
+   "ann_id": "200434",
+   "ann_date": "20261008",
+   "ticker": "KDH",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200434"
+  },
+  {
+   "ann_id": "200488",
+   "ann_date": "20261008",
+   "ticker": "MWG",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200488"
+  },
+  {
+   "ann_id": "200797",
+   "ann_date": "20261008",
+   "ticker": "GMD",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200797"
+  },
+  {
+   "ann_id": "199661",
+   "ann_date": "20261008",
+   "ticker": "BIC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/199661"
+  },
+  {
+   "ann_id": "200414",
+   "ann_date": "20261008",
+   "ticker": "MST",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200414"
+  },
+  {
+   "ann_id": "200223",
+   "ann_date": "20261008",
+   "ticker": "WTC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200223"
+  },
+  {
+   "ann_id": "200489",
+   "ann_date": "20261008",
+   "ticker": "PIA",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200489"
+  },
+  {
+   "ann_id": "200559",
+   "ann_date": "20261008",
+   "ticker": "TTE12101",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200559"
+  },
+  {
+   "ann_id": "200644",
+   "ann_date": "20261008",
+   "ticker": "TV1",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200644"
+  },
+  {
+   "ann_id": "200655",
+   "ann_date": "20261008",
+   "ticker": "EVF12504",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200655"
+  },
+  {
+   "ann_id": "200156",
+   "ann_date": "20261007",
+   "ticker": "TD2237125",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200156"
+  },
+  {
+   "ann_id": "199751",
+   "ann_date": "20261007",
+   "ticker": "BID12549",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/199751"
+  },
+  {
+   "ann_id": "200672",
+   "ann_date": "20261007",
+   "ticker": "PGB",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200672"
+  },
+  {
+   "ann_id": "200300",
+   "ann_date": "20261007",
+   "ticker": "INC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200300"
+  },
+  {
+   "ann_id": "200155",
+   "ann_date": "20261007",
+   "ticker": "TD1646503",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200155"
+  },
+  {
+   "ann_id": "200593",
+   "ann_date": "20261007",
+   "ticker": "TCB12521",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200593"
+  },
+  {
+   "ann_id": "200411",
+   "ann_date": "20261007",
+   "ticker": "MBB12620",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200411"
+  },
+  {
+   "ann_id": "200648",
+   "ann_date": "20261007",
+   "ticker": "HNH12401",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200648"
+  },
+  {
+   "ann_id": "199755",
+   "ann_date": "20261007",
+   "ticker": "BID12550",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/199755"
+  },
+  {
+   "ann_id": "200505",
+   "ann_date": "20261006",
+   "ticker": "DHT",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200505"
+  },
+  {
+   "ann_id": "200568",
+   "ann_date": "20261006",
+   "ticker": "PSE",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200568"
+  },
+  {
+   "ann_id": "200540",
+   "ann_date": "20261006",
+   "ticker": "SMV",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200540"
+  },
+  {
+   "ann_id": "200077",
+   "ann_date": "20261006",
+   "ticker": "BVBS16408",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200077"
+  },
+  {
+   "ann_id": "200087",
+   "ann_date": "20261006",
+   "ticker": "BVDB15247",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200087"
+  },
+  {
+   "ann_id": "200439",
+   "ann_date": "20261006",
+   "ticker": "SHL12502",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200439"
+  },
+  {
+   "ann_id": "200445",
+   "ann_date": "20261006",
+   "ticker": "TPB12540",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200445"
+  },
+  {
+   "ann_id": "200322",
+   "ann_date": "20261006",
+   "ticker": "TBD",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200322"
+  },
+  {
+   "ann_id": "200438",
+   "ann_date": "20261006",
+   "ticker": "SHL12503",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200438"
+  },
+  {
+   "ann_id": "200440",
+   "ann_date": "20261006",
+   "ticker": "SHL12501",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200440"
+  },
+  {
+   "ann_id": "200312",
+   "ann_date": "20261005",
+   "ticker": "UDC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200312"
+  },
+  {
+   "ann_id": "200495",
+   "ann_date": "20261005",
+   "ticker": "VHF",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200495"
+  },
+  {
+   "ann_id": "200510",
+   "ann_date": "20261005",
+   "ticker": "TPP",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200510"
+  },
+  {
+   "ann_id": "200645",
+   "ann_date": "20261005",
+   "ticker": "HND",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200645"
+  },
+  {
+   "ann_id": "200191",
+   "ann_date": "20261005",
+   "ticker": "DHB",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200191"
+  },
+  {
+   "ann_id": "200296",
+   "ann_date": "20261005",
+   "ticker": "CTG125013",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200296"
+  },
+  {
+   "ann_id": "200297",
+   "ann_date": "20261005",
+   "ticker": "CTG125014",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200297"
+  },
+  {
+   "ann_id": "200468",
+   "ann_date": "20261005",
+   "ticker": "UDJ",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200468"
+  },
+  {
+   "ann_id": "200183",
+   "ann_date": "20261005",
+   "ticker": "VAB125029",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200183"
+  },
+  {
+   "ann_id": "200289",
+   "ann_date": "20261005",
+   "ticker": "PAC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200289"
+  },
+  {
+   "ann_id": "199339",
+   "ann_date": "20261002",
+   "ticker": "VKT12101",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/199339"
+  },
+  {
+   "ann_id": "200311",
+   "ann_date": "20261002",
+   "ticker": "ADP",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200311"
+  },
+  {
+   "ann_id": "200481",
+   "ann_date": "20261002",
+   "ticker": "PNP",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200481"
+  },
+  {
+   "ann_id": "200506",
+   "ann_date": "20261002",
+   "ticker": "CKV",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200506"
+  },
+  {
+   "ann_id": "200514",
+   "ann_date": "20261002",
+   "ticker": "TD6",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200514"
+  },
+  {
+   "ann_id": "200401",
+   "ann_date": "20261002",
+   "ticker": "NST",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200401"
+  },
+  {
+   "ann_id": "200246",
+   "ann_date": "20261002",
+   "ticker": "AMP",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200246"
+  },
+  {
+   "ann_id": "200457",
+   "ann_date": "20261002",
+   "ticker": "LAS",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200457"
+  },
+  {
+   "ann_id": "200185",
+   "ann_date": "20261002",
+   "ticker": "VIF12402",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200185"
+  },
+  {
+   "ann_id": "200378",
+   "ann_date": "20261002",
+   "ticker": "VOS",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200378"
+  },
+  {
+   "ann_id": "197773",
+   "ann_date": "20261001",
+   "ticker": "F88126002",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/197773"
+  },
+  {
+   "ann_id": "200436",
+   "ann_date": "20261001",
+   "ticker": "TDS",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200436"
+  },
+  {
+   "ann_id": "200515",
+   "ann_date": "20261001",
+   "ticker": "L12",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200515"
+  },
+  {
+   "ann_id": "200380",
+   "ann_date": "20261001",
+   "ticker": "TCB12520",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200380"
+  },
+  {
+   "ann_id": "200385",
+   "ann_date": "20261001",
+   "ticker": "GLT",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200385"
+  },
+  {
+   "ann_id": "200498",
+   "ann_date": "20261001",
+   "ticker": "TDRL12603",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200498"
+  },
+  {
+   "ann_id": "200241",
+   "ann_date": "20261001",
+   "ticker": "HPI",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200241"
+  },
+  {
+   "ann_id": "200415",
+   "ann_date": "20261001",
+   "ticker": "MBB12602",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200415"
+  },
+  {
+   "ann_id": "200420",
+   "ann_date": "20261001",
+   "ticker": "VIB12505",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200420"
+  },
+  {
+   "ann_id": "200324",
+   "ann_date": "20261001",
+   "ticker": "VDS12602",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200324"
+  },
+  {
+   "ann_id": "199151",
+   "ann_date": "20260930",
+   "ticker": "CMBB2606",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/199151"
+  },
+  {
+   "ann_id": "199162",
+   "ann_date": "20260930",
+   "ticker": "CFPT2606",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/199162"
+  },
+  {
+   "ann_id": "200114",
+   "ann_date": "20260930",
+   "ticker": "AVC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200114"
+  },
+  {
+   "ann_id": "200115",
+   "ann_date": "20260930",
+   "ticker": "NFC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200115"
+  },
+  {
+   "ann_id": "200431",
+   "ann_date": "20260930",
+   "ticker": "ABB12515",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200431"
+  },
+  {
+   "ann_id": "200179",
+   "ann_date": "20260930",
+   "ticker": "IDI",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200179"
+  },
+  {
+   "ann_id": "199259",
+   "ann_date": "20260930",
+   "ticker": "CHDB2602",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/199259"
+  },
+  {
+   "ann_id": "200373",
+   "ann_date": "20260930",
+   "ticker": "VLG",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200373"
+  },
+  {
+   "ann_id": "200128",
+   "ann_date": "20260930",
+   "ticker": "ACB12519",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200128"
+  },
+  {
+   "ann_id": "199164",
+   "ann_date": "20260929",
+   "ticker": "CMBB2607",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/199164"
+  },
+  {
+   "ann_id": "199152",
+   "ann_date": "20260929",
+   "ticker": "CHPG2607",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/199152"
+  },
+  {
+   "ann_id": "199165",
+   "ann_date": "20260929",
+   "ticker": "CVPB2606",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/199165"
+  },
+  {
+   "ann_id": "200152",
+   "ann_date": "20260929",
+   "ticker": "TD2429012",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200152"
+  },
+  {
+   "ann_id": "200821",
+   "ann_date": "20260929",
+   "ticker": "CVPB2606",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200821"
+  },
+  {
+   "ann_id": "200240",
+   "ann_date": "20260929",
+   "ticker": "NTJ32502",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200240"
+  },
+  {
+   "ann_id": "200812",
+   "ann_date": "20260929",
+   "ticker": "CMWG2609",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200812"
+  },
+  {
+   "ann_id": "200837",
+   "ann_date": "20260929",
+   "ticker": "CFPT2608",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200837"
+  },
+  {
+   "ann_id": "200817",
+   "ann_date": "20260929",
+   "ticker": "CTCB2605",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200817"
+  },
+  {
+   "ann_id": "200094",
+   "ann_date": "20260929",
+   "ticker": "BVBS23183",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200094"
+  },
+  {
+   "ann_id": "199153",
+   "ann_date": "20260928",
+   "ticker": "CVIC2605",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/199153"
+  },
+  {
+   "ann_id": "199166",
+   "ann_date": "20260928",
+   "ticker": "CSSB2606",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/199166"
+  },
+  {
+   "ann_id": "200301",
+   "ann_date": "20260928",
+   "ticker": "SVC",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200301"
+  },
+  {
+   "ann_id": "200754",
+   "ann_date": "20260928",
+   "ticker": "CHPG2620",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200754"
+  },
+  {
+   "ann_id": "199422",
+   "ann_date": "20260928",
+   "ticker": "CVPB2612",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/199422"
+  },
+  {
+   "ann_id": "200760",
+   "ann_date": "20260928",
+   "ticker": "CMSN2613",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200760"
+  },
+  {
+   "ann_id": "200025",
+   "ann_date": "20260928",
+   "ticker": "CTI",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200025"
+  },
+  {
+   "ann_id": "200093",
+   "ann_date": "20260928",
+   "ticker": "BVBS18228",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200093"
+  },
+  {
+   "ann_id": "200365",
+   "ann_date": "20260928",
+   "ticker": "VTB",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200365"
+  },
+  {
+   "ann_id": "200372",
+   "ann_date": "20260928",
+   "ticker": "VBT",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200372"
+  },
+  {
+   "ann_id": "198147",
+   "ann_date": "20260925",
+   "ticker": "PGD",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/198147"
+  },
+  {
+   "ann_id": "200132",
+   "ann_date": "20260925",
+   "ticker": "VHM12614",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200132"
+  },
+  {
+   "ann_id": "200220",
+   "ann_date": "20260925",
+   "ticker": "HTL",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200220"
+  },
+  {
+   "ann_id": "200270",
+   "ann_date": "20260925",
+   "ticker": "VPB",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200270"
+  },
+  {
+   "ann_id": "199735",
+   "ann_date": "20260925",
+   "ticker": "E29",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/199735"
+  },
+  {
+   "ann_id": "200136",
+   "ann_date": "20260925",
+   "ticker": "SHL12504",
+   "kind": "VSDC notice",
+   "source_page": "https://vsdc.vn/ad/200136"
+  }
+ ],
+ "scrape_runs": []
+}
