@@ -1,8 +1,51 @@
 {
- "generated_at": "2026-12-07T08:41:34",
+ "generated_at": "2026-12-07T13:14:28",
  "market": "NZX",
  "note": "Academic experiment. Verify against the exchange original — used at your own risk. NZ showcase: Jun-Dec 2026 (coverage incomplete: six issuers' announcement lists are blocked by the exchange for automated fetching; their events may be missing). ISIN and company name for any NZX security are published by the exchange on its individual security page, e.g. https://www.nzx.com/companies/SML.",
  "events": [
+  {
+   "ann_id": 485119,
+   "ticker": "LGF060",
+   "isin": null,
+   "security_desc": null,
+   "entity_name": "New Zealand Local Government",
+   "caev_code": "DECR",
+   "display_name": "Repurchase / redemption",
+   "event_kind": "decr",
+   "estimated": 0,
+   "amount_per_security": null,
+   "currency": "NZD",
+   "franked_pct": null,
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": null,
+   "record_date": null,
+   "pay_date": "20261207",
+   "announced_date": "20261207",
+   "status": "parsed",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.nzx.com/announcements/485119",
+   "asx_name": null,
+   "security_name": null,
+   "declared_type": null,
+   "declared_period": null,
+   "divi_freq": null,
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "and specific authority for Off-market acquisition under issue/acquisition/redemption/ (the reason for change must be LGFA's Bond Repurchase identified here) Programme.",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ485119_LGF060.txt"
+  },
   {
    "ann_id": 485050,
    "ticker": "GNZ",
@@ -24027,6 +24070,14 @@
  ],
  "announcements": [
   {
+   "ann_id": 485119,
+   "ann_date": "20261207",
+   "ticker": "LGF",
+   "title": "LGFA Capital Change Notice - Repurchase Tender 65",
+   "kind": "SECISSUE",
+   "source_page": "https://www.nzx.com/announcements/485119"
+  },
+  {
    "ann_id": 485050,
    "ann_date": "20261206",
    "ticker": "GNZ",
@@ -28017,14 +28068,6 @@
    "title": "Mercury 2026 Annual Shareholders' Meeting",
    "kind": "MEETING",
    "source_page": "https://www.nzx.com/announcements/480087"
-  },
-  {
-   "ann_id": 480089,
-   "ann_date": "20260918",
-   "ticker": "AGG",
-   "title": "Smart Appoints Hishaam Mirza as Director",
-   "kind": "ADMIN",
-   "source_page": "https://www.nzx.com/announcements/480089"
   }
  ],
  "scrape_runs": []
