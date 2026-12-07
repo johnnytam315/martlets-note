@@ -367,7 +367,12 @@ function applyView(){
 }
 
 async function boot(){
-  DATA=await (await fetch(DP()+"events.json?ts="+Date.now())).json();
+  try{
+    DATA=await (await fetch(DP()+"events.json?ts="+Date.now())).json();
+  }catch(err){
+    document.getElementById("strip").innerHTML=`This market's data is not published yet — please check back shortly.`;
+    return;
+  }
   const run=DATA.scrape_runs&&DATA.scrape_runs[0];
   document.getElementById("mkBtn").textContent=(MARKET==="nz"?"New Zealand":MARKET==="hk"?"Hong Kong":MARKET==="vn"?"Vietnam":"Australia")+" ▾";
   document.getElementById("strip").innerHTML=

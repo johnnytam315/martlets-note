@@ -179,7 +179,9 @@ async function refresh(){
 }
 async function boot(){
   if(MARKET==='nz'||MARKET==='hk'||MARKET==='vn'){
-    SIMPLE=(await (await fetch(`data/${MARKET}/events.json?ts=`+Date.now())).json()).announcements||[];
+    let evj=null;
+    try{evj=await (await fetch(`data/${MARKET}/events.json?ts=`+Date.now())).json();}catch(err){}
+    SIMPLE=(evj&&evj.announcements)||[];
     const s=await (await fetch(`data/${MARKET}/summary.json?ts=`+Date.now())).json().catch(()=>null);
     document.getElementById("strip").innerHTML=
       `Last Updated: <b>${((s&&s.generated_at)||"").replace("T"," ").slice(0,16)||"—"}</b>`;
