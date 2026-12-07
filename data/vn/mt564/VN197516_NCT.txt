@@ -1,0 +1,18 @@
+:20C::CORP//VN197516
+:20C::SEME//VN19751601
+:23G:NEWM
+:22F::CAEV//DVCA
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN000000NCT3
+:98A::RDTE//20260728
+:98A::PAYD//20260825
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//RATIO: 80%/cổ phiếu (1 cổ phiếu nhận được 8.000 đồng); TRADED ON HOSE; VSDC NOTICE: Chi trả cổ tức năm 2025 bằng tiền
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 197516 — see source page for original.

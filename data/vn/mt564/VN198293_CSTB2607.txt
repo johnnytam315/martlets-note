@@ -1,0 +1,20 @@
+:20C::CORP//VN198293
+:20C::SEME//VN19829301
+:23G:NEWM
+:22F::CAEV//EXWA
+:22F::CAMV//VOLU
+:25D::PROC//COMP
+:22F::CAOP//EXER
+:22F::DFLT//NOAC
+:16R:USECU
+:35B:ISIN VN0CSTB26078
+:98A::RDTE//20260820
+:98A::PAYD//20260827
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//VSDC NOTICE: Thực hiện chứng quyền do đáo hạn; REDEMPTION PRICE CALCULATED AND ANNOUNCED BY THE ISSUER (not stated on notice)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 198293 — see source page for original.

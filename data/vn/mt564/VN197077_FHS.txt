@@ -1,0 +1,19 @@
+:20C::CORP//VN197077
+:20C::SEME//VN19707701
+:23G:NEWM
+:22F::CAEV//BONU
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN000000FHS0
+:98A::RDTE//20260713
+:16S:USECU
+:92D::NEWO//4,/10,
+:92D::RTUN//4,/10,
+:16R:ADDINFO
+:70E::ADTX//RATIO: 10:4 ( Tại ngày chốt danh sách cổ đông thực hiện quyền, cổ đông sở hữu 01 cổ phiếu sẽ có 01 quyền nhận cổ phiếu, cứ 10 quyền sẽ được nhận 4 cổ phiếu mới phát hành thêm).; TRADED ON UpCOM; VSDC NOTICE: Phát hành cổ phiếu để thực hiện tăng vốn cổ phần từ nguồn vốn chủ sở hữu; Tạm ứng cổ tức năm 2026 đợt 1 bằng tiền
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 197077 — see source page for original.

@@ -1,0 +1,24 @@
+:20C::CORP//VN198246
+:20C::SEME//VN19824601
+:23G:NEWM
+:22F::CAEV//DVCA
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN000000IFS8
+:98A::RDTE//20260804
+:98A::PAYD//20260909
+:16S:USECU
+:16R:CAOPTN
+:13A::CAON//001
+:22F::CAOP//CASH
+:17B::DFLT//Y
+:92F::GRSS//VND1615
+:16S:CAOPTN
+:16R:ADDINFO
+:70E::ADTX//RATIO: 16,15%/cổ phiếu (01 cổ phiếu được nhận 1.615 đồng).; TRADED ON UpCOM; VSDC NOTICE: Trả cổ tức của năm 2025 bằng tiền
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 198246 — see source page for original.

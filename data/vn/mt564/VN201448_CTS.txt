@@ -1,0 +1,23 @@
+:20C::CORP//VN201448
+:20C::SEME//VN20144801
+:23G:NEWM
+:22F::CAEV//MEET
+:22F::CAMV//VOLU
+:25D::PROC//COMP
+:22F::CAOP//CONN
+:22F::CAOP//CONY
+:22F::CAOP//ABST
+:22F::CAOP//NOAC
+:22F::CAOP//PROX
+:22F::CAOP//SPLI
+:16R:USECU
+:35B:ISIN VN000000CTS2
+:98C::RDTE//20261105
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; TRADED ON HOSE; VSDC NOTICE: Lấy ý kiến cổ đông bằng văn bản
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 201448 — see source page for original.

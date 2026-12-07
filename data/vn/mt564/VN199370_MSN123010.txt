@@ -1,0 +1,24 @@
+:20C::CORP//VN199370
+:20C::SEME//VN19937001
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VNMSN1230105
+:98A::RDTE//20260828
+:98A::PAYD//20260917
+:16S:USECU
+:16R:CAOPTN
+:13A::CAON//001
+:22F::CAOP//CASH
+:17B::DFLT//Y
+:92F::INTR//VND4738,630
+:16S:CAOPTN
+:16R:ADDINFO
+:70E::ADTX//TRADED ON HNX; VSDC NOTICE: Thanh toán lãi trái phiếu kỳ 07 (từ và bao gồm ngày 17/03/2026 đến và không bao gồm ngày 17/09/2026)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 199370 — see source page for original.

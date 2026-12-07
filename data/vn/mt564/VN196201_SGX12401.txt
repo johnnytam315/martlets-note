@@ -1,0 +1,24 @@
+:20C::CORP//VN196201
+:20C::SEME//VN19620101
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN0SGX124014
+:98A::RDTE//20260615
+:98A::PAYD//20260630
+:16S:USECU
+:16R:CAOPTN
+:13A::CAON//001
+:22F::CAOP//CASH
+:17B::DFLT//Y
+:92F::INTR//VND6248219,178
+:16S:CAOPTN
+:16R:ADDINFO
+:70E::ADTX//TRADED ON Trái phiếu riêng lẻ; VSDC NOTICE: Thanh toán lãi trái phiếu kỳ 03 (từ và bao gồm ngày 31/12/2025 đến và không bao gồm ngày 30/06/2026)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 196201 — see source page for original.

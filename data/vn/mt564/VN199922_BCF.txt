@@ -1,0 +1,17 @@
+:20C::CORP//VN199922
+:20C::SEME//VN19992201
+:23G:NEWM
+:22F::CAEV//DVCA
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN000000BCF7
+:98A::RDTE//20260918
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//RATIO: 8%/ cổ phiếu (1 cổ phiếu nhận được 800 đồng); TRADED ON HNX; VSDC NOTICE: Tạm ứng cổ tức bằng tiền đợt 1 năm 2026
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 199922 — see source page for original.

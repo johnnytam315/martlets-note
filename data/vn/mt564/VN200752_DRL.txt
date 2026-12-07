@@ -1,0 +1,24 @@
+:20C::CORP//VN200752
+:20C::SEME//VN20075201
+:23G:NEWM
+:22F::CAEV//DVCA
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN000000DRL9
+:98A::RDTE//20261015
+:98A::PAYD//20261028
+:16S:USECU
+:16R:CAOPTN
+:13A::CAON//001
+:22F::CAOP//CASH
+:17B::DFLT//Y
+:92F::GRSS//VND1500
+:16S:CAOPTN
+:16R:ADDINFO
+:70E::ADTX//RATIO: 15% (Một cổ phiếu được nhận 1.500 đồng); TRADED ON HOSE; VSDC NOTICE: Tạm ứng cổ tức bằng tiền đợt 1 năm 2026
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 200752 — see source page for original.

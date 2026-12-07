@@ -1,0 +1,24 @@
+:20C::CORP//VN200986
+:20C::SEME//VN20098601
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN0TPB125429
+:98A::RDTE//20261015
+:98A::PAYD//20261112
+:16S:USECU
+:16R:CAOPTN
+:13A::CAON//001
+:22F::CAOP//CASH
+:17B::DFLT//Y
+:92F::INTR//VND6780000
+:16S:CAOPTN
+:16R:ADDINFO
+:70E::ADTX//TRADED ON Trái phiếu riêng lẻ; VSDC NOTICE: Thanh toán tiền lãi trái phiếu doanh nghiệp riêng lẻ kỳ 1 (từ và bao gồm ngày 12/11/2025 đến và không bao gồm ngày 12/11/2026)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 200986 — see source page for original.

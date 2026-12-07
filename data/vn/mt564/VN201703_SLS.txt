@@ -1,0 +1,24 @@
+:20C::CORP//VN201703
+:20C::SEME//VN20170301
+:23G:NEWM
+:22F::CAEV//DVCA
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN000000SLS5
+:98A::RDTE//20261103
+:98A::PAYD//20261125
+:16S:USECU
+:16R:CAOPTN
+:13A::CAON//001
+:22F::CAOP//CASH
+:17B::DFLT//Y
+:92F::GRSS//VND10000
+:16S:CAOPTN
+:16R:ADDINFO
+:70E::ADTX//RATIO: 100%/cổ phiếu (01 cổ phiếu được nhận 10.000 đồng); TRADED ON HNX; VSDC NOTICE: Chi trả cổ tức niên độ 2025-2026 bằng tiền
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 201703 — see source page for original.

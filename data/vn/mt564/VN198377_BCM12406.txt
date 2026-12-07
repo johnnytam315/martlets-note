@@ -1,0 +1,17 @@
+:20C::CORP//VN198377
+:20C::SEME//VN19837701
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN0BCM124069
+:98A::RDTE//20260805
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON Trái phiếu riêng lẻ; VSDC NOTICE: Thanh toán lãi trái phiếu kỳ 04 (từ và bao gồm ngày 14/02/2026 đến và không bao gồm ngày 14/8/2026)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 198377 — see source page for original.

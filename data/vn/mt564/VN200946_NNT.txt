@@ -1,0 +1,19 @@
+:20C::CORP//VN200946
+:20C::SEME//VN20094601
+:23G:NEWM
+:22F::CAEV//BONU
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN000000NNT0
+:98A::RDTE//20261016
+:16S:USECU
+:92D::NEWO//162,4998,/100,
+:92D::RTUN//162,4998,/100,
+:16R:ADDINFO
+:70E::ADTX//RATIO: 100:162,4998 (Người sở hữu 100 cổ phiếu được nhận thêm 162,4998 cổ phiếu mới); TRADED ON UpCOM; VSDC NOTICE: Nhận cổ phiếu phát hành do thực hiện tăng vốn cổ phần từ nguồn vốn chủ sở hữu
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 200946 — see source page for original.

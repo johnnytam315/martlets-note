@@ -1,0 +1,17 @@
+:20C::CORP//VN197057
+:20C::SEME//VN19705701
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN0SHB124035
+:98A::RDTE//20260708
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON Trái phiếu riêng lẻ; VSDC NOTICE: Mua lại trái phiếu doanh nghiệp trước hạn của Tổ chức phát hành
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 197057 — see source page for original.

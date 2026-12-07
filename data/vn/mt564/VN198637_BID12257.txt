@@ -1,0 +1,23 @@
+:20C::CORP//VN198637
+:20C::SEME//VN19863701
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN0BID122571
+:98A::RDTE//20260821
+:16S:USECU
+:16R:CAOPTN
+:13A::CAON//001
+:22F::CAOP//CASH
+:17B::DFLT//Y
+:92F::INTR//VND72000000
+:16S:CAOPTN
+:16R:ADDINFO
+:70E::ADTX//TRADED ON Trái phiếu riêng lẻ; VSDC NOTICE: Thanh toán tiền lãi trái phiếu kỳ 4 (từ và bao gồm ngày 09/9/2025 cho đến nhưng không bao gồm ngày 09/9/2026)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 198637 — see source page for original.
