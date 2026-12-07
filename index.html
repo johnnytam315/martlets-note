@@ -144,11 +144,11 @@ document.addEventListener('DOMContentLoaded',themeInit);
       #evTable tbody tr td[data-col="Meeting date"]{display:flex;gap:8px;font-size:13px}
       #evTable tbody tr td::before{content:attr(data-col);color:var(--dim,#777);min-width:76px;font-size:10.5px;padding-top:2px;text-transform:uppercase;letter-spacing:.3px}
       #tapHint{display:block}
-      #evTable tr.detail{grid-template-columns:1fr}
+      #evTable tr.detail{grid-template-columns:1fr;padding:10px 8px;margin-left:-4px;margin-right:-4px}
       #evTable tr.detail::after{display:none}
       #evTable tr.detail td{display:block!important}
       #evTable tr.detail td::before{content:none}
-      #evTable tr.detail pre{font-size:10px;overflow-x:auto;max-width:100%;border:1px solid var(--border);border-radius:8px;padding:8px;margin-top:8px}
+      #evTable tr.detail pre{font-size:9.5px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%;border:1px solid var(--border);border-radius:8px;padding:6px 5px;margin-top:8px;word-break:normal}
     }
   </style>
   <div id="tapHint">Tap an event for full details</div>
