@@ -1,8 +1,51 @@
 {
- "generated_at": "2026-12-07T11:38:18",
+ "generated_at": "2026-12-07T14:40:23",
  "market": "ASX",
  "note": "Academic experiment. Verify against the exchange original — used at your own risk.",
  "events": [
+  {
+   "ann_id": "03175722",
+   "ticker": "BWP",
+   "isin": "AU000000BWP3",
+   "security_desc": null,
+   "entity_name": "BWP GROUP",
+   "caev_code": "DVOP",
+   "display_name": "Cash Dividend",
+   "asx_name": "BWP GROUP",
+   "event_kind": "ordinary",
+   "estimated": 1,
+   "amount_per_security": "0.09870000",
+   "currency": "AUD",
+   "franked_pct": "0.0000",
+   "tax_rate": null,
+   "drp": 1,
+   "bsp": 0,
+   "election_date": "20270104",
+   "ex_date": "20261230",
+   "record_date": "20261231",
+   "pay_date": "20270226",
+   "announced_date": "20261207",
+   "status": "verified",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175722",
+   "security_name": "BWP GROUP",
+   "declared_type": "Ordinary",
+   "declared_period": "six months",
+   "divi_freq": null,
+   "pending_reason": "estimated amount (form); dividend frequency not stated on form",
+   "reviewed_at": null,
+   "summary_note": "For personal use only",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03175722_BWP.txt"
+  },
   {
    "ann_id": "03175645",
    "ticker": "DN1",
@@ -34,7 +77,7 @@
    "declared_type": "Ordinary",
    "declared_period": "one month",
    "divi_freq": "REGR",
-   "pending_reason": null,
+   "pending_reason": "estimated amount (form)",
    "reviewed_at": null,
    "summary_note": "For personal use only",
    "meeting_date": null,
@@ -45,6 +88,49 @@
    "wht_pct": null,
    "event_group": "Cash payment to holders",
    "mtfile": "03175645_DN1.txt"
+  },
+  {
+   "ann_id": "03175747",
+   "ticker": "LF1",
+   "isin": "AU0000398133",
+   "security_desc": "ORDINARY UNITS FULLY PAID",
+   "entity_name": "LA TROBE PRIVATE CREDIT FUND",
+   "caev_code": "DVOP",
+   "display_name": "Cash Dividend (update)",
+   "asx_name": "LA TROBE PRIVATE CREDIT FUND",
+   "event_kind": "ordinary",
+   "estimated": 0,
+   "amount_per_security": "0.01300000",
+   "currency": "AUD",
+   "franked_pct": "0.0000",
+   "tax_rate": null,
+   "drp": 1,
+   "bsp": 0,
+   "election_date": "20261203",
+   "ex_date": "20261201",
+   "record_date": "20261202",
+   "pay_date": "20261214",
+   "announced_date": "20261207",
+   "status": "verified",
+   "update_of": "03169785",
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175747",
+   "security_name": "LA TROBE PRIVATE CREDIT FUND",
+   "declared_type": "Ordinary",
+   "declared_period": "one month",
+   "divi_freq": "REGR",
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "For personal use only",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03175747_LF1.txt"
   },
   {
    "ann_id": "03175502",
@@ -131,6 +217,49 @@
    "wht_pct": null,
    "event_group": "Cash payment to holders",
    "mtfile": "03175667_PL8.txt"
+  },
+  {
+   "ann_id": "03175728",
+   "ticker": "TCF",
+   "isin": "AU0000108771",
+   "security_desc": "ORDINARY UNITS FULLY PAID",
+   "entity_name": "360 CAPITAL MORTGAGE REIT",
+   "caev_code": "DVCA",
+   "display_name": "Cash Dividend (update)",
+   "asx_name": null,
+   "event_kind": "ordinary",
+   "estimated": 0,
+   "amount_per_security": "0.05000000",
+   "currency": "AUD",
+   "franked_pct": "0.0000",
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": "20261127",
+   "record_date": "20261130",
+   "pay_date": "20261207",
+   "announced_date": "20261207",
+   "status": "verified",
+   "update_of": "03169148",
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175728",
+   "security_name": "360 CAPITAL MORTGAGE REIT",
+   "declared_type": "Ordinary",
+   "declared_period": "one month",
+   "divi_freq": "REGR",
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "The responsible entity has made an election to apply the Attribution Managed Investment Trust (AMIT) regime for the 360 Capital Mortgage REIT. For personal use only",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03175728_TCF.txt"
   },
   {
    "ann_id": "03174407",
@@ -5959,7 +6088,7 @@
    "record_date": "20261202",
    "pay_date": "20261214",
    "announced_date": "20261124",
-   "status": "verified",
+   "status": "superseded",
    "update_of": null,
    "supp_amount": null,
    "supp_currency": null,
@@ -5968,7 +6097,7 @@
    "declared_type": "Ordinary",
    "declared_period": "one month",
    "divi_freq": "REGR",
-   "pending_reason": "estimated amount (form)",
+   "pending_reason": null,
    "reviewed_at": null,
    "summary_note": null,
    "meeting_date": null,
@@ -7722,7 +7851,7 @@
    "record_date": "20261130",
    "pay_date": "20261207",
    "announced_date": "20261123",
-   "status": "verified",
+   "status": "superseded",
    "update_of": null,
    "supp_amount": null,
    "supp_currency": null,
@@ -7731,7 +7860,7 @@
    "declared_type": "Ordinary",
    "declared_period": "one month",
    "divi_freq": "REGR",
-   "pending_reason": "estimated amount (form)",
+   "pending_reason": null,
    "reviewed_at": null,
    "summary_note": "The responsible entity has made an election to apply the Attribution Managed Investment Trust (AMIT) regime for the 360 Capital Mortgage REIT. For personal use only",
    "meeting_date": null,
@@ -322408,7 +322537,7 @@
    "isin": "AU000000BWF4",
    "name": null,
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-07T08:07:41"
+   "as_of": "2026-12-07T14:11:42"
   },
   {
    "ticker": "BWN",
@@ -322422,7 +322551,7 @@
    "isin": "AU000000BWP3",
    "name": "BWP GROUP",
    "share_desc": "Fully Paid Ordinary/units Stapled Securities",
-   "as_of": "2026-12-06T10:38:02"
+   "as_of": "2026-12-07T14:08:12"
   },
   {
    "ticker": "BXB",
@@ -323255,7 +323384,7 @@
    "isin": "AU0000440166",
    "name": "L1 GLOBAL LONG SHORT FUND LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-07T08:12:47"
+   "as_of": "2026-12-07T14:16:15"
   },
   {
    "ticker": "GMD",
@@ -323367,7 +323496,7 @@
    "isin": "AU000000HAV4",
    "name": null,
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-07T08:13:30"
+   "as_of": "2026-12-07T14:16:58"
   },
   {
    "ticker": "HC1HA",
@@ -323661,7 +323790,7 @@
    "isin": "AU0000457392",
    "name": "KAPSTREAM INVESTMENT TRUST",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-07T08:10:23"
+   "as_of": "2026-12-07T14:13:44"
   },
   {
    "ticker": "KKC",
@@ -323703,7 +323832,7 @@
    "isin": "AU0000423501",
    "name": "L1 GROUP LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-07T08:12:12"
+   "as_of": "2026-12-07T14:15:39"
   },
   {
    "ticker": "LAU",
@@ -323738,7 +323867,7 @@
    "isin": "AU0000398133",
    "name": "LA TROBE PRIVATE CREDIT FUND",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-07T08:13:06"
+   "as_of": "2026-12-07T14:16:34"
   },
   {
    "ticker": "LFG",
@@ -324767,7 +324896,7 @@
    "isin": "AU0000414286",
    "name": "REVOLUTION PRIVATE CREDIT INCOME TRUST",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-07T08:10:08"
+   "as_of": "2026-12-07T14:13:27"
   },
   {
    "ticker": "RF1",
@@ -324788,7 +324917,7 @@
    "isin": "AU0000434920",
    "name": "REGAL PARTNERS GLOBAL INVESTMENTS LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-07T08:12:28"
+   "as_of": "2026-12-07T14:15:56"
   },
   {
    "ticker": "RG8",
@@ -325334,7 +325463,7 @@
    "isin": "AU0000108771",
    "name": "360 CAPITAL MORTGAGE REIT",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-06T12:28:16"
+   "as_of": "2026-12-07T14:08:00"
   },
   {
    "ticker": "TCL",
@@ -325760,6 +325889,94 @@
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175667"
   },
   {
+   "ann_id": "03175645",
+   "ann_date": "20261207",
+   "ticker": "DN1",
+   "title": "Dividend/Distribution - DN1 PDF --> 4 pages 11.7KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175645"
+  },
+  {
+   "ann_id": "03175502",
+   "ann_date": "20261207",
+   "ticker": "MTS",
+   "title": "Dividend/Distribution - MTS PDF --> 4 pages 11.9KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175502"
+  },
+  {
+   "ann_id": "03175868",
+   "ann_date": "20261207",
+   "ticker": "TLS",
+   "title": "Update - Notification of buy-back - TLS PDF --> 6 pages 14.5KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175868"
+  },
+  {
+   "ann_id": "03175789",
+   "ann_date": "20261207",
+   "ticker": "PWN",
+   "title": "Completion of Consolidation of Share Capital PDF --> 2 pages 327.3KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175789"
+  },
+  {
+   "ann_id": "03175770",
+   "ann_date": "20261207",
+   "ticker": "DIV",
+   "title": "Final Distribution - November 2026 PDF --> 2 pages 169.4KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175770"
+  },
+  {
+   "ann_id": "03175758",
+   "ann_date": "20261207",
+   "ticker": "PWN",
+   "title": "Update - Consolidation/Split - PWN PDF --> 5 pages 14.7KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175758"
+  },
+  {
+   "ann_id": "03175756",
+   "ann_date": "20261207",
+   "ticker": "PWN",
+   "title": "Update - Consolidation/Split - PWN PDF --> 5 pages 14.7KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175756"
+  },
+  {
+   "ann_id": "03175747",
+   "ann_date": "20261207",
+   "ticker": "LF1",
+   "title": "Update - Dividend/Distribution - LF1 PDF --> 6 pages 17.8KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175747"
+  },
+  {
+   "ann_id": "03175728",
+   "ann_date": "20261207",
+   "ticker": "TCF",
+   "title": "Update - Dividend/Distribution - TCF PDF --> 4 pages 12.5KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175728"
+  },
+  {
+   "ann_id": "03175722",
+   "ann_date": "20261207",
+   "ticker": "BWP",
+   "title": "Dividend/Distribution - BWP PDF --> 6 pages 17.7KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175722"
+  },
+  {
+   "ann_id": "03175720",
+   "ann_date": "20261207",
+   "ticker": "BWP",
+   "title": "December 2026 Distribution Estimate PDF --> 1 page 251.2KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175720"
+  },
+  {
    "ann_id": "03175652",
    "ann_date": "20261207",
    "ticker": "CQT",
@@ -325774,14 +325991,6 @@
    "title": "CONNEQT Completes Placement & Launches Entitlement Offer PDF --> 4 pages 367.7KB",
    "kind": "free_text",
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175650"
-  },
-  {
-   "ann_id": "03175645",
-   "ann_date": "20261207",
-   "ticker": "DN1",
-   "title": "Dividend/Distribution - DN1 PDF --> 4 pages 11.7KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175645"
   },
   {
    "ann_id": "03175627",
@@ -325926,14 +326135,6 @@
    "title": "Update - Notification of buy-back - ORA PDF --> 6 pages 14.5KB",
    "kind": "free_text",
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175507"
-  },
-  {
-   "ann_id": "03175502",
-   "ann_date": "20261207",
-   "ticker": "MTS",
-   "title": "Dividend/Distribution - MTS PDF --> 4 pages 11.9KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175502"
   },
   {
    "ann_id": "03175494",
@@ -328960,6 +329161,46 @@
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170093"
   },
   {
+   "ann_id": "03175664",
+   "ann_date": "2026-12-07",
+   "ticker": "INA",
+   "title": "PPC: Scheme Meeting, Chairman's Address and Presentation PDF --> 19 pages 2.1MB",
+   "kind": "meeting",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175664"
+  },
+  {
+   "ann_id": "03175739",
+   "ann_date": "2026-12-07",
+   "ticker": "CEL",
+   "title": "General Meeting Presentation PDF --> 6 pages 1.2MB",
+   "kind": "meeting",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175739"
+  },
+  {
+   "ann_id": "03175741",
+   "ann_date": "2026-12-07",
+   "ticker": "CEL",
+   "title": "Presentation to follow General Meeting PDF --> 1 page 305.8KB",
+   "kind": "meeting",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175741"
+  },
+  {
+   "ann_id": "03175790",
+   "ann_date": "2026-12-07",
+   "ticker": "INA",
+   "title": "PPC: Results of Scheme Meeting PDF --> 3 pages 365.6KB",
+   "kind": "meeting",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175790"
+  },
+  {
+   "ann_id": "03175813",
+   "ann_date": "2026-12-07",
+   "ticker": "CEL",
+   "title": "Results of General Meeting PDF --> 2 pages 293.0KB",
+   "kind": "meeting",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03175813"
+  },
+  {
    "ann_id": "03174317",
    "ann_date": "2026-12-03",
    "ticker": "THR",
@@ -329638,121 +329879,18 @@
    "title": "HUM 2026 AGM CEO Address PDF --> 5 pages 177.3KB",
    "kind": "meeting",
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172471"
-  },
-  {
-   "ann_id": "03172372",
-   "ann_date": "2026-11-30",
-   "ticker": "ITM",
-   "title": "2026 AGM Presentation PDF --> 29 pages 5.3MB",
-   "kind": "meeting",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172372"
-  },
-  {
-   "ann_id": "03172541",
-   "ann_date": "2026-11-30",
-   "ticker": "MPW",
-   "title": "Chairman Address to AGM PDF --> 3 pages 228.9KB",
-   "kind": "meeting",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172541"
-  },
-  {
-   "ann_id": "03172415",
-   "ann_date": "2026-11-30",
-   "ticker": "ARR",
-   "title": "Chairman's AGM Address PDF --> 5 pages 220.9KB",
-   "kind": "meeting",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172415"
-  },
-  {
-   "ann_id": "03172557",
-   "ann_date": "2026-11-30",
-   "ticker": "SB2",
-   "title": "Chairperson's 2026 AGM Address PDF --> 2 pages 288.0KB",
-   "kind": "meeting",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172557"
-  },
-  {
-   "ann_id": "03172479",
-   "ann_date": "2026-11-30",
-   "ticker": "TUA",
-   "title": "AGM Address and Presentation PDF --> 29 pages 1.3MB",
-   "kind": "meeting",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172479"
-  },
-  {
-   "ann_id": "03172565",
-   "ann_date": "2026-11-30",
-   "ticker": "TPC",
-   "title": "Chairman's AGM Address to Shareholders PDF --> 3 pages 265.1KB",
-   "kind": "meeting",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172565"
-  },
-  {
-   "ann_id": "03172535",
-   "ann_date": "2026-11-30",
-   "ticker": "PTL",
-   "title": "Results of Meeting PDF --> 2 pages 211.6KB",
-   "kind": "meeting",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172535"
-  },
-  {
-   "ann_id": "03172595",
-   "ann_date": "2026-11-30",
-   "ticker": "AD1",
-   "title": "Results of Annual General Meeting PDF --> 2 pages 203.3KB",
-   "kind": "meeting",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172595"
-  },
-  {
-   "ann_id": "03172554",
-   "ann_date": "2026-11-30",
-   "ticker": "FCT",
-   "title": "Results of Annual General Meeting PDF --> 2 pages 166.3KB",
-   "kind": "meeting",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172554"
-  },
-  {
-   "ann_id": "03172610",
-   "ann_date": "2026-11-30",
-   "ticker": "TG6",
-   "title": "AGM Presentation PDF --> 17 pages 11.2MB",
-   "kind": "meeting",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172610"
-  },
-  {
-   "ann_id": "03172563",
-   "ann_date": "2026-11-30",
-   "ticker": "VEN",
-   "title": "2026 AGM Chairman's Address PDF --> 6 pages 332.4KB",
-   "kind": "meeting",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172563"
-  },
-  {
-   "ann_id": "03172583",
-   "ann_date": "2026-11-30",
-   "ticker": "CQT",
-   "title": "CONNEQT AGM Executive Update PDF --> 16 pages 1.5MB",
-   "kind": "meeting",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172583"
-  },
-  {
-   "ann_id": "03172619",
-   "ann_date": "2026-11-30",
-   "ticker": "SB2",
-   "title": "Results of Annual General Meeting PDF --> 2 pages 321.8KB",
-   "kind": "meeting",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172619"
-  },
-  {
-   "ann_id": "03172631",
-   "ann_date": "2026-11-30",
-   "ticker": "ACW",
-   "title": "Results of Annual General Meeting PDF --> 3 pages 247.7KB",
-   "kind": "meeting",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03172631"
   }
  ],
  "scrape_runs": [
+  {
+   "id": 11,
+   "started_at": "2026-12-07T14:07:13",
+   "finished_at": "2026-12-07T14:11:06",
+   "trigger": "schedule",
+   "rows_total": 546,
+   "rows_ca": 56,
+   "pdfs_ok": 48
+  },
   {
    "id": 10,
    "started_at": "2026-12-07T08:45:28",
@@ -329788,15 +329926,6 @@
    "rows_total": 694,
    "rows_ca": 71,
    "pdfs_ok": 49
-  },
-  {
-   "id": 6,
-   "started_at": "2026-12-02T18:01:11",
-   "finished_at": "2026-12-02T18:01:57",
-   "trigger": "manual",
-   "rows_total": 895,
-   "rows_ca": 95,
-   "pdfs_ok": 57
   }
  ]
 }

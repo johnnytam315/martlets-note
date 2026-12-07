@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T11:38:18",
+ "generated_at": "2026-12-07T14:40:23",
  "market": "ASX",
- "total_events": 7482,
+ "total_events": 7485,
  "securities": 574,
  "first_ann": "2021-07-09",
  "last_ann": "2026-12-07",
- "link_rows": 122444,
+ "link_rows": 122620,
  "link_days": 237,
  "families": [
   {
@@ -17,16 +17,16 @@
   },
   {
    "name": "Cash Dividend",
-   "events": 1057,
+   "events": 1058,
    "first": "2026-01-02",
    "last": "2026-12-07",
    "code": "DVCA"
   },
   {
-   "name": "Cash Dividend (update)",
-   "events": 816,
+   "name": "Cash Dividend",
+   "events": 818,
    "first": "2026-01-05",
-   "last": "2026-12-03",
+   "last": "2026-12-07",
    "code": "DVOP"
   },
   {
