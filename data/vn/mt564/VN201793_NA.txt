@@ -1,0 +1,15 @@
+:20C::CORP//VN201793
+:20C::SEME//VN20179301
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON -; VSDC NOTICE: VHM12606: Thanh toán lãi kỳ 2 (từ và bao gồm ngày 28/8/2026 đến và không bao gồm ngày 28/11/2026)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 201793 — see source page for original.

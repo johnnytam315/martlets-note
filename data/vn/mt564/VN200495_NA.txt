@@ -1,0 +1,15 @@
+:20C::CORP//VN200495
+:20C::SEME//VN20049501
+:23G:NEWM
+:22F::CAEV//DVCA
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//RATIO: -; TRADED ON -; VSDC NOTICE: VHF: Chi trả cổ tức bằng tiền năm 2025
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 200495 — see source page for original.

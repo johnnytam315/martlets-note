@@ -1,0 +1,15 @@
+:20C::CORP//VN196377
+:20C::SEME//VN19637701
+:23G:NEWM
+:22F::CAEV//BONU
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//RATIO: -; TRADED ON -; VSDC NOTICE: TOT: Chi trả cổ túc năm 2025 bằng tiền và bằng cổ phiếu
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 196377 — see source page for original.

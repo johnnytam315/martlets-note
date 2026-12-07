@@ -1,0 +1,21 @@
+:20C::CORP//VN198433
+:20C::SEME//VN19843301
+:23G:NEWM
+:22F::CAEV//MEET
+:22F::CAMV//VOLU
+:25D::PROC//COMP
+:22F::CAOP//CONN
+:22F::CAOP//CONY
+:22F::CAOP//ABST
+:22F::CAOP//NOAC
+:22F::CAOP//PROX
+:22F::CAOP//SPLI
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; TRADED ON -; VSDC NOTICE: SHD12402: Thực hiện lấy ý kiến người sở hữu trái phiếu doanh nghiệp
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 198433 — see source page for original.

@@ -1,0 +1,15 @@
+:20C::CORP//VN197420
+:20C::SEME//VN19742001
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON -; VSDC NOTICE: HTA12402: Thanh toán lãi trái phiếu kỳ 04 (từ và bao gồm ngày 17/01/2026 đến và không bao gồm ngày 17/07/2026)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 197420 — see source page for original.

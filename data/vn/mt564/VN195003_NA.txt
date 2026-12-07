@@ -1,0 +1,15 @@
+:20C::CORP//VN195003
+:20C::SEME//VN19500301
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON -; VSDC NOTICE: HLL12102: Thanh toán lãi trái phiếu doanh nghiệp kỳ thứ 5 (từ và bao gồm ngày 09/6/2025 đến và không bao gồm ngày 09/6/2026) và gốc trái phiếu
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 195003 — see source page for original.

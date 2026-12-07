@@ -1,0 +1,15 @@
+:20C::CORP//VN197217
+:20C::SEME//VN19721701
+:23G:NEWM
+:22F::CAEV//BONU
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//RATIO: -; TRADED ON -; VSDC NOTICE: DIH: Trả cổ tức năm 2025 bằng cổ phiếu
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 197217 — see source page for original.

@@ -1,0 +1,15 @@
+:20C::CORP//VN202119
+:20C::SEME//VN20211901
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON -; VSDC NOTICE: BPB12101: Thanh toán lãi trái phiếu doanh nghiệp kỳ 20 (từ và bao gồm ngày 24/8/2026 đến và không bao gồm ngày 24/11/2026) của trái phiếu BPB12101
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 202119 — see source page for original.

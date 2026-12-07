@@ -1,0 +1,21 @@
+:20C::CORP//VN198650
+:20C::SEME//VN19865001
+:23G:NEWM
+:22F::CAEV//MEET
+:22F::CAMV//VOLU
+:25D::PROC//COMP
+:22F::CAOP//CONN
+:22F::CAOP//CONY
+:22F::CAOP//ABST
+:22F::CAOP//NOAC
+:22F::CAOP//PROX
+:22F::CAOP//SPLI
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//SHAREHOLDERS MEETING; TRADED ON -; VSDC NOTICE: TUG: Tham dự Đại hội đồng cổ đông bất thường năm 2026 Công ty cổ phần Lai dắt và vận tải Cảng Hải Phòng
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 198650 — see source page for original.

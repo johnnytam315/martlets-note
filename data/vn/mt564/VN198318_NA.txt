@@ -1,0 +1,21 @@
+:20C::CORP//VN198318
+:20C::SEME//VN19831801
+:23G:NEWM
+:22F::CAEV//MEET
+:22F::CAMV//VOLU
+:25D::PROC//COMP
+:22F::CAOP//CONN
+:22F::CAOP//CONY
+:22F::CAOP//ABST
+:22F::CAOP//NOAC
+:22F::CAOP//PROX
+:22F::CAOP//SPLI
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//SHAREHOLDERS MEETING; TRADED ON -; VSDC NOTICE: HSL: Tham dự Đại hội đồng cổ đông bất thường năm 2026 lần 2
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 198318 — see source page for original.

@@ -1,0 +1,15 @@
+:20C::CORP//VN202739
+:20C::SEME//VN20273901
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON -; VSDC NOTICE: BHD12401: Thanh toán lãi kỳ 04 (từ và bao gồm ngày 09/06/2026 đến và không bao gồm ngày 09/12/2026)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 202739 — see source page for original.

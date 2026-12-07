@@ -1,0 +1,15 @@
+:20C::CORP//VN198909
+:20C::SEME//VN19890901
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON -; VSDC NOTICE: TDR12203: Thanh toán lãi trái phiếu doanh nghiệp kỳ thứ 9 (từ và bao gồm ngày 30/3/2026 đến và không bao gồm ngày 30/9/2026) của trái phiếu TDR12203
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 198909 — see source page for original.

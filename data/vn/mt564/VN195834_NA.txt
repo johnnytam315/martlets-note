@@ -1,0 +1,15 @@
+:20C::CORP//VN195834
+:20C::SEME//VN19583401
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON -; VSDC NOTICE: BID12560: Thanh toán lãi kỳ 01 (từ và bao gồm ngày 24/12/2025 cho đến nhưng không bao gồm ngày 24/6/2026)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 195834 — see source page for original.

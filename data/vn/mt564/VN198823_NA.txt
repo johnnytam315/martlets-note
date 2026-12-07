@@ -1,0 +1,15 @@
+:20C::CORP//VN198823
+:20C::SEME//VN19882301
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON -; VSDC NOTICE: CTG12415: Thanh toán lãi trái phiếu kỳ 2 (từ ngày 11/9/2025 cho đến, nhưng không bao gồm ngày 11/9/2026)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 198823 — see source page for original.

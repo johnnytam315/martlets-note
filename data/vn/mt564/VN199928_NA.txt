@@ -1,0 +1,15 @@
+:20C::CORP//VN199928
+:20C::SEME//VN19992801
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON -; VSDC NOTICE: VJC12404: Thanh toán lãi trái phiếu doanh nghiệp kỳ 4 (từ ngày 25/4/2026 cho đến, nhưng không bao gồm ngày 25/10/2026)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 199928 — see source page for original.

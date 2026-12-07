@@ -1,0 +1,15 @@
+:20C::CORP//VN200559
+:20C::SEME//VN20055901
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON -; VSDC NOTICE: TTE12101: Thanh toán gốc và lãi trái phiếu kỳ 10 (từ và không bao gồm ngày 19/4/2026 đến và bao gồm ngày 19/10/2026)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 200559 — see source page for original.

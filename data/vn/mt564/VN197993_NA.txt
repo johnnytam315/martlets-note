@@ -1,0 +1,15 @@
+:20C::CORP//VN197993
+:20C::SEME//VN19799301
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON -; VSDC NOTICE: BID126008: Thanh toán tiền lãi trái phiếu kỳ 1 kể từ (và bao gồm) ngày 03/02/2026 cho đến (nhưng không bao gồm) ngày 03/8/2026
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 197993 — see source page for original.

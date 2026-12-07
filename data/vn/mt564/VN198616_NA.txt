@@ -1,0 +1,15 @@
+:20C::CORP//VN198616
+:20C::SEME//VN19861601
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON -; VSDC NOTICE: LPB12503: Mua lại trái phiếu doanh nghiệp trước hạn
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 198616 — see source page for original.

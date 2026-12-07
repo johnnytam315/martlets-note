@@ -1,0 +1,15 @@
+:20C::CORP//VN201372
+:20C::SEME//VN20137201
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON -; VSDC NOTICE: VPB12514: Mua lại trái phiếu doanh nghiệp trước hạn của tổ chức phát hành
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 201372 — see source page for original.

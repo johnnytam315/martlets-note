@@ -1,0 +1,15 @@
+:20C::CORP//VN201889
+:20C::SEME//VN20188901
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON -; VSDC NOTICE: BID12513: Thanh toán tiền lãi trái phiếu kỳ 3 (từ và bao gồm ngày 29/5/2026 cho đến nhưng không bao gồm ngày 29/11/2026)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 201889 — see source page for original.

@@ -1,0 +1,15 @@
+:20C::CORP//VN196380
+:20C::SEME//VN19638001
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON -; VSDC NOTICE: RHG12102: Thanh toán lãi trái phiếu của kỳ 18 (từ và bao gồm ngày 28/3/2026 đến và không bao gồm ngày 28/6/2026)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 196380 — see source page for original.

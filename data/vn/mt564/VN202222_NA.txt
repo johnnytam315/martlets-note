@@ -1,0 +1,15 @@
+:20C::CORP//VN202222
+:20C::SEME//VN20222201
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON -; VSDC NOTICE: MBB12429: Thanh toán lãi kỳ thứ hai (từ và bao gồm ngày 23/12/2025 đến và không bao gồm ngày 23/12/2026)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 202222 — see source page for original.

@@ -1,0 +1,15 @@
+:20C::CORP//VN199974
+:20C::SEME//VN19997401
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON -; VSDC NOTICE: SHS12502: Thanh toán tiền gốc tại ngày đáo hạn và lãi trái phiếu kỳ 2 (từ và bao gồm ngày 09/4/2026 đến và không bao gồm 09/10/2026)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 199974 — see source page for original.
