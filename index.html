@@ -132,6 +132,14 @@ document.addEventListener('DOMContentLoaded',themeInit);
     th{cursor:pointer}
     .sarrow.dim{opacity:.45}
     tr.filters th{cursor:default}
+    @media (max-width:860px){
+      #evTable thead tr:first-child,#evTable thead tr.filters{display:none}
+      #evTable,#evTable tbody{display:block}
+      #evTable tbody tr{display:block;border:1px solid var(--border);border-radius:10px;margin:8px 0;padding:8px 10px}
+      #evTable td{display:flex;gap:8px;padding:2px 0;border:none;font-size:13px}
+      #evTable td::before{content:attr(data-col);color:var(--dim,#777);min-width:104px;font-size:11px;padding-top:2px}
+      #evTable td:empty{display:none}
+    }
   </style>
   <table id="evTable">
     <thead><tr>
@@ -158,7 +166,7 @@ document.addEventListener('DOMContentLoaded',themeInit);
       <th><input data-f="ticker" placeholder="ticker"></th>
       <th><input data-f="name" placeholder="company"></th>
       <th><input data-f="group" placeholder="category"></th>
-      <th><input data-f="event" placeholder="type contains"></th>
+      <th><select data-evsel><option value="">all types</option></select></th>
       <th><select id="freqSel"><option value="">all</option><option>Regular</option><option>Final</option><option>Interim</option><option>Special</option><option>Not stated</option></select></th>
       <th><input data-f="amount" placeholder="e.g. 0.83 or >1"></th>
       <th><input data-f="ratio_new" placeholder="new #"></th>
@@ -255,7 +263,7 @@ const MEET_HEAD=`<tr>
       <th><input data-f="announced" placeholder="dd/mm or date"></th>
       <th><input data-f="ticker" placeholder="ticker"></th>
       <th><input data-f="name" placeholder="company"></th>
-      <th><input data-f="event" placeholder="contains"></th>
+      <th><select data-evsel><option value="">all types</option></select></th>
       <th><input data-f="mdate" placeholder="mm/yy ok"></th>
     </tr>`;
 let CA_HEAD=null;
@@ -263,8 +271,15 @@ function applyHead(){
   const th=document.getElementById("evTable").querySelector("thead");
   if(!CA_HEAD) CA_HEAD=th.innerHTML;
   th.innerHTML = SCOPE==="meet" ? MEET_HEAD : CA_HEAD;
-  document.querySelectorAll(".filters input").forEach(el=>el.oninput=applyView);
+  document.querySelectorAll(".filters input,.filters select").forEach(el=>{el.oninput=applyView;el.onchange=applyView;});
   const fqSel=document.getElementById("freqSel"); if(fqSel) fqSel.classList.toggle("meet-hide",SCOPE==="meet");
+  const evSel=th.querySelector("select[data-evsel]");
+  if(evSel){
+    const cur=evSel.value;
+    const names=[...new Set(EV().map(e=>e.display_name).filter(Boolean))].sort();
+    evSel.innerHTML=`<option value="">all types</option>`+names.map(n=>`<option>${n}</option>`).join("");
+    if(names.includes(cur))evSel.value=cur;
+  }
 }
 function setScope(s){
   SCOPE=s;
@@ -316,7 +331,8 @@ function applyView(){
   const fa=fv("announced"); if(fa) v=v.filter(e=>(`${d8(e.announced_date)} ${e.announced_date||""}`).toLowerCase().includes(fa));
   const ft=fv("ticker"); if(ft) v=v.filter(e=>(e.ticker||"").toLowerCase().includes(ft));
   const fn=fv("name"); if(fn) v=v.filter(e=>`${e.security_name||""} ${e.asx_name||""} ${e.entity_name||""} ${e.security_desc||""} ${e.ticker||""}`.toLowerCase().includes(fn));
-  const fe=fv("event"); if(fe) v=v.filter(e=>(e.display_name||"").toLowerCase().includes(fe));
+  const evSel=document.querySelector("#evTable select[data-evsel]"); const fe=evSel?evSel.value:"";
+  if(fe) v=v.filter(e=>(e.display_name||"")===fe);
   const fg=fv("group"); if(fg) v=v.filter(e=>(e.event_group||"").toLowerCase().includes(fg));
   const fnt=fv("note"); if(fnt) v=v.filter(e=>noteOf(e).toLowerCase().includes(fnt));
   const fqEl=document.getElementById("freqSel"); const fq=fqEl?fqEl.value:""; if(fq) v=v.filter(e=>(FREQ[e.divi_freq]||"Not stated")===fq);
@@ -375,15 +391,20 @@ function evsFor(list){
   });
 }
 let CURRENT_LABEL="";
+function tagCols(){
+  const hs=[...document.querySelectorAll("#evTable thead tr:first-child th")].map(t=>t.textContent.replace(/[▼▲]/g,"").trim());
+  document.querySelectorAll("#tb tr").forEach(tr=>{[...tr.children].forEach((td,i)=>{if(!td.dataset.col)td.dataset.col=hs[i]||"";});});
+}
 function renderAll(){
   const tb=document.getElementById("tb"); tb.innerHTML="";
   const size=+document.getElementById("pageSize").value;
   evsFor(VIEW.slice(page*size,(page+1)*size)).forEach(r=>tb.appendChild(r));
+  tagCols();
   document.getElementById("mode").textContent=CURRENT_LABEL;
   const pg=document.getElementById("pager");
   if(VIEW.length>size){
     const from=page*size+1, to=Math.min((page+1)*size,VIEW.length);
-    pg.innerHTML=`<button class="btn" ${page===0?"disabled":""} onclick="page--;renderAll()">← Prev</button> showing ${from}–${to} of ${VIEW.length} <button class="btn" ${(page+1)*size>=VIEW.length?"disabled":""} onclick="page++;renderAll()">Next →</button>`;
+    pg.innerHTML=`<button class="btn" ${page===0?"disabled":""} onclick="page--;renderAll()">← Prev</button> showing ${from}–${to} <button class="btn" ${(page+1)*size>=VIEW.length?"disabled":""} onclick="page++;renderAll()">Next →</button>`;
   } else pg.innerHTML="";
 }
 function allDates(){return [...new Set(EV().map(e=>e.announced_date))].sort().reverse()}
@@ -396,6 +417,7 @@ function resetView(){
   document.getElementById("stSel").value="ALL";
   const fq2=document.getElementById("freqSel"); if(fq2) fq2.value="";
   document.querySelectorAll(".filters input").forEach(el=>el.value="");
+  document.querySelectorAll(".filters select[data-evsel]").forEach(el=>el.value="");
   document.querySelectorAll(".sarrow").forEach(a=>{a.textContent="";a.classList.remove("dim")});
   SORT={k:"announced_date",dir:-1}; annCycle=false;
   const ath=[...document.querySelectorAll("th")].find(t=>(t.getAttribute("onclick")||"").includes("'announced_date'"));

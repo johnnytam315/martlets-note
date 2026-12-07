@@ -54,7 +54,15 @@
   a{color:var(--acc)}
   .pager{display:flex;gap:10px;align-items:center;margin-top:8px;font-size:12.5px;color:var(--dim)}
   footer{border-top:1px solid var(--line);margin-top:20px;padding:12px 0 26px;font-size:11px;color:var(--dim)}
-  @media(max-width:900px){table.list{display:block;overflow-x:auto;white-space:nowrap}}
+  @media(max-width:900px){
+    table.list{display:block;border:none;background:transparent;overflow:visible}
+    table.list thead{display:none}
+    table.list tbody,table.list tr{display:block}
+    table.list tr{border:1px solid var(--line);border-radius:10px;margin:8px 0;padding:8px 10px;background:var(--panel)}
+    table.list td{display:flex;gap:8px;padding:2px 0;border:none;white-space:normal;font-size:13px}
+    table.list td::before{content:attr(data-col);color:var(--dim);min-width:96px;font-size:11px;padding-top:2px}
+    table.list td:empty{display:none}
+  }
 </style>
 <script>
 try{if(localStorage.getItem('mn-theme')==='light')document.documentElement.setAttribute('data-theme','light');}catch(e){}
@@ -130,6 +138,10 @@ document.addEventListener('DOMContentLoaded',themeInit);
 
 <script>
 let DATA=null, page=0;
+function tagCols(){
+  const hs=[...document.querySelectorAll("table.list thead th")].map(t=>t.textContent.trim());
+  document.querySelectorAll("#tb tr").forEach(tr=>[...tr.children].forEach((td,i)=>{if(!td.dataset.col)td.dataset.col=hs[i]||"";}));
+}
 const MARKET=(new URLSearchParams(location.search).get('m')||'au').toLowerCase();
 const MKT_NAME={au:'Australia (ASX)',nz:'New Zealand (NZX)',hk:'Hong Kong (HKEX)'}[MARKET]||'Australia (ASX)';
 let SIMPLE=null;   // NZ/HK: announcements ride inside data/<m>/events.json
@@ -219,8 +231,9 @@ function paint(need){
   const size=+document.getElementById("pageSize").value;
   const slice=rows.slice(page*size,(page+1)*size);
   document.getElementById("tb").innerHTML=slice.map(r=>
-    `<tr><td class="num">${d8(r.ann_date)} ${r.announced_at||""}</td><td class="num">${r.ticker||"—"}</td>
+    `<tr><td class="num">${r.announced_at||d8(r.ann_date)}</td><td class="num">${r.ticker||"—"}</td>
      <td>${(r.title||"").replace(/</g,"&lt;")}</td><td><a href="${r.link}" target="_blank" rel="noopener">open ↗</a></td></tr>`).join("");
+  tagCols();
   const span = need.length===META.months.length ? "all months" : `${need[need.length-1].slice(0,4)}-${need[need.length-1].slice(4)} → ${need[0].slice(0,4)}-${need[0].slice(4)} loaded`;
   const rangeTxt = (a||b) ? `${a?v8i(a):"start"} → ${b?v8i(b):"end"} · ` : "";
   document.getElementById("mode").textContent=`${rangeTxt}${span}`;
@@ -243,6 +256,7 @@ function paintSimple(){
   document.getElementById("tb").innerHTML=slice.map(r=>
     `<tr><td class="num">${d8(r.ann_date)}</td><td class="num">${r.ticker||"—"}</td>
      <td>${(r.title||"").replace(/</g,"&lt;")}</td><td><a href="${r.source_page}" target="_blank" rel="noopener">open ↗</a></td></tr>`).join("");
+  tagCols();
   const rangeTxt=(a||b)?`${a?v8i(a):"start"} → ${b?v8i(b):"end"} · `:"";
   document.getElementById("mode").textContent=`${rangeTxt}recent announcements`;
   const pg=document.getElementById("pager");
