@@ -223,11 +223,11 @@ function paint(need){
      <td>${(r.title||"").replace(/</g,"&lt;")}</td><td><a href="${r.link}" target="_blank" rel="noopener">open ↗</a></td></tr>`).join("");
   const span = need.length===META.months.length ? "all months" : `${need[need.length-1].slice(0,4)}-${need[need.length-1].slice(4)} → ${need[0].slice(0,4)}-${need[0].slice(4)} loaded`;
   const rangeTxt = (a||b) ? `${a?v8i(a):"start"} → ${b?v8i(b):"end"} · ` : "";
-  document.getElementById("mode").textContent=`${rangeTxt}${rows.length} row(s) · ${span}`;
+  document.getElementById("mode").textContent=`${rangeTxt}${span}`;
   const pg=document.getElementById("pager");
   if(rows.length>size){
     const from=page*size+1,to=Math.min((page+1)*size,rows.length);
-    pg.innerHTML=`<button class="btn" ${page===0?"disabled":""} onclick="page--;paint(monthsFor(fromV(),toV()))">← Prev</button> showing ${from}–${to} of ${rows.length} <button class="btn" ${(page+1)*size>=rows.length?"disabled":""} onclick="page++;paint(monthsFor(fromV(),toV()))">Next →</button>`;
+    pg.innerHTML=`<button class="btn" ${page===0?"disabled":""} onclick="page--;paint(monthsFor(fromV(),toV()))">← Prev</button> showing ${from}–${to} <button class="btn" ${(page+1)*size>=rows.length?"disabled":""} onclick="page++;paint(monthsFor(fromV(),toV()))">Next →</button>`;
   } else pg.innerHTML="";
 }
 function paintSimple(){
@@ -244,11 +244,11 @@ function paintSimple(){
     `<tr><td class="num">${d8(r.ann_date)}</td><td class="num">${r.ticker||"—"}</td>
      <td>${(r.title||"").replace(/</g,"&lt;")}</td><td><a href="${r.source_page}" target="_blank" rel="noopener">open ↗</a></td></tr>`).join("");
   const rangeTxt=(a||b)?`${a?v8i(a):"start"} → ${b?v8i(b):"end"} · `:"";
-  document.getElementById("mode").textContent=`${rangeTxt}${rows.length} row(s) of ${SIMPLE.length} loaded`;
+  document.getElementById("mode").textContent=`${rangeTxt}recent announcements`;
   const pg=document.getElementById("pager");
   if(rows.length>size){
     const from=page*size+1,to=Math.min((page+1)*size,rows.length);
-    pg.innerHTML=`<button class="btn" ${page===0?"disabled":""} onclick="page--;paintSimple()">← Prev</button> showing ${from}–${to} of ${rows.length} <button class="btn" ${(page+1)*size>=rows.length?"disabled":""} onclick="page++;paintSimple()">Next →</button>`;
+    pg.innerHTML=`<button class="btn" ${page===0?"disabled":""} onclick="page--;paintSimple()">← Prev</button> showing ${from}–${to} <button class="btn" ${(page+1)*size>=rows.length?"disabled":""} onclick="page++;paintSimple()">Next →</button>`;
   } else pg.innerHTML="";
 }
 boot();

@@ -390,7 +390,7 @@ function allDates(){return [...new Set(EV().map(e=>e.announced_date))].sort().re
 function resetView(){
   const sel=document.getElementById("dateSel");
   const dates=allDates();
-  sel.innerHTML=`<option value="ALL" selected>All dates (${EV().length})</option>`+
+  sel.innerHTML=`<option value="ALL" selected>All dates</option>`+
     dates.map(d=>`<option value="${d}">${d8(d)}</option>`).join("");
   document.getElementById("q").value="";
   document.getElementById("stSel").value="ALL";
@@ -405,14 +405,14 @@ function resetView(){
 function pickView(){
   const v=document.getElementById("dateSel").value;
   BASEV = v==="ALL" ? [...EV()] : EV().filter(e=>e.announced_date===v);
-  CURRENT_LABEL = `${v==="ALL"?"All dates":d8(v)} — ${BASEV.length} event(s)`;
+  CURRENT_LABEL = `${v==="ALL"?"All dates":d8(v)}`;
   applyView();
 }
 function searchQ(){
   const q=document.getElementById("q").value.trim().toUpperCase();
   if(!q)return resetView();
   BASEV=EV().filter(e=>e.ticker.toUpperCase()===q);
-  CURRENT_LABEL=`Security history: ${q} — ${BASEV.length} event(s) in store`;
+  CURRENT_LABEL=`Security history: ${q}`;
   applyView();
 }
 async function detail(tr,e){

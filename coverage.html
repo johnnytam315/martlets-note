@@ -95,6 +95,7 @@ document.addEventListener('DOMContentLoaded',themeInit);
     <p class="dim">Corporate-action event types covered on this site and the window of
     announcements distilled per market.</p>
   </div>
+  <div class="card" id="status"><span class="dim">Data service status…</span></div>
   <div class="card" id="cov">loading coverage…</div>
 
   <footer>
@@ -132,9 +133,18 @@ Promise.all([
   document.getElementById('cov').innerHTML =
     `<span class="dim">Corporate-action event types covered, consolidated across markets</span>
      <table><thead><tr><th>Event type</th><th>Event code</th><th>Announced window</th></tr></thead>
-     <tbody>${rows}
-     <tr><td colspan="2"><b>Total events (all markets)</b></td><td class="num"><b>${((au?au.total_events:0)+(nz?nz.total_events:0)+(hk?hk.total_events:0)).toLocaleString()}</b></td></tr></tbody></table>`;
+     <tbody>${rows}</tbody></table>`;
 });
+fetch('data/status.json?ts='+Date.now()).then(r=>r.json()).then(s=>{
+  const L={au:'Australia — ASX',nz:'New Zealand — NZX',hk:'Hong Kong — HKEX'};
+  const pill=k=>{const on=(s.markets||{})[k]==='online';
+    return `<span style="display:inline-block;margin:2px 10px 2px 0;padding:3px 10px;border:1px solid var(--line);border-radius:99px;font-size:12px">`+
+      `<span style="color:${on?'#1e8e3e':'#d93025'}">●</span> ${L[k]}: ${on?'Online':'Service down'}</span>`;};
+  document.getElementById('status').innerHTML=
+    `<div class="dim" style="margin-bottom:6px">Data service status</div>`+
+    ['au','nz','hk'].map(pill).join('')+
+    `<div class="dim" style="font-size:10.5px;margin-top:6px">Last checked ${String(s.generated_at||'').slice(0,16).replace('T',' ')}</div>`;
+}).catch(()=>{document.getElementById('status').remove();});
 </script>
 </body>
 </html>
