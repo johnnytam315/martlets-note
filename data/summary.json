@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-07T04:52:06",
+ "generated_at": "2026-12-07T08:34:21",
  "market": "ASX",
- "total_events": 7474,
+ "total_events": 7479,
  "securities": 574,
  "first_ann": "2021-07-09",
  "last_ann": "2026-12-03",
@@ -17,14 +17,14 @@
   },
   {
    "name": "Special Dividend",
-   "events": 1052,
+   "events": 1054,
    "first": "2026-01-02",
    "last": "2026-12-03",
    "code": "DVCA"
   },
   {
    "name": "Cash Dividend (update)",
-   "events": 813,
+   "events": 816,
    "first": "2026-01-05",
    "last": "2026-12-03",
    "code": "DVOP"

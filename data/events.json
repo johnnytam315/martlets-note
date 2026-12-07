@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T04:52:06",
+ "generated_at": "2026-12-07T08:34:21",
  "market": "ASX",
  "note": "Academic experiment. Verify against the exchange original — used at your own risk.",
  "events": [
@@ -256177,7 +256177,7 @@
    "pay_date": "20260424",
    "announced_date": "20260402",
    "status": "verified",
-   "update_of": null,
+   "update_of": "03063699",
    "supp_amount": null,
    "supp_currency": null,
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03079453",
@@ -256185,7 +256185,7 @@
    "declared_type": "Ordinary",
    "declared_period": "six months",
    "divi_freq": "INTE",
-   "pending_reason": "update notice - original not in corpus - kept standalone",
+   "pending_reason": null,
    "reviewed_at": null,
    "summary_note": "Do not participate in BSP (i.e. cash payment) For personal use only",
    "meeting_date": null,
@@ -263573,7 +263573,7 @@
    "pay_date": "20260327",
    "announced_date": "20260325",
    "status": "verified",
-   "update_of": null,
+   "update_of": "03063684",
    "supp_amount": null,
    "supp_currency": null,
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03075771",
@@ -263581,7 +263581,7 @@
    "declared_type": "Ordinary",
    "declared_period": "six months",
    "divi_freq": null,
-   "pending_reason": "dividend frequency not stated on form; update notice - original not in corpus - kept standalone",
+   "pending_reason": "dividend frequency not stated on form",
    "reviewed_at": null,
    "summary_note": "For personal use only",
    "meeting_date": null,
@@ -272345,7 +272345,7 @@
    "pay_date": "20260401",
    "announced_date": "20260316",
    "status": "superseded",
-   "update_of": null,
+   "update_of": "03063681",
    "supp_amount": "0.01764706",
    "supp_currency": "NZD",
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03072456",
@@ -286642,6 +286642,49 @@
    "mtfile": "03064141_ASP.txt"
   },
   {
+   "ann_id": "03063677",
+   "ticker": "AUB",
+   "isin": "AU000000AUB9",
+   "security_desc": "ORDINARY FULLY PAID",
+   "entity_name": "AUB GROUP LIMITED",
+   "caev_code": "DVCA",
+   "display_name": "Cash Dividend",
+   "asx_name": null,
+   "event_kind": "ordinary",
+   "estimated": 0,
+   "amount_per_security": "0.27000000",
+   "currency": "AUD",
+   "franked_pct": "100.0000",
+   "tax_rate": "30.0000",
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": "20260312",
+   "record_date": "20260313",
+   "pay_date": "20260402",
+   "announced_date": "20260224",
+   "status": "verified",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03063677",
+   "security_name": "AUB GROUP LIMITED",
+   "declared_type": "Ordinary",
+   "declared_period": "six months",
+   "divi_freq": null,
+   "pending_reason": "dividend frequency not stated on form",
+   "reviewed_at": null,
+   "summary_note": "For personal use only",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03063677_AUB.txt"
+  },
+  {
    "ann_id": "03063857",
    "ticker": "CAF",
    "isin": "AU000000CAF8",
@@ -286812,6 +286855,92 @@
    "wht_pct": null,
    "event_group": "Cash payment to holders",
    "mtfile": "03063732_CUP.txt"
+  },
+  {
+   "ann_id": "03063699",
+   "ticker": "CWP",
+   "isin": "AU000000CWP1",
+   "security_desc": "ORDINARY FULLY PAID",
+   "entity_name": "CEDAR WOODS PROPERTIES LIMITED",
+   "caev_code": "DVOP",
+   "display_name": "Cash Dividend",
+   "asx_name": null,
+   "event_kind": "ordinary",
+   "estimated": 0,
+   "amount_per_security": "0.14000000",
+   "currency": "AUD",
+   "franked_pct": "100.0000",
+   "tax_rate": "30.0000",
+   "drp": 1,
+   "bsp": 1,
+   "election_date": "20260410",
+   "ex_date": "20260323",
+   "record_date": "20260324",
+   "pay_date": "20260424",
+   "announced_date": "20260224",
+   "status": "superseded",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03063699",
+   "security_name": "CEDAR WOODS PROPERTIES LIMITED",
+   "declared_type": "Ordinary",
+   "declared_period": "six months",
+   "divi_freq": null,
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "For personal use only",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03063699_CWP.txt"
+  },
+  {
+   "ann_id": "03063708",
+   "ticker": "DBI",
+   "isin": "AU0000120628",
+   "security_desc": null,
+   "entity_name": "DALRYMPLE BAY INFRASTRUCTURE LIMITED",
+   "caev_code": "DVCA",
+   "display_name": "Cash Dividend",
+   "asx_name": "DALRYMPLE BAY INFRASTRUCTURE LIMITED",
+   "event_kind": "ordinary",
+   "estimated": 0,
+   "amount_per_security": "0.06750000",
+   "currency": "AUD",
+   "franked_pct": "0.0000",
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": "20260227",
+   "record_date": "20260302",
+   "pay_date": "20260319",
+   "announced_date": "20260224",
+   "status": "verified",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03063708",
+   "security_name": "DALRYMPLE BAY INFRASTRUCTURE LIMITED",
+   "declared_type": "Ordinary",
+   "declared_period": "one quarter",
+   "divi_freq": "REGR",
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "For personal use only",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03063708_DBI.txt"
   },
   {
    "ann_id": "03063890",
@@ -287201,6 +287330,49 @@
    "mtfile": "03064166_KSC.txt"
   },
   {
+   "ann_id": "03063681",
+   "ticker": "MCY",
+   "isin": "NZMRPE0001S2",
+   "security_desc": "ORDINARY FULLY PAID FOREIGN EXEMPT NZX",
+   "entity_name": "MERCURY NZ LIMITED",
+   "caev_code": "DVOP",
+   "display_name": "Cash Dividend",
+   "asx_name": "MERCURY NZ LIMITED",
+   "event_kind": "ordinary",
+   "estimated": 0,
+   "amount_per_security": "0.10000000",
+   "currency": "NZD",
+   "franked_pct": "0.0000",
+   "tax_rate": null,
+   "drp": 1,
+   "bsp": 0,
+   "election_date": "20260306",
+   "ex_date": "20260304",
+   "record_date": "20260305",
+   "pay_date": "20260401",
+   "announced_date": "20260224",
+   "status": "superseded",
+   "update_of": null,
+   "supp_amount": "0.01764706",
+   "supp_currency": "NZD",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03063681",
+   "security_name": "MERCURY NZ LIMITED",
+   "declared_type": "Ordinary",
+   "declared_period": "six months",
+   "divi_freq": null,
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "For personal use only",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03063681_MCY.txt"
+  },
+  {
    "ann_id": "03063810",
    "ticker": "MGH",
    "isin": "AU0000118564",
@@ -287242,6 +287414,49 @@
    "wht_pct": null,
    "event_group": "Cash payment to holders",
    "mtfile": "03063810_MGH.txt"
+  },
+  {
+   "ann_id": "03063684",
+   "ticker": "MND",
+   "isin": "AU000000MND5",
+   "security_desc": "ORDINARY FULLY PAID",
+   "entity_name": "MONADELPHOUS GROUP LIMITED",
+   "caev_code": "DVOP",
+   "display_name": "Cash Dividend",
+   "asx_name": null,
+   "event_kind": "ordinary",
+   "estimated": 0,
+   "amount_per_security": "0.49000000",
+   "currency": "AUD",
+   "franked_pct": "100.0000",
+   "tax_rate": "30.0000",
+   "drp": 1,
+   "bsp": 0,
+   "election_date": "20260309",
+   "ex_date": "20260305",
+   "record_date": "20260306",
+   "pay_date": "20260327",
+   "announced_date": "20260224",
+   "status": "superseded",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03063684",
+   "security_name": "MONADELPHOUS GROUP LIMITED",
+   "declared_type": "Ordinary",
+   "declared_period": "six months",
+   "divi_freq": null,
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": null,
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03063684_MND.txt"
   },
   {
    "ann_id": "03063785",
@@ -321861,7 +322076,7 @@
    "isin": "AU000000AUB9",
    "name": "AUB GROUP LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-06T11:02:13"
+   "as_of": "2026-12-07T08:08:44"
   },
   {
    "ticker": "AUI",
@@ -322064,7 +322279,7 @@
    "isin": "AU000000BWF4",
    "name": null,
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-06T07:43:53"
+   "as_of": "2026-12-07T08:07:41"
   },
   {
    "ticker": "BWN",
@@ -322456,7 +322671,7 @@
    "isin": "AU000000CWP1",
    "name": "CEDAR WOODS PROPERTIES LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-06T11:01:20"
+   "as_of": "2026-12-07T08:08:15"
   },
   {
    "ticker": "CWY",
@@ -322470,7 +322685,7 @@
    "isin": "AU0000120628",
    "name": "DALRYMPLE BAY INFRASTRUCTURE LIMITED",
    "share_desc": "Fully Paid Ordinary/notes Stapled Securities",
-   "as_of": "2026-12-06T11:01:28"
+   "as_of": "2026-12-07T08:08:05"
   },
   {
    "ticker": "DDR",
@@ -322911,7 +323126,7 @@
    "isin": "AU0000440166",
    "name": "L1 GLOBAL LONG SHORT FUND LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-06T12:21:02"
+   "as_of": "2026-12-07T08:12:47"
   },
   {
    "ticker": "GMD",
@@ -323023,7 +323238,7 @@
    "isin": "AU000000HAV4",
    "name": null,
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-06T12:21:54"
+   "as_of": "2026-12-07T08:13:30"
   },
   {
    "ticker": "HC1HA",
@@ -323317,7 +323532,7 @@
    "isin": "AU0000457392",
    "name": "KAPSTREAM INVESTMENT TRUST",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-06T12:20:31"
+   "as_of": "2026-12-07T08:10:23"
   },
   {
    "ticker": "KKC",
@@ -323359,7 +323574,7 @@
    "isin": "AU0000423501",
    "name": "L1 GROUP LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-06T11:28:32"
+   "as_of": "2026-12-07T08:12:12"
   },
   {
    "ticker": "LAU",
@@ -323394,7 +323609,7 @@
    "isin": "AU0000398133",
    "name": "LA TROBE PRIVATE CREDIT FUND",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-06T12:30:09"
+   "as_of": "2026-12-07T08:13:06"
   },
   {
    "ticker": "LFG",
@@ -323506,7 +323721,7 @@
    "isin": "NZMRPE0001S2",
    "name": "MERCURY NZ LIMITED",
    "share_desc": "Ordinary Fully Paid Foreign Exempt Nzx",
-   "as_of": "2026-12-06T11:44:34"
+   "as_of": "2026-12-07T08:08:36"
   },
   {
    "ticker": "MEC",
@@ -323674,7 +323889,7 @@
    "isin": "AU000000MND5",
    "name": "MONADELPHOUS GROUP LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-06T11:43:59"
+   "as_of": "2026-12-07T08:08:25"
   },
   {
    "ticker": "MOT",
@@ -324423,7 +324638,7 @@
    "isin": "AU0000414286",
    "name": "REVOLUTION PRIVATE CREDIT INCOME TRUST",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-06T12:20:42"
+   "as_of": "2026-12-07T08:10:08"
   },
   {
    "ticker": "RF1",
@@ -324444,7 +324659,7 @@
    "isin": "AU0000434920",
    "name": "REGAL PARTNERS GLOBAL INVESTMENTS LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-06T11:28:47"
+   "as_of": "2026-12-07T08:12:28"
   },
   {
    "ticker": "RG8",
