@@ -146,7 +146,8 @@ document.addEventListener('DOMContentLoaded',themeInit);
       #tapHint{display:block}
       #evTable tr.detail{grid-template-columns:1fr;padding:10px 8px;margin-left:-4px;margin-right:-4px}
       #evTable tr.detail::after{display:none}
-      #evTable tr.detail td{display:block!important;max-width:none;width:auto;min-width:0}
+      #evTable tr.detail td{display:block!important;max-width:none;width:auto;min-width:0;white-space:normal;overflow-wrap:anywhere;word-break:break-word}
+      #evTable tr.detail td .btn{display:block;margin:6px 0 0}
       #evTable tr.detail td::before{content:none}
       #evTable tr.detail pre{font-size:9.5px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%;border:1px solid var(--border);border-radius:8px;padding:6px 5px;margin-top:8px;word-break:normal}
     }
@@ -466,6 +467,7 @@ async function detail(tr,e){
         (e.summary_note||e.pending_reason||e.franked_pct!=null||e.wht_pct!=null?`<br>Full note: ${noteOf(e)}`:""))+
     (e.pending_reason?`<br><b style="color:var(--warn)">Pending human check:</b> ${e.pending_reason}`:"")+
     (e.reviewed_at?`<br>Reviewed by operator: ${e.reviewed_at}`:"");
+  cell.innerHTML=cell.innerHTML.replace(/\u00a0/g," "); // nbsp from extraction can glue wrap points
   const MOBILE=window.matchMedia&&window.matchMedia("(max-width:860px)").matches;
   if(MOBILE){
     const close=document.createElement("button"); close.className="btn"; close.textContent="✕ Close";
@@ -474,7 +476,7 @@ async function detail(tr,e){
     const grid=document.createElement("div");
     grid.innerHTML=[...tr.children]
       .filter(td=>{const t=td.textContent.trim();return td.dataset.col&&t&&t!=="—";})
-      .map(td=>`<div style="display:flex;gap:8px;margin:2px 0"><span style="color:var(--dim);min-width:100px;font-size:10.5px;text-transform:uppercase;letter-spacing:.3px;padding-top:2px">${td.dataset.col}</span><span style="font-size:13px">${td.innerHTML}</span></div>`).join("");
+      .map(td=>`<div style="display:flex;gap:8px;margin:2px 0"><span style="color:var(--dim);min-width:100px;font-size:10.5px;text-transform:uppercase;letter-spacing:.3px;padding-top:2px">${td.dataset.col}</span><span style="font-size:13px;min-width:0;white-space:normal;overflow-wrap:anywhere">${td.innerHTML}</span></div>`).join("");
     cell.insertBefore(grid,cell.firstChild);
     cell.insertAdjacentHTML("beforeend","<hr style=\"border:none;border-top:1px solid var(--border);margin:8px 0\">");
   }
