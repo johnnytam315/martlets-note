@@ -83,6 +83,7 @@ document.addEventListener('DOMContentLoaded',themeInit);
         <div onclick="location.href='announcements.html'"><b>Australia — ASX</b></div>
         <div onclick="location.href='announcements.html?m=nz'"><b>New Zealand — NZX</b></div>
         <div onclick="location.href='announcements.html?m=hk'"><b>Hong Kong — HKEX</b></div>
+        <div onclick="location.href='announcements.html?m=vn'"><b>Vietnam — VSDC</b></div>
         <div class="planned"><b>Singapore — SGX</b> <span style="font-size:10.5px;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:1px 7px">planned</span></div>
         <div class="planned"><b>China — Shanghai (SSE) + Shenzhen (SZSE)</b> <span style="font-size:10.5px;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:1px 7px">planned</span></div>
         <div class="planned"><b>Japan — Tokyo Stock Exchange</b> <span style="font-size:10.5px;color:var(--dim);border:1px solid var(--line);border-radius:9px;padding:1px 7px">planned</span></div>
@@ -143,11 +144,11 @@ function tagCols(){
   document.querySelectorAll("#tb tr").forEach(tr=>[...tr.children].forEach((td,i)=>{if(!td.dataset.col)td.dataset.col=hs[i]||"";}));
 }
 const MARKET=(new URLSearchParams(location.search).get('m')||'au').toLowerCase();
-const MKT_NAME={au:'Australia (ASX)',nz:'New Zealand (NZX)',hk:'Hong Kong (HKEX)'}[MARKET]||'Australia (ASX)';
-let SIMPLE=null;   // NZ/HK: announcements ride inside data/<m>/events.json
-if(MARKET==='nz'||MARKET==='hk'){
+const MKT_NAME={au:'Australia (ASX)',nz:'New Zealand (NZX)',hk:'Hong Kong (HKEX)',vn:'Vietnam (VSDC)'}[MARKET]||'Australia (ASX)';
+let SIMPLE=null;   // NZ/HK/VN: announcements ride inside data/<m>/events.json
+if(MARKET==='nz'||MARKET==='hk'||MARKET==='vn'){
   document.getElementById('mkBtn').textContent=
-    (MARKET==='nz'?'New Zealand':'Hong Kong')+' ▾';
+    (MARKET==='nz'?'New Zealand':MARKET==='hk'?'Hong Kong':'Vietnam')+' ▾';
 }
 const d8=s=>s?`${s.slice(6,8)}/${s.slice(4,6)}/${s.slice(0,4)}`:"—";
 const iso8v=s=>s?s.replace(/-/g,""):null;          // date input 'YYYY-MM-DD' -> 'YYYYMMDD'
@@ -177,7 +178,7 @@ async function refresh(){
   page=0; paint(need);
 }
 async function boot(){
-  if(MARKET==='nz'||MARKET==='hk'){
+  if(MARKET==='nz'||MARKET==='hk'||MARKET==='vn'){
     SIMPLE=(await (await fetch(`data/${MARKET}/events.json?ts=`+Date.now())).json()).announcements||[];
     const s=await (await fetch(`data/${MARKET}/summary.json?ts=`+Date.now())).json().catch(()=>null);
     document.getElementById("strip").innerHTML=

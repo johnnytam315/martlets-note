@@ -85,6 +85,7 @@ document.addEventListener('DOMContentLoaded',themeInit);
         <div onclick="setMarket('au')"><b>Australia — ASX</b></div>
         <div onclick="setMarket('nz')"><b>New Zealand — NZX</b></div>
         <div onclick="setMarket('hk')"><b>Hong Kong — HKEX</b></div>
+        <div onclick="setMarket('vn')"><b>Vietnam — VSDC</b></div>
         <div class="planned"><b>Singapore — SGX</b> <span class="mktag">planned</span></div>
         <div class="planned"><b>China — Shanghai (SSE) + Shenzhen (SZSE)</b> <span class="mktag">planned</span></div>
         <div class="planned"><b>Japan — Tokyo Stock Exchange</b> <span class="mktag">planned</span></div>
@@ -260,9 +261,10 @@ const EV=()=>DATA.events.filter(e=>SCOPE==="meet" ? e.event_kind==="meeting" : e
 const ASX_CO="https://www.asx.com.au/markets/company/";
 const NZX_CO="https://www.nzx.com/companies/";   // owner: ISIN + company name live on the NZX individual security page
 const HK_CO="https://www.hkex.com.hk/Market-Data/Securities-Prices/Equities/Equities-Quote?sc_lang=en&sym=";
-let MARKET=(()=>{const m=new URLSearchParams(location.search).get("m");return(m==="nz"||m==="hk")?m:"au";})();
-const DP=()=>MARKET==="nz"?"data/nz/":MARKET==="hk"?"data/hk/":"data/";
-const SEC_URL=()=>MARKET==="nz"?NZX_CO:MARKET==="hk"?HK_CO:ASX_CO;
+let MARKET=(()=>{const m=new URLSearchParams(location.search).get("m");return(m==="nz"||m==="hk"||m==="vn")?m:"au";})();
+const DP=()=>MARKET==="nz"?"data/nz/":MARKET==="hk"?"data/hk/":MARKET==="vn"?"data/vn/":"data/";
+const SEC_URL=()=>MARKET==="nz"?NZX_CO:MARKET==="hk"?HK_CO:MARKET==="vn"?"":ASX_CO;
+const TK=(e)=>MARKET==="vn"?`<td class="tk">${e.ticker}</td>`:`<td class="tk"><a href="${SEC_URL()}${encodeURIComponent(e.ticker)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${e.ticker}</a></td>`;
 function setMarket(m){location.href="index.html"+(m==="au"?"":"?m="+m);}
 const MEET_HEAD=`<tr>
       <th onclick="sortCol('announced_date')">Announced <i class="sarrow"></i></th>
@@ -367,7 +369,7 @@ function applyView(){
 async function boot(){
   DATA=await (await fetch(DP()+"events.json?ts="+Date.now())).json();
   const run=DATA.scrape_runs&&DATA.scrape_runs[0];
-  document.getElementById("mkBtn").textContent=(MARKET==="nz"?"New Zealand":MARKET==="hk"?"Hong Kong":"Australia")+" ▾";
+  document.getElementById("mkBtn").textContent=(MARKET==="nz"?"New Zealand":MARKET==="hk"?"Hong Kong":MARKET==="vn"?"Vietnam":"Australia")+" ▾";
   document.getElementById("strip").innerHTML=
     `Last Updated: <b>${(DATA.generated_at||"").replace("T"," ").slice(0,16)||"—"}</b>`;
   if(new URLSearchParams(location.search).get("view")==="meet") SCOPE="meet";
@@ -383,7 +385,7 @@ function evsFor(list){
     const sd=(e.security_desc||"");
     const co=e.asx_name||e.security_name||(/^\d{1,2}\s+[A-Za-z]+ \d{4}$/.test(sd)?"":(sd!==e.ticker?sd:""));
     tr.innerHTML=`<td>${d8(e.announced_date)}</td>`+
-      `<td class="tk"><a href="${SEC_URL()}${encodeURIComponent(e.ticker)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${e.ticker}</a></td>`+
+      TK(e)+
       `<td class="co">${co||"—"}</td>`+
       `<td>${e.display_name}</td>`+
       `<td class="num">${d8(e.meeting_date)}</td>`;
@@ -392,7 +394,7 @@ function evsFor(list){
   });
   return list.map(e=>{
     const tr=document.createElement("tr"); tr.className="trw";
-    tr.innerHTML=`<td>${d8(e.announced_date)}</td><td class="tk"><a href="${SEC_URL()}${encodeURIComponent(e.ticker)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${e.ticker}</a></td><td class="co">${e.asx_name||e.security_name||e.entity_name||""}</td>
+    tr.innerHTML=`<td>${d8(e.announced_date)}</td>`+TK(e)+`<td class="co">${e.asx_name||e.security_name||e.entity_name||""}</td>
       <td>${e.event_group||"—"}</td>
       <td>${e.display_name}${e.estimated?' <span class="tag">estimated</span>':''}</td>
       <td>${e.caev_code==='INTR'?'<span class="hint">n/a (interest)</span>':e.caev_code==='BIDS'?'<span class="hint">n/a (buy-back)</span>':['SPLR','SPLF'].includes(e.caev_code)?'<span class="hint">n/a (reorganisation)</span>':['DECR','SOFF'].includes(e.caev_code)?'<span class="hint">n/a (capital return)</span>':['RHTS'].includes(e.caev_code)?'<span class="hint">n/a (one-off offer)</span>':e.caev_code==='EXWA'?'<span class="hint">n/a (expiry)</span>':(FREQ[e.divi_freq]||'<span class="hint">not stated</span>')}</td>
@@ -455,12 +457,12 @@ async function detail(tr,e){
   document.querySelectorAll("tr.detail").forEach(r=>r.remove());
   const row=document.createElement("tr"); row.className="detail";
   const cell=document.createElement("td"); cell.colSpan=document.querySelectorAll("#evTable thead tr:first-child th").length;
-  const file=`${DP()}mt564/${e.mtfile||((MARKET==="nz"?"NZ":MARKET==="hk"?"HK":"")+e.ann_id+"_"+e.ticker+".txt")}`;
-  const ex=MARKET==="nz"?"NZX":MARKET==="hk"?"HKEXnews":"ASX";
+  const file=`${DP()}mt564/${e.mtfile||((MARKET==="nz"?"NZ":MARKET==="hk"?"HK":MARKET==="vn"?"VN":"")+e.ann_id+"_"+e.ticker+".txt")}`;
+  const ex=MARKET==="nz"?"NZX":MARKET==="hk"?"HKEXnews":MARKET==="vn"?"VSDC":"ASX";
   cell.innerHTML=`Source: ${ex} announcement ${e.ann_id} — <a href="${e.source_page}" target="_blank" rel="noopener">view at ${ex} ↗</a> &nbsp; <button class="btn" onclick="copyMsg(this)">⧉ Copy message</button>`+
     (SCOPE==="meet"
       ? (e.meeting_date?`<br>Meeting date: <b>${d8(e.meeting_date)}</b>`:"")+(e.summary_note?` — ${e.summary_note}`:"")
-      : (MARKET==="nz"
+      : (MARKET==="nz"||MARKET==="vn"
         ? ""
         : `<br>Dividend character: <b>${e.divi_freq?FREQ[e.divi_freq]:"not stated in the announcement"}</b>`+
         (e.declared_period?` — declared on the form as relating to <i>${e.declared_period==="none_specific"?"no specific period within the financial year":e.declared_period}</i>`:""))+
