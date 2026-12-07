@@ -132,6 +132,7 @@ document.addEventListener('DOMContentLoaded',themeInit);
     th{cursor:pointer}
     .sarrow.dim{opacity:.45}
     tr.filters th{cursor:default}
+    #tapHint{display:none;color:var(--dim,#777);font-size:11px;margin:6px 2px 2px}
     @media (max-width:860px){
       #evTable thead tr:first-child,#evTable thead tr.filters{display:none}
       #evTable,#evTable tbody{display:block}
@@ -142,7 +143,7 @@ document.addEventListener('DOMContentLoaded',themeInit);
       #evTable tbody tr td[data-col="Event type"],#evTable tbody tr td[data-col="Ex"],
       #evTable tbody tr td[data-col="Meeting date"]{display:flex;gap:8px;font-size:13px}
       #evTable tbody tr td::before{content:attr(data-col);color:var(--dim,#777);min-width:76px;font-size:10.5px;padding-top:2px;text-transform:uppercase;letter-spacing:.3px}
-      #evTable tbody tr::after{content:"Tap for full details and MT564 ▾";grid-column:1/-1;color:var(--dim,#777);font-size:10px;border-top:1px solid var(--line,#444);margin-top:7px;padding-top:5px}
+      #tapHint{display:block}
       #evTable tr.detail{grid-template-columns:1fr}
       #evTable tr.detail::after{display:none}
       #evTable tr.detail td{display:block!important}
@@ -150,6 +151,7 @@ document.addEventListener('DOMContentLoaded',themeInit);
       #evTable tr.detail pre{font-size:10px;overflow-x:auto;max-width:100%;border:1px solid var(--border);border-radius:8px;padding:8px;margin-top:8px}
     }
   </style>
+  <div id="tapHint">Tap an event for full details</div>
   <table id="evTable">
     <thead><tr>
       <th onclick="sortCol('announced_date')">Announced <i class="sarrow"></i></th>
@@ -466,6 +468,9 @@ async function detail(tr,e){
     (e.reviewed_at?`<br>Reviewed by operator: ${e.reviewed_at}`:"");
   const MOBILE=window.matchMedia&&window.matchMedia("(max-width:860px)").matches;
   if(MOBILE){
+    const close=document.createElement("button"); close.className="btn"; close.textContent="✕ Close";
+    close.style.marginBottom="8px"; close.onclick=ev=>{ev.stopPropagation();row.remove();};
+    cell.insertBefore(close,cell.firstChild);
     const grid=document.createElement("div");
     grid.innerHTML=[...tr.children]
       .filter(td=>{const t=td.textContent.trim();return td.dataset.col&&t&&t!=="—";})
@@ -476,15 +481,23 @@ async function detail(tr,e){
   const pre=document.createElement("pre");
   const loadMT=async()=>{ try{ const r=await fetch(file);
       pre.textContent=r.ok?await r.text():"(no MT564 message generated for this event type — informational notice; see source page)";
-    }catch(_){ pre.textContent="(message file not generated for this event)" } };
+    }catch(_){ pre.textContent="(message file not generated for this event)" }
+    if(MOBILE){
+      const cb=cell.querySelector("button[onclick]"); if(cb)cb.style.display=""; // reveal Copy once message loaded
+      pre.scrollIntoView({block:"nearest"}); } };
   if(MOBILE){
-    pre.style.display="none";
-    const b=document.createElement("button"); b.className="btn"; b.textContent="▸ Show MT564 message";
-    b.onclick=()=>{ if(b.dataset.on)return; b.dataset.on="1"; cell.appendChild(pre); pre.style.display="block"; loadMT(); };
-    cell.appendChild(b);
+    pre.hidden=true;
+    const b=document.createElement("button"); b.className="btn"; b.textContent="▸ Show MT564 message"; b.style.marginTop="8px";
+    b.onclick=ev=>{ev.stopPropagation();
+      if(pre.hidden){pre.hidden=false;b.textContent="▾ Hide MT564 message";if(!pre.textContent)loadMT();}
+      else{pre.hidden=true;b.textContent="▸ Show MT564 message";}
+      pre.scrollIntoView({block:"nearest"});};
+    cell.appendChild(b); cell.appendChild(pre);
+    const cb=cell.querySelector("button[onclick]"); if(cb)cb.style.display="none"; // Copy only after message loads
   } else { pre.textContent="loading…"; cell.appendChild(pre); loadMT(); }
   row.appendChild(cell);
   tr.after(row);
+  if(MOBILE)row.scrollIntoView({block:"nearest"});
 }
 function copyMsg(btn){
   const pre=btn.closest("td").querySelector("pre");
