@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-07T08:34:21",
+ "generated_at": "2026-12-07T11:38:18",
  "market": "ASX",
- "total_events": 7479,
+ "total_events": 7482,
  "securities": 574,
  "first_ann": "2021-07-09",
- "last_ann": "2026-12-03",
- "link_rows": 122153,
- "link_days": 236,
+ "last_ann": "2026-12-07",
+ "link_rows": 122444,
+ "link_days": 237,
  "families": [
   {
    "name": "Annual general meeting",
@@ -16,10 +16,10 @@
    "code": "MEET"
   },
   {
-   "name": "Special Dividend",
-   "events": 1054,
+   "name": "Cash Dividend",
+   "events": 1057,
    "first": "2026-01-02",
-   "last": "2026-12-03",
+   "last": "2026-12-07",
    "code": "DVCA"
   },
   {
