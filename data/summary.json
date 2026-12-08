@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-07T14:40:23",
+ "generated_at": "2026-12-08T08:39:54",
  "market": "ASX",
- "total_events": 7485,
+ "total_events": 7488,
  "securities": 574,
  "first_ann": "2021-07-09",
- "last_ann": "2026-12-07",
- "link_rows": 122620,
- "link_days": 237,
+ "last_ann": "2026-12-08",
+ "link_rows": 122871,
+ "link_days": 238,
  "families": [
   {
    "name": "Annual general meeting",
@@ -24,9 +24,9 @@
   },
   {
    "name": "Cash Dividend",
-   "events": 818,
+   "events": 819,
    "first": "2026-01-05",
-   "last": "2026-12-07",
+   "last": "2026-12-08",
    "code": "DVOP"
   },
   {
@@ -44,10 +44,10 @@
    "code": "SPLR"
   },
   {
-   "name": "Buy-back - Employee/Selective",
-   "events": 389,
+   "name": "Buy-back - On-Market",
+   "events": 391,
    "first": "2021-07-09",
-   "last": "2026-12-02",
+   "last": "2026-12-08",
    "code": "BIDS"
   },
   {
