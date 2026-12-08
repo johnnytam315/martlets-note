@@ -256,7 +256,7 @@ const stOf=e=>e.status==="superseded"?["st-sup","superseded","superseded — bot
 let BASEV=[], SORT={k:"announced_date",dir:-1};
 // market scope: corporate actions vs meetings are the same pipeline, different views (event_kind=meeting)
 let SCOPE="ca";
-const EV=()=>DATA.events.filter(e=>SCOPE==="meet" ? e.event_kind==="meeting" : e.event_kind!=="meeting");
+const EV=()=>DATA.events.filter(e=>{const meet=e.event_kind==="meeting"||e.event_kind==="written_consult";return SCOPE==="meet"?meet:!meet;});
 // Meetings view: date-oriented 4-column table (owner 2026-12-04)
 const ASX_CO="https://www.asx.com.au/markets/company/";
 const NZX_CO="https://www.nzx.com/companies/";   // owner: ISIN + company name live on the NZX individual security page
