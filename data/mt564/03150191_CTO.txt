@@ -15,4 +15,4 @@
 :70E::ADTX//CITIGOLD CORPORATION LIMITED; PLACE BELISE AT BOWEN HILLS, BROLGA CONFERENCE ROOM, GROUND FLOOR, 510 ST PAULS TERRACE, BOWEN HILLS,
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03150191) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03150191) - see source page for original.

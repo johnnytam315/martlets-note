@@ -14,4 +14,4 @@
 :70E::ADTX//DATADOT TECHNOLOGY LIMITED | ACN 091 908 726; TIME 10:00AM
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03170980) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03170980) - see source page for original.

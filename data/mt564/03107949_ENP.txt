@@ -10,4 +10,4 @@
 :70E::ADTX//ASX STANDARD PRO RATA ISSUE (NON-RENAMEABLE); SCALE BACK YES; PARTICIPATING CLASS ENPAD
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03107949) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03107949) - see source page for original.

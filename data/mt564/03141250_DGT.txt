@@ -14,4 +14,4 @@
 :70E::ADTX//HMC DIGITAL INFRASTRUCTURE LTD (ACN 682 024 924) AND
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03141250) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03141250) - see source page for original.

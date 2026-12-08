@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION GBMAN EVERY 20 INTO 1; EFF 2026-11-17; ROUND Fractions rounded up to the next whole number; ON ISSUE 8,000,000 TO 400,000
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03169237) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03169237) - see source page for original.

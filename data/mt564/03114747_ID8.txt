@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION ID8 EVERY 200 INTO 1; EFF 2026-08-12; ROUND Appendix 3A.3 - Notification of security consolidation or split; ON ISSUE 924,152,370 TO 4,620,762
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03114747) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03114747) - see source page for original.

@@ -14,4 +14,4 @@
 :70E::ADTX//DEAR SHAREHOLDER,; TIME 8.30AM (WST)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03155168) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03155168) - see source page for original.

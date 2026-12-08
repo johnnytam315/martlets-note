@@ -14,4 +14,4 @@
 :70E::ADTX//ACRUX LIMITED (ACR:ASX); TIME 10:00 AM (AEDT)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03139067) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03139067) - see source page for original.

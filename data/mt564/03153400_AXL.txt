@@ -15,4 +15,4 @@
 :70E::ADTX//ASX ANOUNCEMENT; TIME 10.00AM (AEDT); AGENDA (3): 1: ADOPTION OF REMUNERATION REPORT; 2: ELECTION OF IAN REID AS A DIRECTOR; 3: APPROVAL OF 10% PLACEMENT FACILITY
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03153400) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03153400) - see source page for original.

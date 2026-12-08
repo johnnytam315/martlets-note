@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION ENVAE EVERY 50 INTO 1; EFF 2026-11-23; ROUND Fractions rounded down to the nearest whole number or fractions disregarded; ON ISSUE 44,666,667 TO 893,333
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03152566) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03152566) - see source page for original.

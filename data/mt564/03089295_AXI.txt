@@ -16,4 +16,4 @@
 :70E::ADTX//ASX CODE; TIME 11:00 AM; PLACE JGS PROPERTY, LEVEL 34, 60 MARGARET STREET,; AGENDA (2): 1: OR TO ABSTAIN FROM VOTING.; 2: OR TO ABSTAIN FROM VOTING.
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03089295) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03089295) - see source page for original.

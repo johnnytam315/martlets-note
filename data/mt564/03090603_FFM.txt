@@ -12,4 +12,4 @@
 :70E::ADTX//ASX APPENDIX 3A.5 RETURN OF CAPITAL IN SPECIE FFM; DISTRIBUTING BVR Bellavista Resources Ltd; EFFECTIVE 20260429; ; FRACTIONS Fractions rounded down to the nearest whole number or fractions disregarded
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03090603) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03090603) - see source page for original.

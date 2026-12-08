@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.4 CASH RETURN OF CAPITAL QFE; PER SECURITY AUD 0,07500000; EFFECTIVE 20251119; SOURCE Proceeds of the sale of the US Pay Now business as announced to the market on 8 September 2025.; ANNOUNCED 20260212
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03059441) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03059441) - see source page for original.

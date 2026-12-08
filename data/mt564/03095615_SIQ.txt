@@ -15,4 +15,4 @@
 :70E::ADTX//ASX ANNOUNCEMENT; TIME 11.00AM; PLACE VIRTUAL/ONLINE MEETING; AGENDA (1): 05: RESOLUTIONS
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03095615) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03095615) - see source page for original.

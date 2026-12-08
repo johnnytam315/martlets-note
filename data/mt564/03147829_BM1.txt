@@ -12,7 +12,7 @@
 :98A::MEET//20261127
 :94G::MEET//10am (WST)
 :16R:ADDINFO
-:70E::ADTX//ASX ANNOUNCEMENT – 2 OCTOBER 2026; TIME 5.00PM (WST); PLACE 10AM (WST)
+:70E::ADTX//ASX ANNOUNCEMENT - 2 OCTOBER 2026; TIME 5.00PM (WST); PLACE 10AM (WST)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03147829) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03147829) - see source page for original.

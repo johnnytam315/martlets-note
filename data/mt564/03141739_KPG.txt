@@ -13,7 +13,7 @@
 :98C::RDTE//20261021
 :94G::MEET//Virtual/online meeting
 :16R:ADDINFO
-:70E::ADTX//ASX ANNOUNCEMENT – KPG; TIME 11:00AM; PLACE VIRTUAL/ONLINE MEETING
+:70E::ADTX//ASX ANNOUNCEMENT - KPG; TIME 11:00AM; PLACE VIRTUAL/ONLINE MEETING
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03141739) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03141739) - see source page for original.

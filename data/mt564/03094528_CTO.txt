@@ -14,4 +14,4 @@
 :70E::ADTX//CITIGOLD CORPORATION LIMITED; TIME 1:30PM; AGENDA (2): 1: REMOVAL OF AH JACKSON & CO AS AUDITOR ( ) ( ) ( ); 2: APPOINTMENT OF KS BLACK & CO AS AUDITOR ( ) ( ) ( )
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03094528) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03094528) - see source page for original.

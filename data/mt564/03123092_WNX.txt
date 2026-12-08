@@ -15,4 +15,4 @@
 :70E::ADTX//NOTICE OF; TIME 10:00 AM; AGENDA (2): 1: DISPOSAL OF PAIN AWAY BUSINESS; 3: SHAREHOLDER APPROVAL FOR TRANSACTION
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03123092) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03123092) - see source page for original.

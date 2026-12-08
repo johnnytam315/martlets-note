@@ -14,4 +14,4 @@
 :70E::ADTX//6V_30_504623; TIME 9.30AM (AEDT)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03162160) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03162160) - see source page for original.

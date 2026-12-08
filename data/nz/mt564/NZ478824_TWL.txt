@@ -9,4 +9,4 @@
 :70E::ADTX//NZX ANNUAL MEETING; TWL - NOTICE OF ANNUAL GENERAL MEETING
 :16S:ADDINFO
 
-SOURCE: NZX Notice of Meeting (announcement 478824) — see source page for original.
+SOURCE: NZX Notice of Meeting (announcement 478824) - see source page for original.

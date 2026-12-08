@@ -10,4 +10,4 @@
 :70E::ADTX//ASX OPTION EXPIRY ARVOC; QUOTATION CEASED 20260303; EXPIRY 20260303; UNEXERCISED OPTIONS LAPSE; NUMBER -; UNDERLYING ARV
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03058360) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03058360) - see source page for original.

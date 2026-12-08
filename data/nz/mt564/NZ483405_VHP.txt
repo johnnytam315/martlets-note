@@ -9,4 +9,4 @@
 :70E::ADTX//NZX ANNUAL MEETING; VITAL'S 2026 ANNUAL MEETING
 :16S:ADDINFO
 
-SOURCE: NZX Notice of Meeting (announcement 483405) — see source page for original.
+SOURCE: NZX Notice of Meeting (announcement 483405) - see source page for original.

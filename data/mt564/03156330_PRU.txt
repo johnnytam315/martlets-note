@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.4 CASH RETURN OF CAPITAL PRU; PER SECURITY AUD 0,05280000; EFFECTIVE 20261215; SOURCE Cash reserves from the proceeds of sale of the Meyas Sand Project in Sudan; ANNOUNCED 20261023
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03156330) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03156330) - see source page for original.

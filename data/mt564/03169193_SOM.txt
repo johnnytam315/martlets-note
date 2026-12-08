@@ -11,7 +11,7 @@
 :22F::CAOP//SPLI
 :98A::MEET//20261123
 :16R:ADDINFO
-:70E::ADTX//2 0 2 6 A N N U A L G E N E R A L M E E T I N G · C E O A D D R E S S
+:70E::ADTX//2 0 2 6 A N N U A L G E N E R A L M E E T I N G . C E O A D D R E S S
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03169193) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03169193) - see source page for original.

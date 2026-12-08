@@ -15,4 +15,4 @@
 :70E::ADTX//TARTANA MINERALS LIMITED (ASX: TAT); TIME 1.00 PM; PLACE 169 BLUES POINT ROAD, MCMAHONS
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03077808) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03077808) - see source page for original.

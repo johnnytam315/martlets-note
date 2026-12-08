@@ -15,4 +15,4 @@
 :70E::ADTX//HAZER GROUP LIMITED (ACN 144 044 600); TIME 3:00PM; PLACE LEVEL 7, ANZAC HOUSE, 28 ST GEORGES TERRACE, PERTH WA 6000
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03142952) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03142952) - see source page for original.

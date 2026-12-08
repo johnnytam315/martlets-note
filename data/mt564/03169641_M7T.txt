@@ -14,4 +14,4 @@
 :70E::ADTX//ASX ANNOUNCEMENT; AGENDA (4): 1: FOR OPEN AGAINST ABSTAIN; 2: FOR OPEN AGAINST ABSTAIN; 3: FOR OPEN AGAINST ABSTAIN; 4: FOR OPEN AGAINST ABSTAIN
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03169641) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03169641) - see source page for original.

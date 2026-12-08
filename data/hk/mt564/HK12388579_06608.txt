@@ -9,4 +9,4 @@
 :16S:ADDINFO
 -}{1:
 
-SOURCE: HKEXnews announcement 12388579 (Announcement Title (meeting family); file /listedco/listconews/sehk/2026/1029/2026102901717.pdf) — see source page for original.
+SOURCE: HKEXnews announcement 12388579 (Announcement Title (meeting family); file /listedco/listconews/sehk/2026/1029/2026102901717.pdf) - see source page for original.

@@ -9,4 +9,4 @@
 :70E::ADTX//NZX MEETING; TIMING OF 2026 FULL YEAR RESULTS ANNOUNCEMENT
 :16S:ADDINFO
 
-SOURCE: NZX Notice of Meeting (announcement 477017) — see source page for original.
+SOURCE: NZX Notice of Meeting (announcement 477017) - see source page for original.

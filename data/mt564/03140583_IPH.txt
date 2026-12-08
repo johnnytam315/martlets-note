@@ -14,4 +14,4 @@
 :70E::ADTX//IPH ASX ANNOUNCEMENT 1; TIME 10:30 AM (AEDT)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03140583) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03140583) - see source page for original.

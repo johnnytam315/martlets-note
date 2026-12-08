@@ -9,4 +9,4 @@
 :70E::ADTX//NZX ANNUAL MEETING; NOTICE OF ANNUAL SHAREHOLDER MEETING
 :16S:ADDINFO
 
-SOURCE: NZX Notice of Meeting (announcement 480010) — see source page for original.
+SOURCE: NZX Notice of Meeting (announcement 480010) - see source page for original.

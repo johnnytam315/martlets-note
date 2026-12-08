@@ -14,4 +14,4 @@
 :70E::ADTX//ASX ANNOUNCEMENT AND MEDIA RELEASE; TIME 3.00PM (AWST)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03143389) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03143389) - see source page for original.

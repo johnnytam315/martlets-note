@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION BRYAF EVERY 20 INTO 1; EFF 2026-07-08; ROUND Fractions rounded up to the next whole number; ON ISSUE 195,000,000 TO 9,750,000
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03101897) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03101897) - see source page for original.

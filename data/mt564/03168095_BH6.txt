@@ -12,4 +12,4 @@
 :70E::ADTX//ASX APPENDIX 3A.5 RETURN OF CAPITAL IN SPECIE BH6; DISTRIBUTING N/A Manda Resources Limited; EFFECTIVE 20261222; determined on the record date; the indicative ratio is approximately 1 Manda Share for every 8.40 Broken Hill Gold Shares.; FRACTIONS Fractions rounded down to the nearest whole number or fractions disregarded
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03168095) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03168095) - see source page for original.

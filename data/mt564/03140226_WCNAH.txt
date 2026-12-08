@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION WCNAH EVERY 20 INTO 1; EFF 2026-10-26; ROUND Fractions rounded down to the nearest whole number or fractions disregarded; ON ISSUE 40,000,000 TO 2,000,000
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03140226) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03140226) - see source page for original.

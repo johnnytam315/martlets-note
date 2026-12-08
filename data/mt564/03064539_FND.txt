@@ -14,4 +14,4 @@
 :70E::ADTX//FINDI LIMITED; TIME 10.00AM (AEDT); AGENDA (1): 1: ISSUE OF SECURITIES IN TRANSACTION SOLUTIONS INTERNATIONAL (INDIA) PRIVATE
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03064539) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03064539) - see source page for original.

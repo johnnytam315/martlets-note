@@ -13,4 +13,4 @@
 :70E::ADTX//NZX CAPITAL CHANGE NOTICE ANB170; CAEV DECR; QUANTITY 600000000 NOTES; REASON FULL REDEMPTION AT FACE VALUE NZ$1.00; FIRST OPTIONAL REDEMPTION DATE
 :16S:ADDINFO
 
-SOURCE: NZX Capital Change Notice (announcement 477205) — see source page for original.
+SOURCE: NZX Capital Change Notice (announcement 477205) - see source page for original.

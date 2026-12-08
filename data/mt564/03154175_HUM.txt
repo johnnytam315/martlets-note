@@ -14,4 +14,4 @@
 :70E::ADTX//HUMM GROUP LIMITED; TIME 10.00AM (AEDT)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03154175) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03154175) - see source page for original.

@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.4 CASH RETURN OF CAPITAL GWR; PER SECURITY AUD 0,06100000; EFFECTIVE 20260910; SOURCE Cash reserves; ANNOUNCED 20260805
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03121979) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03121979) - see source page for original.

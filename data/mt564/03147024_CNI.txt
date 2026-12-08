@@ -14,4 +14,4 @@
 :70E::ADTX//CENTURIA CAPITAL GROUP (CNI); TIME 10:00AM (AEDT)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03147024) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03147024) - see source page for original.

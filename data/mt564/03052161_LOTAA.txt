@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION LOTAA EVERY 23 INTO 2; EFF 2026-01-16; ROUND Fractions of 0.5 or more rounded up; ON ISSUE 21,153,251 TO 1,839,416
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03052161) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03052161) - see source page for original.

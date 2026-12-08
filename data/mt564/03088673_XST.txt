@@ -16,4 +16,4 @@
 :70E::ADTX//XSTATE RESOURCES LIMITED; TIME 10:30AM (AWST); PLACE UNIT 14, 210 BAGOT ROAD, SUBIACO WA 6008; AGENDA (4): 1: RATIFICATION OF; 2: APPROVAL OF; 3: APPROVAL OF; 4: APPROVAL OF
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03088673) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03088673) - see source page for original.

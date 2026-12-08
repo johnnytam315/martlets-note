@@ -15,4 +15,4 @@
 :70E::ADTX//RE D ME TAL LI MI TE D (AS X : RDM)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03173424) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03173424) - see source page for original.

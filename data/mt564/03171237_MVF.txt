@@ -14,4 +14,4 @@
 :70E::ADTX//ASX ANNOUNCEMENT; TIME 2.00PM (AEDT); AGENDA (3): 1: EGG COLLECTIONS IN AUSTRALIA AND INTERNATIONAL; 2: NON-IFRS MEASURES; 3: MBS ITEMS 13200/1
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03171237) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03171237) - see source page for original.

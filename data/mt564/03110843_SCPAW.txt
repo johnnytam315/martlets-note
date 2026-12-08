@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION SCPAW EVERY 60 INTO 1; EFF 2026-08-04; ROUND Fractions rounded up to the next whole number; ON ISSUE 12,878,549 TO 214,643
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03110843) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03110843) - see source page for original.

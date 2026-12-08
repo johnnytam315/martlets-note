@@ -9,4 +9,4 @@
 :70E::ADTX//NZX ANNUAL MEETING; CORRECTION TO NET DEBT TO EBITDA TARGET RANGE
 :16S:ADDINFO
 
-SOURCE: NZX Notice of Meeting (announcement 482637) — see source page for original.
+SOURCE: NZX Notice of Meeting (announcement 482637) - see source page for original.

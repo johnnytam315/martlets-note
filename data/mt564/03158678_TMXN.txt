@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION TMXN EVERY 14 INTO 1; EFF 2026-12-07; ROUND Fractions rounded up to the next whole number
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03158678) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03158678) - see source page for original.

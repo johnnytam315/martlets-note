@@ -14,4 +14,4 @@
 :70E::ADTX//ASX:HVY
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03155147) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03155147) - see source page for original.

@@ -16,4 +16,4 @@
 :70E::ADTX//SENETAS CORPORATION LIMITED; TIME 9:30 AM; PLACE VIRTUAL/ONLINE MEETING; AGENDA (1): 1: CASH RETURN OF CAPITAL
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03106319) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03106319) - see source page for original.

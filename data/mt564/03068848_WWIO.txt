@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION WWIO EVERY 10 INTO 1; EFF 2026-04-08; ROUND Fractions rounded up to the next whole number; ON ISSUE 319,597,085 TO 31,959,709
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03068848) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03068848) - see source page for original.

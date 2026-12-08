@@ -16,4 +16,4 @@
 :70E::ADTX//EMC GOLD CORPORATION; PLACE 4PM (AUSTRALIAN WESTERN STANDARD TIME) FOR THE FOLLOWING PURPOSES:
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03161559) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03161559) - see source page for original.

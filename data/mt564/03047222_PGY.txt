@@ -14,4 +14,4 @@
 :70E::ADTX//ASX:PGY; TIME 5:00 PM (AEDT)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03047222) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03047222) - see source page for original.

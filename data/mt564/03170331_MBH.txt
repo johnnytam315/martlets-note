@@ -15,4 +15,4 @@
 :70E::ADTX//ASX ANNOUNCEMENT; TIME 11.00 AM (ACDT); PLACE 991 STOCKWELL ROAD, VINE VALE SA
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03170331) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03170331) - see source page for original.

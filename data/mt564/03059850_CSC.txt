@@ -14,4 +14,4 @@
 :70E::ADTX//510 BURRARD STREET, 3RD FLOOR
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03059850) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03059850) - see source page for original.

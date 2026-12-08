@@ -9,4 +9,4 @@
 :70E::ADTX//NZX ANNUAL MEETING; BRM NOTICE OF ANNUAL MEETING OF SHAREHOLDERS - 30 OCT 2026
 :16S:ADDINFO
 
-SOURCE: NZX Notice of Meeting (announcement 480632) — see source page for original.
+SOURCE: NZX Notice of Meeting (announcement 480632) - see source page for original.

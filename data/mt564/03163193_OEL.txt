@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.4 CASH RETURN OF CAPITAL OEL; PER SECURITY AUD 0,41700000; EFFECTIVE 20261126; SOURCE Cash at bank; ANNOUNCED 20261106
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03163193) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03163193) - see source page for original.

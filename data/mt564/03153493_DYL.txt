@@ -13,7 +13,7 @@
 :98C::RDTE//20261116
 :94G::MEET//The UWA Club, Hackett Entrance, 1 H
 :16R:ADDINFO
-:70E::ADTX//NOTICE OF ANNUAL GENERAL MEETING AND; TIME 9.00AM (AWST); PLACE THE UWA CLUB, HACKETT ENTRANCE, 1 HACKETT DRIVE, CRAWLEY, WESTERN AUSTRALIA COMMENCING AT 9.00AM (AWST); AGENDA (13): 4: REMUNERATION REPORT ....................................................................................... 13; 5: RE-ELECTION OF DIRECTOR – SINEAD KAUFMAN .......................................................... 14; 6: RE-ELECTION OF DIRECTOR – CHRISTOPHER SALISBURY .............................................
+:70E::ADTX//NOTICE OF ANNUAL GENERAL MEETING AND; TIME 9.00AM (AWST); PLACE THE UWA CLUB, HACKETT ENTRANCE, 1 HACKETT DRIVE, CRAWLEY, WESTERN AUSTRALIA COMMENCING AT 9.00AM (AWST); AGENDA (13): 4: REMUNERATION REPORT ....................................................................................... 13; 5: RE-ELECTION OF DIRECTOR - SINEAD KAUFMAN .......................................................... 14; 6: RE-ELECTION OF DIRECTOR - CHRISTOPHER SALISBURY .............................................
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03153493) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03153493) - see source page for original.

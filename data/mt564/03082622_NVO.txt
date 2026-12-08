@@ -14,4 +14,4 @@
 :70E::ADTX//NOTICE AND ACCESS NOTIFICATION; TIME 8:00 A.M.
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03082622) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03082622) - see source page for original.

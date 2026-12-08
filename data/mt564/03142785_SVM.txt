@@ -14,4 +14,4 @@
 :70E::ADTX//ASX ANNOUNCEMENT | ASX: SVM | AIM: SVML | OTCQX: SVMLF; TIME 5.00PM
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03142785) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03142785) - see source page for original.

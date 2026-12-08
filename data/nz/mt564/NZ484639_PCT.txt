@@ -7,4 +7,4 @@
 :70E::ADTX//NZX CAPITAL CHANGE NOTICE PCT; CAEV DECR; PCT OF CLASS 0.0183%; TOTAL CLASS AFTER 1744766848
 :16S:ADDINFO
 
-SOURCE: NZX Capital Change Notice (announcement 484639) — see source page for original.
+SOURCE: NZX Capital Change Notice (announcement 484639) - see source page for original.

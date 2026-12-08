@@ -11,4 +11,4 @@
 :70E::ADTX//ASX OPTION EXPIRY KNGO; QUOTATION CEASED 20261026; EXPIRY 20261031; UNEXERCISED OPTIONS LAPSE; NUMBER 18,669,920; UNDERLYING KNG
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03147432) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03147432) - see source page for original.

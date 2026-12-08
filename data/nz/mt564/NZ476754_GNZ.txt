@@ -6,7 +6,7 @@
 :22F::CAOP//PROX
 :98A::MEET//20260727
 :16R:ADDINFO
-:70E::ADTX//NZX ANNUAL MEETING; GNZ ANNUAL MEETING – VOTING RESULT
+:70E::ADTX//NZX ANNUAL MEETING; GNZ ANNUAL MEETING - VOTING RESULT
 :16S:ADDINFO
 
-SOURCE: NZX Notice of Meeting (announcement 476754) — see source page for original.
+SOURCE: NZX Notice of Meeting (announcement 476754) - see source page for original.

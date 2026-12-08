@@ -14,4 +14,4 @@
 :70E::ADTX//ION VIDEO LTD (ASX: IOV); TIME 5.00 PM (AEDT)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03145171) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03145171) - see source page for original.

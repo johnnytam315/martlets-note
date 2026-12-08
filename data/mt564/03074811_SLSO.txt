@@ -11,4 +11,4 @@
 :70E::ADTX//ASX OPTION EXPIRY SLSO; QUOTATION CEASED 20260416; EXPIRY 20260422; UNEXERCISED OPTIONS LAPSE; NUMBER -; UNDERLYING SLS
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03074811) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03074811) - see source page for original.

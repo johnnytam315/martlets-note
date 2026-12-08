@@ -14,4 +14,4 @@
 :70E::ADTX//RELEASE TO THE AUSTRALIAN SECURITIES EXCHANGE; TIME 10.00AM
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03140690) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03140690) - see source page for original.

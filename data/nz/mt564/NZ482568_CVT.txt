@@ -9,4 +9,4 @@
 :70E::ADTX//NZX ANNUAL MEETING; CHANGES TO BOARD OF DIRECTORS
 :16S:ADDINFO
 
-SOURCE: NZX Notice of Meeting (announcement 482568) — see source page for original.
+SOURCE: NZX Notice of Meeting (announcement 482568) - see source page for original.

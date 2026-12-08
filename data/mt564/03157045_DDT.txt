@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION DDT EVERY 30 INTO 1; EFF 2026-11-26; ROUND Fractions rounded up to the next whole number; ON ISSUE 1,219,454,037 TO 40,648,468
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03157045) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03157045) - see source page for original.

@@ -11,4 +11,4 @@
 :70E::ADTX//ASX OPTION EXPIRY RLGO; QUOTATION CEASED 20260921; EXPIRY 20260926; UNEXERCISED OPTIONS LAPSE; NUMBER -; UNDERLYING RLG
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03133200) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03133200) - see source page for original.

@@ -14,4 +14,4 @@
 :70E::ADTX//MARKET ANNOUNCEMENT; TIME 4.00PM
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03075255) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03075255) - see source page for original.

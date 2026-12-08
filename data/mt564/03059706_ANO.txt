@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.4 CASH RETURN OF CAPITAL ANO; PER SECURITY AUD 0,02000000; EFFECTIVE 20260213; SOURCE Excess cash not required by the Company.; ANNOUNCED 20260212
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03059706) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03059706) - see source page for original.

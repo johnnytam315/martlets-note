@@ -15,4 +15,4 @@
 :70E::ADTX//WESTPAC BANKING CORPORATION; TIME 10:00AM; PLACE VIRTUAL/ONLINE MEETING
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03161757) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03161757) - see source page for original.

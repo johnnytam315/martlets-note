@@ -15,4 +15,4 @@
 :70E::ADTX//THURSDAY, 1 OCTOBER 2026 ASX CODE: SRK; TIME 5:00PM; PLACE VIRTUAL/ONLINE MEETING
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03147302) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03147302) - see source page for original.

@@ -14,4 +14,4 @@
 :70E::ADTX//VULCAN STEEL LIMITED (ASX: VSL, NZX: VSL); TIME 11:00AM (NZT)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03129256) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03129256) - see source page for original.

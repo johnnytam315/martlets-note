@@ -11,4 +11,4 @@
 :70E::ADTX//ASX OPTION EXPIRY VMSO; QUOTATION CEASED 20260817; EXPIRY 20260821; UNEXERCISED OPTIONS LAPSE; NUMBER -; UNDERLYING VMS
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03118109) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03118109) - see source page for original.

@@ -14,4 +14,4 @@
 :70E::ADTX//ASX: RGL; TIME 5.00 PM (AWST)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03149047) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03149047) - see source page for original.

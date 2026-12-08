@@ -14,4 +14,4 @@
 :70E::ADTX//FASTER, MORE ACCURATE GOLD ANALYSIS
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03167600) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03167600) - see source page for original.

@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.4 CASH RETURN OF CAPITAL FAR; PER SECURITY AUD 0,35000000; EFFECTIVE 20260529; SOURCE Cash at bank.; ANNOUNCED 20260316
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03072271) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03072271) - see source page for original.

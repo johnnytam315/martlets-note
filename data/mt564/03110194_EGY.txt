@@ -14,4 +14,4 @@
 :70E::ADTX//PROXY FORM; TIME 10.00AM (AEST)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03110194) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03110194) - see source page for original.

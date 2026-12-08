@@ -14,4 +14,4 @@
 :70E::ADTX//TEMPLE & WEBSTER GROUP LTD; TIME 11.00AM
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03131421) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03131421) - see source page for original.

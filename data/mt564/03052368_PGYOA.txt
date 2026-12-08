@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION PGYOA EVERY 25 INTO 1; EFF 2026-02-24; ROUND Fractions rounded down to the nearest whole number or fractions disregarded; ON ISSUE 637,091,607 TO 25,483,664
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03052368) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03052368) - see source page for original.

@@ -10,4 +10,4 @@
 :70E::ADTX//ASX OPTION EXPIRY BURO; QUOTATION CEASED -; EXPIRY 20260531; UNEXERCISED OPTIONS LAPSE; NUMBER -; UNDERLYING BUR
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03099625) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03099625) - see source page for original.

@@ -11,7 +11,7 @@
 :22F::CAOP//SPLI
 :98A::MEET//20261126
 :16R:ADDINFO
-:70E::ADTX//PRL GLOBAL LIMITED • ASX:PRG; TIME 10:00AM (AWST)
+:70E::ADTX//PRL GLOBAL LIMITED - ASX:PRG; TIME 10:00AM (AWST)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03155961) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03155961) - see source page for original.

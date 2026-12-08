@@ -15,4 +15,4 @@
 :70E::ADTX//ASX ANNOUNCEMENT; TIME 10:00AM (AWST); PLACE LEVEL 1, 35-37 HAVELOCK
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03170344) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03170344) - see source page for original.

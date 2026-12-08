@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION SRNAK EVERY 25 INTO 1; EFF 2026-05-04; ROUND Appendix 3A.3 - Notification of security consolidation or split; ON ISSUE 188,785,323 TO 7,551,413
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03078493) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03078493) - see source page for original.

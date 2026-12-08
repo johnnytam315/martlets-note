@@ -14,4 +14,4 @@
 :70E::ADTX//ASX ANNOUNCEMENT 20 OCTOBER 2026; TIME 9:00AM (WST)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03154788) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03154788) - see source page for original.

@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION HYTAH EVERY 20 INTO 1; EFF 2026-11-04; ROUND Fractions rounded up to the next whole number
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03143145) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03143145) - see source page for original.

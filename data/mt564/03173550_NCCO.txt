@@ -10,4 +10,4 @@
 :70E::ADTX//ASX OPTION EXPIRY NCCO; QUOTATION CEASED -; EXPIRY 20261231; UNEXERCISED OPTIONS LAPSE; NUMBER -; UNDERLYING NCC
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03173550) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03173550) - see source page for original.

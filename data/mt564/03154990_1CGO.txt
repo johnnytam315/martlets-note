@@ -11,4 +11,4 @@
 :70E::ADTX//ASX OPTION EXPIRY 1CGO; QUOTATION CEASED 20261111; EXPIRY 20261117; UNEXERCISED OPTIONS LAPSE; NUMBER -; UNDERLYING 1CG
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03154990) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03154990) - see source page for original.

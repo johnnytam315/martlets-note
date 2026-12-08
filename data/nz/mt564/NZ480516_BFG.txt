@@ -9,4 +9,4 @@
 :70E::ADTX//NZX ANNUAL MEETING; BFG ANNUAL SHAREHOLDERS MEETING RESULTS 24 SEPTEMBER 2026
 :16S:ADDINFO
 
-SOURCE: NZX Notice of Meeting (announcement 480516) — see source page for original.
+SOURCE: NZX Notice of Meeting (announcement 480516) - see source page for original.

@@ -11,4 +11,4 @@
 :70E::ADTX//ASX OPTION EXPIRY MNBO; QUOTATION CEASED 20261214; EXPIRY 20261220; UNEXERCISED OPTIONS LAPSE; NUMBER 38,571,429; UNDERLYING MNB
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03168361) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03168361) - see source page for original.

@@ -11,7 +11,7 @@
 :22F::CAOP//SPLI
 :98A::MEET//20260827
 :16R:ADDINFO
-:70E::ADTX//AUGUST 26, 2026 – 5 PM (MONTRÉAL) | AUGUST 27, 2026 – 7 AM (SYDNEY)
+:70E::ADTX//AUGUST 26, 2026 - 5 PM (MONTREAL) | AUGUST 27, 2026 - 7 AM (SYDNEY)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03130197) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03130197) - see source page for original.

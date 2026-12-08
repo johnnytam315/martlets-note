@@ -11,4 +11,4 @@
 :70E::ADTX//ASX OPTION EXPIRY AVEOA; QUOTATION CEASED -; EXPIRY 20260504; UNEXERCISED OPTIONS LAPSE; NUMBER -; UNDERLYING AVE
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03087742) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03087742) - see source page for original.

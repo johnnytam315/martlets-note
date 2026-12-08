@@ -14,4 +14,4 @@
 :70E::ADTX//STAR COMBO PHARMA LTD
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03144795) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03144795) - see source page for original.

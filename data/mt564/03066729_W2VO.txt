@@ -11,4 +11,4 @@
 :70E::ADTX//ASX OPTION EXPIRY W2VO; QUOTATION CEASED 20260224; EXPIRY 20260228; UNEXERCISED OPTIONS LAPSE; NUMBER 16,313,045; UNDERLYING W2V
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03066729) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03066729) - see source page for original.

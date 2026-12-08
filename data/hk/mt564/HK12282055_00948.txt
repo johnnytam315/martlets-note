@@ -16,4 +16,4 @@
 :16S:ADDINFO
 -}{1:
 
-SOURCE: HKEXnews announcement 12282055 (Announcement; file /listedco/listconews/sehk/2026/0812/2026081201389.pdf) — see source page for original.
+SOURCE: HKEXnews announcement 12282055 (Announcement; file /listedco/listconews/sehk/2026/0812/2026081201389.pdf) - see source page for original.

@@ -11,4 +11,4 @@
 :70E::ADTX//ASX OPTION EXPIRY 88EO; QUOTATION CEASED 20261209; EXPIRY 20261215; UNEXERCISED OPTIONS LAPSE; NUMBER 21,555,519; UNDERLYING 88E
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03167451) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03167451) - see source page for original.

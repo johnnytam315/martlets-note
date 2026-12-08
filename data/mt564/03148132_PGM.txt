@@ -14,4 +14,4 @@
 :70E::ADTX//PLATINA RESOURCES LIMITED PHONE +61 7 5580 9094; TIME 5.00PM
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03148132) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03148132) - see source page for original.

@@ -11,4 +11,4 @@
 :70E::ADTX//ASX OPTION EXPIRY IVZOA; QUOTATION CEASED 20260602; EXPIRY 20260607; UNEXERCISED OPTIONS LAPSE; NUMBER -; UNDERLYING IVZ
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03092100) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03092100) - see source page for original.

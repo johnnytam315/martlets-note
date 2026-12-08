@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION ENVAA EVERY 25 INTO 1; EFF 2026-11-23; ROUND Fractions rounded down to the nearest whole number or fractions disregarded
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03161717) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03161717) - see source page for original.

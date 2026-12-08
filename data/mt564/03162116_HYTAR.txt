@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION HYTAR EVERY 20 INTO 1; EFF 2026-11-04; ROUND Fractions rounded up to the next whole number; ON ISSUE 3,683,241 TO 184,163
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03162116) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03162116) - see source page for original.

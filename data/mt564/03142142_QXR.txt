@@ -14,4 +14,4 @@
 :70E::ADTX//22 SEPTEMBER 2026; TIME 2.30PM (WST)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03142142) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03142142) - see source page for original.

@@ -15,4 +15,4 @@
 :16S:ADDINFO
 -}{1:
 
-SOURCE: HKEXnews announcement 12371776 (Announcement; file /listedco/listconews/gem/2026/1013/2026101301109.pdf) — see source page for original.
+SOURCE: HKEXnews announcement 12371776 (Announcement; file /listedco/listconews/gem/2026/1013/2026101301109.pdf) - see source page for original.

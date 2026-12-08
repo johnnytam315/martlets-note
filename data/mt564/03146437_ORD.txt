@@ -14,4 +14,4 @@
 :70E::ADTX//ORDELL MINERALS LIMITED (ASX: ORD); TIME 5.00PM (WST)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03146437) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03146437) - see source page for original.

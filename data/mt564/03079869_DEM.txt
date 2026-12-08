@@ -14,4 +14,4 @@
 :70E::ADTX//ASX RELEASE | DE.MEM LIMITED (ASX:DEM); TIME 5.00PM (AEST)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03079869) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03079869) - see source page for original.

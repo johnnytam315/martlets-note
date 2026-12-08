@@ -15,4 +15,4 @@
 :70E::ADTX//SUN SILVER LIMITED; TIME 10:00AM (AWST); AGENDA (1): 1: RESOLUTIONS
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03142946) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03142946) - see source page for original.

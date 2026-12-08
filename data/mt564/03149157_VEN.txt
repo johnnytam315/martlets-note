@@ -14,4 +14,4 @@
 :70E::ADTX//VINTAGE ENERGY LTD; TIME 5:00PM
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03149157) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03149157) - see source page for original.

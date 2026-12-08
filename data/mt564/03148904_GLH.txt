@@ -14,4 +14,4 @@
 :70E::ADTX//GLOBAL HEALTH LIMITED (ASX:GLH); TIME 2:00PM (AEDT)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03148904) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03148904) - see source page for original.

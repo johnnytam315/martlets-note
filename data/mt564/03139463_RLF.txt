@@ -14,4 +14,4 @@
 :70E::ADTX//KYNETON; TIME 5:00 PM (AEST)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03139463) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03139463) - see source page for original.

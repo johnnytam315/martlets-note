@@ -14,4 +14,4 @@
 :70E::ADTX//ORANGE MINERALS NL ASX: OMX; TIME 5:00PM (WST)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03147446) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03147446) - see source page for original.

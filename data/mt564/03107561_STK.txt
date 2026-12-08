@@ -12,4 +12,4 @@
 :70E::ADTX//ASX APPENDIX 3A.5 RETURN OF CAPITAL IN SPECIE STK; DISTRIBUTING GML N/A; EFFECTIVE 20250819; ; FRACTIONS Fractions rounded down to the nearest whole number or fractions disregarded
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03107561) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03107561) - see source page for original.

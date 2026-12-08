@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.4 CASH RETURN OF CAPITAL LVE; PER SECURITY AUD 0,03000000; EFFECTIVE 20261211; SOURCE From internal cash reserves.; ANNOUNCED 20260902
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03134887) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03134887) - see source page for original.

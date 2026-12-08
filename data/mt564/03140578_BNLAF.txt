@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION BNLAF EVERY 50 INTO 1; EFF 2026-10-21; ROUND Fractions rounded up to the next whole number; ON ISSUE 9,000,000 TO 180,000
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03140578) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03140578) - see source page for original.

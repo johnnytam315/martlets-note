@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION PKOAAC EVERY 15 INTO 1; EFF 2026-12-11; ROUND Fractions rounded up to the next whole number; ON ISSUE 478,416,444 TO 31,894,430
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03159467) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03159467) - see source page for original.

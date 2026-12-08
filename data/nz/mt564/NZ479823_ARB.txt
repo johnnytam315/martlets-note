@@ -6,7 +6,7 @@
 :22F::CAOP//PROX
 :98A::MEET//20260915
 :16R:ADDINFO
-:70E::ADTX//NZX MEETING; RESULTS OF ARBORGEN HOLDINGS LIMITED’S ASM
+:70E::ADTX//NZX MEETING; RESULTS OF ARBORGEN HOLDINGS LIMITED'S ASM
 :16S:ADDINFO
 
-SOURCE: NZX Notice of Meeting (announcement 479823) — see source page for original.
+SOURCE: NZX Notice of Meeting (announcement 479823) - see source page for original.

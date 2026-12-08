@@ -9,4 +9,4 @@
 :70E::ADTX//NZX ANNUAL MEETING; GENERAL CAPITAL ASM 2026 PRESENTATIONS
 :16S:ADDINFO
 
-SOURCE: NZX Notice of Meeting (announcement 478252) — see source page for original.
+SOURCE: NZX Notice of Meeting (announcement 478252) - see source page for original.

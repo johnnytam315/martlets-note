@@ -15,4 +15,4 @@
 :70E::ADTX//BUBALUS RESOURCES LIMITED; TIME 2.00PM; PLACE VIRTUAL/ONLINE MEETING
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03156420) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03156420) - see source page for original.

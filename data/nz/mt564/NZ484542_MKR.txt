@@ -9,4 +9,4 @@
 :70E::ADTX//NZX ANNUAL MEETING; RESULTS OF 2026 ANNUAL GENERAL MEETING
 :16S:ADDINFO
 
-SOURCE: NZX Notice of Meeting (announcement 484542) — see source page for original.
+SOURCE: NZX Notice of Meeting (announcement 484542) - see source page for original.

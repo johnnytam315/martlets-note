@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION DUB EVERY 50 INTO 1; EFF 2026-12-07; ROUND Appendix 3A.3 - Notification of security consolidation or split; ON ISSUE 2,712,184,042 TO 54,243,681
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03150290) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03150290) - see source page for original.

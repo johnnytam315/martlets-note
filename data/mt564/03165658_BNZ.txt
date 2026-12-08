@@ -14,4 +14,4 @@
 :70E::ADTX//13 NOVEMBER 2026; TIME 10:00AM; AGENDA (1): 5: DECISIONS REQUIRING BOARD APPROVAL 8
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03165658) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03165658) - see source page for original.

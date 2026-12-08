@@ -12,7 +12,7 @@
 :98A::MEET//20260522
 :16R:ADDINFO
 :70E::ADTX//NOTICE OF ANNUAL GENERAL MEETING; TIME 09.00 AM
-(AEST); AGENDA (1): 3: ELECTION OF ONE DIRECTOR –
+(AEST); AGENDA (1): 3: ELECTION OF ONE DIRECTOR -
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03085093) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03085093) - see source page for original.

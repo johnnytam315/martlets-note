@@ -14,4 +14,4 @@
 :70E::ADTX//2026 ANNUAL MEETING OF STOCKHOLDERS; TIME 9:00 AM
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03094224) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03094224) - see source page for original.

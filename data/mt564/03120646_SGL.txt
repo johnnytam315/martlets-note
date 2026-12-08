@@ -14,4 +14,4 @@
 :70E::ADTX//ASX ANNOUNCEMENT; TIME 10.00AM (AEST); AGENDA (2): 1: REMUNERATION REPORT; 2: RE-ELECTION OF IAN GLASSON
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03120646) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03120646) - see source page for original.

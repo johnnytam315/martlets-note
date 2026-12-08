@@ -14,4 +14,4 @@
 :70E::ADTX//FORRESTANIA RESOURCES LTD PHONE +61 8 6383 7840; TIME 10.00AM (WST)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03143935) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03143935) - see source page for original.

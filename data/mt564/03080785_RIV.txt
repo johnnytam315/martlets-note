@@ -14,4 +14,4 @@
 :70E::ADTX//ASX; TIME 10:00AM (ACST); AGENDA (1): 4: SEEKS SHAREHOLDER APPROVAL UNDER ASX LISTING RULE 7.2 (EXCEPTION 13(B)) TO ENABLE THE
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03080785) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03080785) - see source page for original.

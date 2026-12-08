@@ -9,4 +9,4 @@
 :70E::ADTX//NZX ANNUAL MEETING; TURNERS 2026 ANNUAL MEETING
 :16S:ADDINFO
 
-SOURCE: NZX Notice of Meeting (announcement 478137) — see source page for original.
+SOURCE: NZX Notice of Meeting (announcement 478137) - see source page for original.

@@ -11,4 +11,4 @@
 :70E::ADTX//ASX OPTION EXPIRY TG1O; QUOTATION CEASED 20260130; EXPIRY 20260205; UNEXERCISED OPTIONS LAPSE; NUMBER 12,741,072; UNDERLYING TG1
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03048663) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03048663) - see source page for original.

@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION 1TTAM EVERY 30 INTO 1; EFF 2026-11-20; ROUND Fractions over 0.5 rounded up; ON ISSUE 10,000,000 TO 333,333
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03154995) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03154995) - see source page for original.

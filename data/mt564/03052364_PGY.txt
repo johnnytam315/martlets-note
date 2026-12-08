@@ -15,4 +15,4 @@
 :70E::ADTX//PILOT ENERGY LIMITED; TIME 10:00AM (AWST); PLACE THE OFFICES OF RSM AUSTRALIA, LEVEL 32 EXCHANGE TOWER, 2 THE
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03052364) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03052364) - see source page for original.

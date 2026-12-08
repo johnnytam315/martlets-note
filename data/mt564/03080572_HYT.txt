@@ -14,4 +14,4 @@
 :70E::ADTX//HYTERRA LIMITED PHONE +61 8 6478 7730; TIME 1:00PM (AWST)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03080572) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03080572) - see source page for original.

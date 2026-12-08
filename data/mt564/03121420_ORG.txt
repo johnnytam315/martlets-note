@@ -14,4 +14,4 @@
 :70E::ADTX//TO COMPANY ANNOUNCEMENTS OFFICE FACSIMILE 1300 135 638; TIME 10:00AM
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03121420) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03121420) - see source page for original.

@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION FBRAQ EVERY 50 INTO 1; EFF 2026-07-15; ROUND Fractions rounded down to the nearest whole number or fractions disregarded; ON ISSUE 450,000,000 TO 9,000,000
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03104170) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03104170) - see source page for original.

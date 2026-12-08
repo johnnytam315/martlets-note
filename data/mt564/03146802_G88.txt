@@ -14,4 +14,4 @@
 :70E::ADTX//ANNUAL GENERAL MEETING
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03146802) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03146802) - see source page for original.

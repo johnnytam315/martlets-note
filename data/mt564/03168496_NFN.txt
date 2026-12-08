@@ -11,7 +11,7 @@
 :22F::CAOP//SPLI
 :98A::MEET//20270203
 :16R:ADDINFO
-:70E::ADTX//© 2026 NUFARM LIMITED; TIME 11.00AM
+:70E::ADTX//(C) 2026 NUFARM LIMITED; TIME 11.00AM
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03168496) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03168496) - see source page for original.

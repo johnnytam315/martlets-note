@@ -9,4 +9,4 @@
 :70E::ADTX//ASX OPTION EXPIRY WSR; QUOTATION CEASED -; EXPIRY -; UNEXERCISED OPTIONS LAPSE; NUMBER -; UNDERLYING KRR
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03075354) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03075354) - see source page for original.

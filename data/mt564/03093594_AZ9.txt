@@ -12,7 +12,7 @@
 :98A::MEET//20260529
 :98C::RDTE//20260525
 :16R:ADDINFO
-:70E::ADTX//“DISCOVERING AND DEVELOPING; TIME 5:00PM
+:70E::ADTX//"DISCOVERING AND DEVELOPING; TIME 5:00PM
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03093594) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03093594) - see source page for original.

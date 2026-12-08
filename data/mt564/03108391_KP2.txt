@@ -15,4 +15,4 @@
 :70E::ADTX//KORE POTASH PLC; PLACE 107 CHEAPSIDE, SECOND FLOOR, LONDON EC2V 6DN
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03108391) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03108391) - see source page for original.

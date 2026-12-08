@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION GCMAH EVERY 15 INTO 1; EFF 2026-07-07; ROUND Fractions of 0.5 or more rounded up; ON ISSUE 16,562,500 TO 1,104,167
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03101590) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03101590) - see source page for original.

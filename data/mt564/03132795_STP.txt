@@ -14,4 +14,4 @@
 :70E::ADTX//MARKE T RELEASE (ASX: STP)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03132795) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03132795) - see source page for original.

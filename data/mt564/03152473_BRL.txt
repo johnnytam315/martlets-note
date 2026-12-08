@@ -14,4 +14,4 @@
 :70E::ADTX//LEVEL 12, 1 WILLESTON STREET, WELLINGTON 6011, NEW ZEALAND
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03152473) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03152473) - see source page for original.

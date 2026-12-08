@@ -11,4 +11,4 @@
 :70E::ADTX//ASX OPTION EXPIRY NHEOA; QUOTATION CEASED -; EXPIRY 20260130; UNEXERCISED OPTIONS LAPSE; NUMBER 117,429,319; UNDERLYING NHE
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03058402) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03058402) - see source page for original.

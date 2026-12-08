@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION PDIAB EVERY 5 INTO 1; EFF 2026-08-24; ROUND Fractions rounded down to the nearest whole number or fractions disregarded; ON ISSUE 98,275,000 TO 19,655,000
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03116596) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03116596) - see source page for original.

@@ -9,4 +9,4 @@
 :70E::ADTX//NZX ANNUAL MEETING; DATE OF 2026 AGM AND CLOSING DATE FOR DIRECTOR NOMINATIONS
 :16S:ADDINFO
 
-SOURCE: NZX Notice of Meeting (announcement 481103) — see source page for original.
+SOURCE: NZX Notice of Meeting (announcement 481103) - see source page for original.

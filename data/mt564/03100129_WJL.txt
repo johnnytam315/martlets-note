@@ -14,4 +14,4 @@
 :70E::ADTX//NOTIFICATION OF CLOSING DATE FOR RECEIPT OF DIRECTOR NOMINATIONS.; TIME 5:00PM (AEST)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03100129) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03100129) - see source page for original.

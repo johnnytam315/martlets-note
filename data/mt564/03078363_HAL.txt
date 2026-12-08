@@ -14,4 +14,4 @@
 :70E::ADTX//HALO TECHNOLOGIES HOLDINGS LIMITED; TIME 11:00 AM (AEST)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03078363) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03078363) - see source page for original.

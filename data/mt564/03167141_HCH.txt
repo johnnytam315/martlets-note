@@ -15,4 +15,4 @@
 :70E::ADTX//HOT CHILI LIMITED; TIME 9:30AM (AWST); PLACE FIRST FLOOR 768 CANNING HIGHWAY APPLECROSS, WESTERN AUSTRALIA 6153 9:30AM (AWST)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03167141) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03167141) - see source page for original.

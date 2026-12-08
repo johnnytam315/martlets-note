@@ -15,4 +15,4 @@
 :70E::ADTX//ARGENT MINERALS LIMITED E: INFO@ARGENTMINERALS.COM.AU; TIME 9:00AM (AWST); PLACE VIRTUAL/ONLINE MEETING
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03157334) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03157334) - see source page for original.

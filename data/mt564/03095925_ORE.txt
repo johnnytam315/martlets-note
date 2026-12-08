@@ -15,4 +15,4 @@
 :70E::ADTX//OREZONE GOLD CORPORATION; TIME 2:00 P.M.; PLACE VIRTUAL/ONLINE MEETING
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03095925) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03095925) - see source page for original.

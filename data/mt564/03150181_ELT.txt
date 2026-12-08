@@ -14,4 +14,4 @@
 :70E::ADTX//ELEMENTOS LIMITED LEVEL 7, 167 EAGLE ST; TIME 10:30AM
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03150181) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03150181) - see source page for original.

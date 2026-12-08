@@ -14,4 +14,4 @@
 :70E::ADTX//17 SEPTEMBER 2026 ASX RELEASE; TIME 5:00 P.M. (AEST)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03140652) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03140652) - see source page for original.

@@ -11,4 +11,4 @@
 :70E::ADTX//ASX OPTION EXPIRY RIVOA; QUOTATION CEASED 20260504; EXPIRY 20260510; UNEXERCISED OPTIONS LAPSE; NUMBER -; UNDERLYING RIV
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03081835) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03081835) - see source page for original.

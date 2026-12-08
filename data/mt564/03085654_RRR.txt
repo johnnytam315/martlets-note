@@ -14,4 +14,4 @@
 :70E::ADTX//REVOLVER RESOURCES HOLDINGS LTD PHONE 07 3016 5000
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03085654) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03085654) - see source page for original.

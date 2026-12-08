@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION AMSAJ EVERY 20 INTO 1; EFF 2026-11-23; ROUND Fractions rounded up to the next whole number; ON ISSUE 127,750,000 TO 6,387,500
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03174407) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03174407) - see source page for original.

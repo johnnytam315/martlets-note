@@ -9,4 +9,4 @@
 :70E::ADTX//NZX ANNUAL MEETING; CHANGE OF DATE - RAD ANNUAL MEETING AND INVESTOR SESSION
 :16S:ADDINFO
 
-SOURCE: NZX Notice of Meeting (announcement 476609) — see source page for original.
+SOURCE: NZX Notice of Meeting (announcement 476609) - see source page for original.

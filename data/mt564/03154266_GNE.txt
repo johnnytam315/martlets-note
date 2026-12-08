@@ -14,4 +14,4 @@
 :70E::ADTX//MARKET RELEASE; TIME 10.30 AM; AGENDA (1): 04: RESOLUTION
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03154266) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03154266) - see source page for original.

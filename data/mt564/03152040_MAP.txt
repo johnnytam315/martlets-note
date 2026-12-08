@@ -15,4 +15,4 @@
 :70E::ADTX//ASX ANNOUNCEMENT; TIME 11:30 AM; PLACE THOMSONS, LEVEL 28, 1 EAGLE STREET, BRISBANE, QUEENSLAND
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03152040) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03152040) - see source page for original.

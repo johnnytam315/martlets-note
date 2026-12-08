@@ -10,10 +10,10 @@
 :22F::CAOP//PROX
 :22F::CAOP//SPLI
 :98A::MEET//20260529
-:94G::MEET//31–33 Cliff Street, Fremantle WA 61
+:94G::MEET//31-33 Cliff Street, Fremantle WA 61
 :16R:ADDINFO
 :70E::ADTX//ASX ANNOUNCEMENT; TIME 10:00AM
-(WST); PLACE 31–33 CLIFF STREET, FREMANTLE WA 6160
+(WST); PLACE 31-33 CLIFF STREET, FREMANTLE WA 6160
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03080540) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03080540) - see source page for original.

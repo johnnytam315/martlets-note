@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.4 CASH RETURN OF CAPITAL BCC; PER SECURITY AUD 0,14000000; EFFECTIVE 20260429; SOURCE The funds received out of the settlement of the Zoleo Inc. divestment has enabled Beam to undertake a capital return.; ANNOUNCED 20260428
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03086995) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03086995) - see source page for original.

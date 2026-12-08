@@ -14,4 +14,4 @@
 :70E::ADTX//GOLDEN GLOBE RESOURCES; TIME 11:00 AM (AEDT)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03134959) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03134959) - see source page for original.

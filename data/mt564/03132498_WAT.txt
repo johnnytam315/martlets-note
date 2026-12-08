@@ -14,4 +14,4 @@
 :70E::ADTX//WATERCO LTD A.B.N. 62 002 070 733; TIME 5.00PM
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03132498) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03132498) - see source page for original.

@@ -16,4 +16,4 @@
 :70E::ADTX//ASX ANNOUNCEMENT; TIME 9:30AM (AWST); PLACE LEVEL 6, BROOKFIELD PLACE TOWER 2, 123 ST GEORGES TERRACE, PERTH, WESTERN AUSTRALIA
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03148476) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03148476) - see source page for original.

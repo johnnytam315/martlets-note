@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.4 CASH RETURN OF CAPITAL EZL; PER SECURITY AUD 0,15000000; EFFECTIVE 20261202; SOURCE Appendix 3A.4 - Notification of cash return of capital; ANNOUNCED 20261201
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03173231) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03173231) - see source page for original.

@@ -14,4 +14,4 @@
 :70E::ADTX//12 AUGUST 2026; TIME 3:00PM (WST); AGENDA (1): 4: APPROVAL FOR THE ISSUE OF LEAD MANAGER OPTIONS
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03124416) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03124416) - see source page for original.

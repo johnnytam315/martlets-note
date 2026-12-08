@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION STM EVERY 30 INTO 1; EFF 2026-02-23; ROUND Fractions rounded up to the next whole number; ON ISSUE 6,790,477,298 TO 226,349,243
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03051950) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03051950) - see source page for original.

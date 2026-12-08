@@ -14,4 +14,4 @@
 :70E::ADTX//ASX CODE 16 NOVEMBER 2026; TIME 11:00AM
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03166207) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03166207) - see source page for original.

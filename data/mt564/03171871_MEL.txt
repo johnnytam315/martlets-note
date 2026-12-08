@@ -12,7 +12,7 @@
 :98A::MEET//20260615
 :98C::RDTE//20261113
 :16R:ADDINFO
-:70E::ADTX//ASX: MEL · AGM · 27 NOVEMBER 2026
+:70E::ADTX//ASX: MEL . AGM . 27 NOVEMBER 2026
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03171871) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03171871) - see source page for original.

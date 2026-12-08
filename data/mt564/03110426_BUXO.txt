@@ -11,4 +11,4 @@
 :70E::ADTX//ASX OPTION EXPIRY BUXO; QUOTATION CEASED 20260727; EXPIRY 20260731; UNEXERCISED OPTIONS LAPSE; NUMBER 19,372,056; UNDERLYING BUX
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03110426) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03110426) - see source page for original.

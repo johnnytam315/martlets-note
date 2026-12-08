@@ -14,4 +14,4 @@
 :70E::ADTX//ASX ANNOUNCEMENT PERTH WA 6000; TIME 5:00PM (AWST)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03147925) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03147925) - see source page for original.

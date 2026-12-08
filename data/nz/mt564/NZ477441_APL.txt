@@ -9,4 +9,4 @@
 :70E::ADTX//NZX ANNUAL MEETING; RESULTS OF ASSET PLUS LIMITED ANNUAL SHAREHOLDER MEETING
 :16S:ADDINFO
 
-SOURCE: NZX Notice of Meeting (announcement 477441) — see source page for original.
+SOURCE: NZX Notice of Meeting (announcement 477441) - see source page for original.

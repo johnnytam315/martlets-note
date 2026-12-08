@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION HLXOA EVERY 35 INTO 1; EFF 2026-05-28; ROUND Fractions rounded up to the next whole number; ON ISSUE 1,070,312,046 TO 30,580,344
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03085335) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03085335) - see source page for original.

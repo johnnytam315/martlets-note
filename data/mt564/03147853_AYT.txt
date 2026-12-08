@@ -14,4 +14,4 @@
 :70E::ADTX//NOTICE UNDER ASX LISTING RULE 3.13.1
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03147853) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03147853) - see source page for original.

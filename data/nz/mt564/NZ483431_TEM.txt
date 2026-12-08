@@ -9,4 +9,4 @@
 :70E::ADTX//NZX MEETING; PUBLICATION OF CIRCULAR AND NOTICE OF GM
 :16S:ADDINFO
 
-SOURCE: NZX Notice of Meeting (announcement 483431) — see source page for original.
+SOURCE: NZX Notice of Meeting (announcement 483431) - see source page for original.

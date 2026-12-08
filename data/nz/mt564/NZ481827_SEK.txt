@@ -9,4 +9,4 @@
 :70E::ADTX//NZX SPECIAL MEETING; SEEKA PROVIDES THE RESULTS OF SPECIAL MEETING
 :16S:ADDINFO
 
-SOURCE: NZX Notice of Meeting (announcement 481827) — see source page for original.
+SOURCE: NZX Notice of Meeting (announcement 481827) - see source page for original.

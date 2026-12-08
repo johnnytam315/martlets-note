@@ -14,4 +14,4 @@
 :70E::ADTX//JAMES HARDIE INDUSTRIES PLC; TIME 10:00PM
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03127887) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03127887) - see source page for original.

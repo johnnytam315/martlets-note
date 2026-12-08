@@ -15,4 +15,4 @@
 :70E::ADTX//EDU HOLDINGS LIMITED; TIME 10:00AM (AEDT); AGENDA (2): 1: ON-MARKET BUYBACK; 2: ON-MARKET BUYBACK
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03156021) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03156021) - see source page for original.

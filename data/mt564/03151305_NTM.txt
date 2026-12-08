@@ -15,4 +15,4 @@
 :70E::ADTX//ASX ANNOUNCEMENT; TIME 2:00PM; PLACE ITS REGISTERED OFFICE AT GROUND FLOOR, 589 HAY STREET, JOLIMONT WA,
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03151305) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03151305) - see source page for original.

@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION VHLAAJ EVERY 50 INTO 1; EFF 2026-12-02; ROUND Fractions rounded up to the next whole number; ON ISSUE 3 TO 3
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03159365) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03159365) - see source page for original.

@@ -15,4 +15,4 @@
 :70E::ADTX//ACN 083 274 024; TIME 10:00 AM; AGENDA (1): 1: APPROVAL TO CONSOLIDATE SHARE CAPITAL
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03078025) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03078025) - see source page for original.

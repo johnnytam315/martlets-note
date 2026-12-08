@@ -15,4 +15,4 @@
 :70E::ADTX//AUSTRALIAN UNITED INVESTMENT COMPANY LIMITED; TIME 11.00AM (AEDT); AGENDA (2): 3: ELECTION OF DIRECTOR -; 4: RE-ELECTION OF DIRECTOR -
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03138539) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03138539) - see source page for original.

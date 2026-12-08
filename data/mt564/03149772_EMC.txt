@@ -14,4 +14,4 @@
 :70E::ADTX//ASX: EMC; TIME 3.00PM
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03149772) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03149772) - see source page for original.

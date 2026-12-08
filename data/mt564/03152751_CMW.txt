@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION CMW EVERY 5 INTO 1; EFF 2026-11-17; ROUND Fractions rounded up to the next whole number
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03152751) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03152751) - see source page for original.

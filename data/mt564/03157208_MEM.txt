@@ -12,4 +12,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION MEM EVERY 10 INTO 1; EFF 2026-11-25; ROUND Fractions rounded up to the next whole number; ON ISSUE 3,095,233,743 TO 309,523,374
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03157208) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03157208) - see source page for original.

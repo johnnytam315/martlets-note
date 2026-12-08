@@ -11,4 +11,4 @@
 :70E::ADTX//ASX OPTION EXPIRY GMLO; QUOTATION CEASED 20261209; EXPIRY 20261215; UNEXERCISED OPTIONS LAPSE; NUMBER -; UNDERLYING GML
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03165381) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03165381) - see source page for original.

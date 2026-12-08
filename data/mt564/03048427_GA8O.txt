@@ -12,4 +12,4 @@
 :70E::ADTX//ASX OPTION EXPIRY GA8O; QUOTATION CEASED 20260123; EXPIRY 20260201; UNEXERCISED OPTIONS LAPSE; NUMBER 60,094,971; UNDERLYING GA8
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03048427) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03048427) - see source page for original.

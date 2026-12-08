@@ -13,4 +13,4 @@
 :70E::ADTX//ASX APPENDIX 3A.3 CONSOLIDATION EDOO EVERY 30 INTO 1; EFF 2026-11-25; ROUND Fractions rounded up to the next whole number; ON ISSUE 2,720,357,182 TO 90,678,573
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03170037) — see source page for original.
+SOURCE: ASX Appendix 3A.3 (consolidation or split) (announcement 03170037) - see source page for original.

@@ -16,4 +16,4 @@
 :70E::ADTX//R E S O U R C E S; TIME 11.00AM; PLACE 52 ORD STREET, WEST PERTH WA 6005; AGENDA (2): 1: CONSOLIDATION OF CAPITAL; 3: CONSOLIDATION OF CAPITAL
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03101896) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03101896) - see source page for original.

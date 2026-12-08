@@ -10,4 +10,4 @@
 :70E::ADTX//ASX OPTION EXPIRY RHYO; QUOTATION CEASED -; EXPIRY -; UNEXERCISED OPTIONS LAPSE; NUMBER 3,000,000; UNDERLYING RHY
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03064534) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03064534) - see source page for original.

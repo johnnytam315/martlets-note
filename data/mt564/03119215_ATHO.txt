@@ -11,4 +11,4 @@
 :70E::ADTX//ASX OPTION EXPIRY ATHO; QUOTATION CEASED 20260825; EXPIRY 20260831; UNEXERCISED OPTIONS LAPSE; NUMBER 18,443,495; UNDERLYING ATH
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03119215) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03119215) - see source page for original.

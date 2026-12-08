@@ -15,4 +15,4 @@
 :70E::ADTX//ADAIRS LIMITED | ASX: ADH; TIME 11.15AM; PLACE THE HYATT CENTRIC MELBOURNE, 25 DOWNIE STREET, MELBOURNE
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03134246) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03134246) - see source page for original.

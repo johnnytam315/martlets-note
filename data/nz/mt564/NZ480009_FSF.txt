@@ -9,4 +9,4 @@
 :70E::ADTX//NZX ANNUAL MEETING; FSF ANNUAL MEETING AND FUND MANAGER DIRECTOR NOMINATIONS
 :16S:ADDINFO
 
-SOURCE: NZX Notice of Meeting (announcement 480009) — see source page for original.
+SOURCE: NZX Notice of Meeting (announcement 480009) - see source page for original.

@@ -15,4 +15,4 @@
 :70E::ADTX//YANCOAL AUSTRALIA LTD; TIME 7.00PM
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03085796) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03085796) - see source page for original.

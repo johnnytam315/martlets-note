@@ -14,4 +14,4 @@
 :70E::ADTX//ASX / MEDIA ANNOUNCEMENT (ASX: JNO) 1 OCTOBER 2026; TIME 4:00PM (AWST)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03147249) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03147249) - see source page for original.

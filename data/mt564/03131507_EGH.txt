@@ -14,4 +14,4 @@
 :70E::ADTX//EUREKA GROUP HOLDINGS LIMITED | ABN 15 097 241 159; TIME 10:00 AM (AEST)
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03131507) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03131507) - see source page for original.

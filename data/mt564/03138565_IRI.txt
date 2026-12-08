@@ -14,4 +14,4 @@
 :70E::ADTX//INTEGRATED RESEARCH LTD > ABN 76 003 588 449; TIME 10.00AM
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03138565) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03138565) - see source page for original.

@@ -14,4 +14,4 @@
 :70E::ADTX//FLIGHT CENTRE TRAVEL GROUP LIMITED ACN 003 377 188; TIME 9.00AM; AGENDA (1): 1: APPROVAL TO DISPOSE OF SHARES HELD BY THE COMPANY IN PEDAL GROUP
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03080086) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03080086) - see source page for original.

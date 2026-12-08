@@ -9,4 +9,4 @@
 :70E::ADTX//NZX ANNUAL MEETING; NOTICE OF ANNUAL MEETING
 :16S:ADDINFO
 
-SOURCE: NZX Notice of Meeting (announcement 478057) — see source page for original.
+SOURCE: NZX Notice of Meeting (announcement 478057) - see source page for original.

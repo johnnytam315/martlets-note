@@ -15,4 +15,4 @@
 :70E::ADTX//ASX ANNOUNCEMENT 30 SEPTEMBER 2026; TIME 5:00 PM; PLACE VIRTUAL/ONLINE MEETING
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03145790) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03145790) - see source page for original.

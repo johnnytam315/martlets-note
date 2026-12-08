@@ -13,7 +13,7 @@
 :98C::RDTE//20260415
 :94G::MEET//Virtual/online meeting
 :16R:ADDINFO
-:70E::ADTX//6 MARCH 2026; TIME 9:30AM; PLACE VIRTUAL/ONLINE MEETING; AGENDA (2): 1: RESOLUTION 1(A) AND 1(B) – RATIFICATION OF PLACEMENT SHARES ............................................................; 3: RESOLUTION 1(A) AND 1(B) – RATIFICATION OF PLACEMENT SHARES ............................................................
+:70E::ADTX//6 MARCH 2026; TIME 9:30AM; PLACE VIRTUAL/ONLINE MEETING; AGENDA (2): 1: RESOLUTION 1(A) AND 1(B) - RATIFICATION OF PLACEMENT SHARES ............................................................; 3: RESOLUTION 1(A) AND 1(B) - RATIFICATION OF PLACEMENT SHARES ............................................................
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03069498) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03069498) - see source page for original.

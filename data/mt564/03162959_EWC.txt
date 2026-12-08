@@ -15,4 +15,4 @@
 :70E::ADTX//ENERGY WORLD CORPORATION LTD.; TIME 10.30 A.M. (AEDT); PLACE THE OFFICES OF RSM
 :16S:ADDINFO
 
-SOURCE: ASX Appendix 3A.1 (announcement 03162959) — see source page for original.
+SOURCE: ASX Appendix 3A.1 (announcement 03162959) - see source page for original.
