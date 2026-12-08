@@ -143,7 +143,7 @@ fetch('data/status.json?ts='+Date.now()).then(r=>r.json()).then(s=>{
       `<span style="color:${on?'#1e8e3e':'#d93025'}">●</span> ${L[k]}: ${on?'Online':'Service down'}</span>`;};
   document.getElementById('status').innerHTML=
     `<div class="dim" style="margin-bottom:6px">Data service status</div>`+
-    ['au','nz','hk','vn'].map(pill).join('')+
+    Object.keys(L).map(pill).join('')+
     `<div class="dim" style="font-size:10.5px;margin-top:6px">Last checked ${String(s.generated_at||'').slice(0,16).replace('T',' ')}</div>`;
 }).catch(()=>{document.getElementById('status').remove();});
 </script>
