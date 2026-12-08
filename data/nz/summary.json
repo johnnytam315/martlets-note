@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-07T13:14:28",
+ "generated_at": "2026-12-08T08:47:39",
  "market": "NZX",
- "total_events": 507,
+ "total_events": 509,
  "securities": 323,
  "first_ann": "2026-06-01",
  "last_ann": "2026-12-07",
- "link_rows": 1147,
+ "link_rows": 1152,
  "link_days": null,
  "families": [
   {
@@ -17,7 +17,7 @@
   },
   {
    "name": "Repurchase / redemption",
-   "events": 70,
+   "events": 72,
    "first": "2026-06-07",
    "last": "2026-12-07",
    "code": "DECR"

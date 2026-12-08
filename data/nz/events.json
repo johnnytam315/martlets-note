@@ -1,8 +1,51 @@
 {
- "generated_at": "2026-12-07T13:14:28",
+ "generated_at": "2026-12-08T08:47:39",
  "market": "NZX",
  "note": "Academic experiment. Verify against the exchange original — used at your own risk. NZ showcase: Jun-Dec 2026 (coverage incomplete: six issuers' announcement lists are blocked by the exchange for automated fetching; their events may be missing). ISIN and company name for any NZX security are published by the exchange on its individual security page, e.g. https://www.nzx.com/companies/SML.",
  "events": [
+  {
+   "ann_id": 485132,
+   "ticker": "GNZ",
+   "isin": "NZCPTE0001S9",
+   "security_desc": null,
+   "entity_name": "Goodman New Zealand Limited and Goodman Property Services (NZ)",
+   "caev_code": "DECR",
+   "display_name": "Repurchase / redemption",
+   "event_kind": "decr",
+   "estimated": 0,
+   "amount_per_security": null,
+   "currency": null,
+   "franked_pct": null,
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": null,
+   "record_date": null,
+   "pay_date": null,
+   "announced_date": "20261207",
+   "status": "parsed",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.nzx.com/announcements/485132",
+   "asx_name": "Goodman NZ Ltd & Goodman Property Services Ltd (NS)",
+   "security_name": "Goodman NZ Ltd & Goodman Property Services Ltd (NS) Stapled Security",
+   "declared_type": null,
+   "declared_period": null,
+   "divi_freq": null,
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "and specific authority for On-market buyback announced on 27 July 2026. issue/acquisition/redemption/ (the reason for change must be identified here)",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ485132_GNZ.txt"
+  },
   {
    "ann_id": 485119,
    "ticker": "LGF060",
@@ -45,6 +88,49 @@
    "wht_pct": null,
    "event_group": "Repurchase / redemption",
    "mtfile": "NZ485119_LGF060.txt"
+  },
+  {
+   "ann_id": 485131,
+   "ticker": "PCT",
+   "isin": "NZAPTE0001S3",
+   "security_desc": null,
+   "entity_name": "Precinct Properties Group",
+   "caev_code": "DECR",
+   "display_name": "Repurchase / redemption",
+   "event_kind": "decr",
+   "estimated": 0,
+   "amount_per_security": null,
+   "currency": null,
+   "franked_pct": null,
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": null,
+   "record_date": null,
+   "pay_date": null,
+   "announced_date": "20261207",
+   "status": "parsed",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.nzx.com/announcements/485131",
+   "asx_name": "Precinct Properties NZ & Precinct Properties Investments Ltd",
+   "security_name": "PCT 09/05/2028 5.25% Precinct Properties New Zealand Limited Bonds",
+   "declared_type": null,
+   "declared_period": null,
+   "divi_freq": null,
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": null,
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ485131_PCT.txt"
   },
   {
    "ann_id": 485050,
@@ -24070,12 +24156,52 @@
  ],
  "announcements": [
   {
+   "ann_id": 485194,
+   "ann_date": "20261208",
+   "ticker": "MPG",
+   "title": "Receipt of Takeover Offer",
+   "kind": "OFFER",
+   "source_page": "https://www.nzx.com/announcements/485194"
+  },
+  {
    "ann_id": 485119,
    "ann_date": "20261207",
    "ticker": "LGF",
    "title": "LGFA Capital Change Notice - Repurchase Tender 65",
    "kind": "SECISSUE",
    "source_page": "https://www.nzx.com/announcements/485119"
+  },
+  {
+   "ann_id": 485129,
+   "ann_date": "20261207",
+   "ticker": "TEM",
+   "title": "Dividend Declaration",
+   "kind": "CORPACT",
+   "source_page": "https://www.nzx.com/announcements/485129"
+  },
+  {
+   "ann_id": 485131,
+   "ann_date": "20261207",
+   "ticker": "PCT",
+   "title": "Capital Change Notice - Stapled Shares Buyback",
+   "kind": "SECISSUE",
+   "source_page": "https://www.nzx.com/announcements/485131"
+  },
+  {
+   "ann_id": 485132,
+   "ann_date": "20261207",
+   "ticker": "GNZ",
+   "title": "Capital Change Notice - Stapled Shares buyback",
+   "kind": "SECISSUE",
+   "source_page": "https://www.nzx.com/announcements/485132"
+  },
+  {
+   "ann_id": 485136,
+   "ann_date": "20261207",
+   "ticker": "SKO",
+   "title": "Capital Change Notice - Restricted Share Units",
+   "kind": "SECISSUE",
+   "source_page": "https://www.nzx.com/announcements/485136"
   },
   {
    "ann_id": 485050,
@@ -28028,46 +28154,6 @@
    "title": "Notice of 2026 Annual Meeting/Proxy Form",
    "kind": "MEETING",
    "source_page": "https://www.nzx.com/announcements/480149"
-  },
-  {
-   "ann_id": 480152,
-   "ann_date": "20260920",
-   "ticker": "MET",
-   "title": "Metlifecare Launches Bond Offer",
-   "kind": "OFFER",
-   "source_page": "https://www.nzx.com/announcements/480152"
-  },
-  {
-   "ann_id": 480162,
-   "ann_date": "20260920",
-   "ticker": "GNZ",
-   "title": "Capital Change Notice - Stapled Shares buyback",
-   "kind": "SECISSUE",
-   "source_page": "https://www.nzx.com/announcements/480162"
-  },
-  {
-   "ann_id": 480164,
-   "ann_date": "20260920",
-   "ticker": "BNZ",
-   "title": "Capital Change Notice",
-   "kind": "SECISSUE",
-   "source_page": "https://www.nzx.com/announcements/480164"
-  },
-  {
-   "ann_id": 480217,
-   "ann_date": "20260920",
-   "ticker": "GNE",
-   "title": "Capital Change Notice - FY27 PSR Plan - Issue",
-   "kind": "SECISSUE",
-   "source_page": "https://www.nzx.com/announcements/480217"
-  },
-  {
-   "ann_id": 480087,
-   "ann_date": "20260918",
-   "ticker": "MCY",
-   "title": "Mercury 2026 Annual Shareholders' Meeting",
-   "kind": "MEETING",
-   "source_page": "https://www.nzx.com/announcements/480087"
   }
  ],
  "scrape_runs": []
