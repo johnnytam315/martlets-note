@@ -15,9 +15,9 @@
 :92F::INTR//VND6080000
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Trái phiếu riêng lẻ; VSDC NOTICE: Thanh toán lãi trái phiếu kỳ 2 (từ ngày 24/7/2025 cho đến, nhưng không bao gồm ngày 24/7/2026)
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Payment of bond interest period 2 (from 24/7/2025 , nhung excluding 24/7/2026)
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 197242 — see source page for original.

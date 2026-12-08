@@ -16,9 +16,9 @@
 :92F::INTR//VND5293150,685
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Trái phiếu riêng lẻ; VSDC NOTICE: Thanh toán lãi trái phiếu doanh nghiệp kỳ 6 (từ ngày 07/5/2026 cho đến, nhưng không bao gồm ngày 07/11/2026)
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Payment of corporate bond interest period 6 (from 07/5/2026 , nhung excluding 07/11/2026)
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 201482 — see source page for original.

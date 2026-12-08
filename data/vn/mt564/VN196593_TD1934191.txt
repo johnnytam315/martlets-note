@@ -15,9 +15,9 @@
 :92F::INTR//VND4600
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Trái phiếu chuyên biệt; VSDC NOTICE: Thanh toán tiền lãi trái phiếu năm 2026
+:70E::ADTX//TRADED ON Specialised bonds; VSDC NOTICE: Payment of bond interest year 2026
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 196593 — see source page for original.

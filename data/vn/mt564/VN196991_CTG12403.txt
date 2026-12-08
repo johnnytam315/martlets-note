@@ -9,9 +9,9 @@
 :98A::RDTE//20260702
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Trái phiếu riêng lẻ; VSDC NOTICE: Thanh toán lãi trái phiếu kỳ 2 (từ ngày 11/7/2025 cho đến, nhưng không bao gồm ngày 11/7/2026)
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Payment of bond interest period 2 (from 11/7/2025 , nhung excluding 11/7/2026)
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 196991 — see source page for original.

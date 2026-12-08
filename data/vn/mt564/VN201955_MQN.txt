@@ -11,9 +11,9 @@
 :92D::NEWO//13,5,/100,
 :92D::RTUN//13,5,/100,
 :16R:ADDINFO
-:70E::ADTX//RATIO: 100:13,5 (Người sở hữu 100 cổ phiếu được nhận 13,5 cổ phiếu mới); TRADED ON UpCOM; VSDC NOTICE: Chi trả cổ tức bằng cổ phiếu năm 2025
+:70E::ADTX//RATIO: 100:13,5 (holders of 100 share(s) receive 13,5 new share(s)); TRADED ON UpCOM; VSDC NOTICE: Dividend payable in shares year 2025
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 201955 — see source page for original.

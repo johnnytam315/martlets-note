@@ -16,9 +16,9 @@
 :98A::MEET//20260929
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; PERIOD NOTE: until 20261013; TRADED ON UpCOM; VSDC NOTICE: Lấy ý kiến cổ đông bằng văn bản; Chi trả cổ tức năm 2025 bằng tiền
+:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; PERIOD NOTE: until 20261013; TRADED ON UpCOM; VSDC NOTICE: written consultation of shareholders; Cash dividend for year 2025
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 200180 — see source page for original.

@@ -10,9 +10,9 @@
 :98A::PAYD//20261217
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Trái phiếu riêng lẻ; VSDC NOTICE: Thanh toán lãi kỳ thứ hai (từ và bao gồm ngày 17/12/2025 đến và không bao gồm ngày 17/12/2026)
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Payment of interest period 2 (from and including 17/12/2025 up to but excluding 17/12/2026)
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 202326 — see source page for original.

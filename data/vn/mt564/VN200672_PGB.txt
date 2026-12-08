@@ -12,9 +12,9 @@
 :98A::EXPI//20261104
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//RATIO: -; SUBSCRIPTION 20261015 TO 20261104; RIGHTS TRANSFER 20261015 TO 20261028; TRADED ON UpCOM; VSDC NOTICE: Thực hiện quyền mua cổ phiếu chào bán thêm cho cổ đông hiện hữu đợt 1
+:70E::ADTX//RATIO: -; SUBSCRIPTION 20261015 TO 20261104; RIGHTS TRANSFER 20261015 TO 20261028; TRADED ON UpCOM; VSDC NOTICE: execution right(s) purchase share additional offering for existing shareholders round 1
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 200672 — see source page for original.

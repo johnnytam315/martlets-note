@@ -13,9 +13,9 @@
 :16S:USECU
 :92D::NEWO//1,/2,
 :16R:ADDINFO
-:70E::ADTX//RATIO: 2:1 (01 cổ phiếu được hưởng 01 quyền, 02 quyền được mua 01 cổ phiếu mới); SUBSCRIPTION 20261106 TO 20261126; RIGHTS TRANSFER 20261106 TO 20261120; TRADED ON HOSE; VSDC NOTICE: Thực hiện quyền mua cổ phiếu
+:70E::ADTX//RATIO: 2:1 (01 share get enjoy 01 right(s), 02 right(s) get purchase 01 share new); SUBSCRIPTION 20261106 TO 20261126; RIGHTS TRANSFER 20261106 TO 20261120; TRADED ON HOSE; VSDC NOTICE: execution right(s) purchase share
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 201562 — see source page for original.

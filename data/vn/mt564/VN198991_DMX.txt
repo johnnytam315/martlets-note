@@ -15,9 +15,9 @@
 :92F::GRSS//VND4000
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//RATIO: -; TRADED ON HOSE; VSDC NOTICE: Chi trả cổ tức bằng tiền từ lợi nhuận sau thuế chưa phân phối theo BCTC kiểm toán 2025
+:70E::ADTX//RATIO: -; TRADED ON HOSE; VSDC NOTICE: Cash dividend from loi nhuan after thue not yet phan phoi theo BCTC kiem toan 2025
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 198991 — see source page for original.

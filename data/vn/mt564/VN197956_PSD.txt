@@ -11,9 +11,9 @@
 :92D::NEWO//30,/100,
 :92D::RTUN//30,/100,
 :16R:ADDINFO
-:70E::ADTX//RATIO: 100:30 (Người sở hữu 100 cổ phiếu được nhận 30 cổ phiếu mới).; TRADED ON HNX; VSDC NOTICE: Nhận cổ tức năm 2025 bằng cổ phiếu
+:70E::ADTX//RATIO: 100:30 (holders of 100 share(s) receive 30 new share(s)).; TRADED ON HNX; VSDC NOTICE: receive dividend year 2025 in share
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 197956 — see source page for original.

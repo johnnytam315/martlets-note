@@ -11,9 +11,9 @@
 :92D::NEWO//12,/100,
 :92D::RTUN//12,/100,
 :16R:ADDINFO
-:70E::ADTX//RATIO: 100:12 (Người sở hữu 100 cổ phiếu được nhận 12 cổ phiếu mới); TRADED ON HOSE; VSDC NOTICE: Trả cổ tức năm 2025 bằng cổ phiếu
+:70E::ADTX//RATIO: 100:12 (holders of 100 share(s) receive 12 new share(s)); TRADED ON HOSE; VSDC NOTICE: Dividend payable in shares
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 201560 — see source page for original.

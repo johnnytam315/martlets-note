@@ -10,9 +10,9 @@
 :98A::PAYD//20261005
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Trái phiếu riêng lẻ; VSDC NOTICE: Thanh toán lãi trái phiếu kỳ 13 (từ và bao gồm ngày 05/7/2026 đến và không bao gồm ngày 05/10/2026)
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Payment of bond interest period 13 (from and including 05/7/2026 up to but excluding 05/10/2026)
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 200226 — see source page for original.

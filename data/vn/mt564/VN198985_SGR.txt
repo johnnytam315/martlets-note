@@ -9,9 +9,9 @@
 :98A::RDTE//20260817
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//RATIO: -; TRADED ON HOSE; VSDC NOTICE: Trả cổ tức bằng cổ phiếu năm 2024
+:70E::ADTX//RATIO: -; TRADED ON HOSE; VSDC NOTICE: Dividend payable in shares year 2024
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 198985 — see source page for original.

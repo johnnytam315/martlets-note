@@ -11,9 +11,9 @@
 :92D::NEWO//1,/1,
 :92D::RTUN//1,/1,
 :16R:ADDINFO
-:70E::ADTX//RATIO: 1:1 (Người sở hữu 01 cổ phiếu được nhận 01 cổ phiếu mới); TRADED ON HOSE; VSDC NOTICE: Nhận cổ phiếu phát hành do thực hiện tăng vốn cổ phần từ nguồn vốn chủ sở hữu; Chi trả cổ tức năm 2025 lần 2 bằng tiền
+:70E::ADTX//RATIO: 1:1 (holders of 01 share(s) receive 01 new share(s)); TRADED ON HOSE; VSDC NOTICE: receive share issue due to execution capitalise equity reserves; Cash dividend
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 197959 — see source page for original.

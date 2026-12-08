@@ -10,9 +10,9 @@
 :98A::PAYD//20261214
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//RATIO: 52,4%/cổ phiếu (01 cổ phiếu nhận được 5.240 đồng); TRADED ON UpCOM; VSDC NOTICE: Trả cổ tức năm 2025 bằng tiền
+:70E::ADTX//RATIO: 52,4% per share (01 share entitles to 5.240 VND); TRADED ON UpCOM; VSDC NOTICE: Cash dividend for year 2025
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 202082 — see source page for original.

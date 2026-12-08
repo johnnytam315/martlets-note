@@ -15,9 +15,9 @@
 :98C::RDTE//20261207
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//SHAREHOLDERS MEETING; TRADED ON HNX; VSDC NOTICE: Đại hội đồng cổ đông thường niên năm tài chính 2027
+:70E::ADTX//SHAREHOLDERS MEETING; TRADED ON HNX; VSDC NOTICE: annual general meeting of shareholders financial year 2027
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 202882 — see source page for original.

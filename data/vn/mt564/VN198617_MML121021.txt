@@ -16,9 +16,9 @@
 :92F::INTR//VND104512,603
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON HNX; VSDC NOTICE: Thanh toán lãi kỳ 10 (từ và bao gồm ngày 26/02/2026 đến và không bao gồm ngày 26/08/2026) và gốc trái phiếu
+:70E::ADTX//TRADED ON HNX; VSDC NOTICE: Payment of interest period 10 (from and including 26/02/2026 up to but excluding 26/08/2026) and principal bond
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 198617 — see source page for original.

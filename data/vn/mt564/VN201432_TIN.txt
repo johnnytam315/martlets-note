@@ -15,9 +15,9 @@
 :98C::RDTE//20261027
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; TRADED ON UpCOM; VSDC NOTICE: Lấy ý kiến cổ đông bằng văn bản lần 2 năm 2026
+:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; TRADED ON UpCOM; VSDC NOTICE: written consultation of shareholders round 2 year 2026
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 201432 — see source page for original.

@@ -11,9 +11,9 @@
 :92D::NEWO//29,50,/100,
 :92D::RTUN//29,50,/100,
 :16R:ADDINFO
-:70E::ADTX//RATIO: 100 : 29,50 (cổ đông sở hữu 100 cổ phiếu sẽ được nhận thêm 29,50 cổ phiếu mới).; TRADED ON HOSE; VSDC NOTICE: Nhận cổ phiếu phát hành do thực hiện tăng vốn cổ phần từ nguồn vốn chủ sở hữu
+:70E::ADTX//RATIO: 100 : 29,50 (shareholder holding 100 share will additionally receive 29,50 share new).; TRADED ON HOSE; VSDC NOTICE: receive share issue due to execution capitalise equity reserves
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 197222 — see source page for original.

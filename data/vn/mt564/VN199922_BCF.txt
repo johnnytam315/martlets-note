@@ -9,9 +9,9 @@
 :98A::RDTE//20260918
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//RATIO: 8%/ cổ phiếu (1 cổ phiếu nhận được 800 đồng); TRADED ON HNX; VSDC NOTICE: Tạm ứng cổ tức bằng tiền đợt 1 năm 2026
+:70E::ADTX//RATIO: 8%/ share (1 share entitles to 800 VND); TRADED ON HNX; VSDC NOTICE: advance payment dividend in cash round 1 year 2026
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 199922 — see source page for original.

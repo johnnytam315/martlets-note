@@ -15,9 +15,9 @@
 :92F::INTR//VND107319890,411
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Trái phiếu riêng lẻ; VSDC NOTICE: Mua lại trái phiếu doanh nghiệp trước hạn của TCPH
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Early corporate bond redemption of TCPH
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 197885 — see source page for original.

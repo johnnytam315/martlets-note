@@ -9,9 +9,9 @@
 :98A::RDTE//20260819
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Trái phiếu riêng lẻ; VSDC NOTICE: Mua lại trái phiếu doanh nghiệp trước hạn của tổ chức phát hành
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Early corporate bond redemption of Convening issue
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 198975 — see source page for original.

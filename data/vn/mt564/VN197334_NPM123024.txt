@@ -9,9 +9,9 @@
 :98A::RDTE//20260713
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//TRADED ON HNX; VSDC NOTICE: Thanh toán lãi kỳ 6 (từ và bao gồm ngày 27/1/2026 đến và không bao gồm ngày 27/7/2026)
+:70E::ADTX//TRADED ON HNX; VSDC NOTICE: Payment of interest period 6 (from and including 27/1/2026 up to but excluding 27/7/2026)
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 197334 — see source page for original.

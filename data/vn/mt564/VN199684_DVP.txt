@@ -10,9 +10,9 @@
 :98A::PAYD//20260930
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//RATIO: 30%/cổ phiếu (01 cổ phiếu nhận được 3.000 đồng); TRADED ON HOSE; VSDC NOTICE: Chi trả cổ tức đợt 2 năm 2025 bằng tiền
+:70E::ADTX//RATIO: 30% per share (01 share entitles to 3.000 VND); TRADED ON HOSE; VSDC NOTICE: Cash dividend
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 199684 — see source page for original.

@@ -1,8 +1,94 @@
 {
- "generated_at": "2026-12-08T08:39:54",
+ "generated_at": "2026-12-08T14:38:05",
  "market": "ASX",
  "note": "Academic experiment. Verify against the exchange original — used at your own risk.",
  "events": [
+  {
+   "ann_id": "03176365",
+   "ticker": "ACW",
+   "isin": null,
+   "security_desc": "ACW - ORDINARY FULLY PAID",
+   "entity_name": "ACTINOGEN MEDICAL LIMITED",
+   "caev_code": "BIDS",
+   "display_name": "Buy-back - Employee/Selective",
+   "asx_name": "ACTINOGEN MEDICAL LIMITED",
+   "event_kind": "buyback",
+   "estimated": 0,
+   "amount_per_security": null,
+   "currency": "AUD",
+   "franked_pct": null,
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": null,
+   "record_date": null,
+   "pay_date": "20270106",
+   "announced_date": "20261208",
+   "status": "machine_verified",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176365",
+   "security_name": null,
+   "declared_type": null,
+   "declared_period": null,
+   "divi_freq": null,
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "Employee Share Scheme, Selective or Other Buy-Backs; size not stated of 3,869,768,325 shares",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Repurchase / redemption",
+   "mtfile": "03176365_ACW.txt"
+  },
+  {
+   "ann_id": "03176309",
+   "ticker": "CHC",
+   "isin": "AU000000CHC0",
+   "security_desc": "STAPLED SECURITIES US PROHIBITED",
+   "entity_name": "CHARTER HALL GROUP",
+   "caev_code": "DVCA",
+   "display_name": "Cash Dividend",
+   "asx_name": null,
+   "event_kind": "ordinary",
+   "estimated": 0,
+   "amount_per_security": "0.26310000",
+   "currency": "AUD",
+   "franked_pct": "80.0076",
+   "tax_rate": "30.0000",
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": "20261230",
+   "record_date": "20261231",
+   "pay_date": "20270226",
+   "announced_date": "20261208",
+   "status": "verified",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176309",
+   "security_name": "CHARTER HALL GROUP",
+   "declared_type": "Ordinary",
+   "declared_period": "six months",
+   "divi_freq": null,
+   "pending_reason": "dividend frequency not stated on form",
+   "reviewed_at": null,
+   "summary_note": "For personal use only",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03176309_CHC.txt"
+  },
   {
    "ann_id": "03176045",
    "ticker": "CKF",
@@ -45,6 +131,135 @@
    "wht_pct": null,
    "event_group": "Cash payment to holders",
    "mtfile": "03176045_CKF.txt"
+  },
+  {
+   "ann_id": "03176488",
+   "ticker": "KPG",
+   "isin": null,
+   "security_desc": "KPG - ORDINARY FULLY PAID",
+   "entity_name": "KELLY PARTNERS GROUP HOLDINGS LIMITED",
+   "caev_code": "BIDS",
+   "display_name": "Buy-back - On-Market",
+   "asx_name": "KELLY PARTNERS GROUP HOLDINGS LIMITED",
+   "event_kind": "buyback",
+   "estimated": 0,
+   "amount_per_security": null,
+   "currency": "AUD",
+   "franked_pct": null,
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": null,
+   "record_date": null,
+   "pay_date": null,
+   "announced_date": "20261208",
+   "status": "machine_verified",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176488",
+   "security_name": null,
+   "declared_type": null,
+   "declared_period": null,
+   "divi_freq": null,
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "On market buy-back; max 1,509,615 of 45,274,957 shares; window 2026-12-15 to 2027-12-15",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Repurchase / redemption",
+   "mtfile": "03176488_KPG.txt"
+  },
+  {
+   "ann_id": "03176343",
+   "ticker": "M4M",
+   "isin": null,
+   "security_desc": "8 December 2026",
+   "entity_name": "M4M",
+   "caev_code": "OMET",
+   "display_name": "General meeting",
+   "asx_name": "MACRO METALS LIMITED",
+   "event_kind": "meeting",
+   "estimated": 0,
+   "amount_per_security": null,
+   "currency": null,
+   "franked_pct": null,
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": null,
+   "record_date": "20270105",
+   "pay_date": null,
+   "announced_date": "20261208",
+   "status": "review",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176343",
+   "security_name": null,
+   "declared_type": null,
+   "declared_period": null,
+   "divi_freq": null,
+   "pending_reason": "meeting place not stated/parsed - check; extraction validation errors",
+   "reviewed_at": null,
+   "summary_note": "M4M General meeting 2027-01-07 11:00am (AWST); place not stated; resolutions: 8; voting record date 2027-01-05",
+   "meeting_date": "20270107",
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Meeting",
+   "mtfile": "03176343_M4M.txt"
+  },
+  {
+   "ann_id": "03176414",
+   "ticker": "MBL",
+   "isin": null,
+   "security_desc": null,
+   "entity_name": "MACQUARIE BANK LIMITED",
+   "caev_code": "DVCA",
+   "display_name": "Cash Dividend",
+   "asx_name": null,
+   "event_kind": "ordinary",
+   "estimated": 0,
+   "amount_per_security": "1.69830000",
+   "currency": "AUD",
+   "franked_pct": "35.0000",
+   "tax_rate": "30.0000",
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": "20270218",
+   "record_date": "20270219",
+   "pay_date": "20270308",
+   "announced_date": "20261208",
+   "status": "verified",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176414",
+   "security_name": "MACQUARIE BANK LIMITED",
+   "declared_type": "Ordinary",
+   "declared_period": "one quarter",
+   "divi_freq": "REGR",
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "For personal use only",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03176414_MBL.txt"
   },
   {
    "ann_id": "03176254",
@@ -322666,7 +322881,7 @@
    "isin": "AU000000BWF4",
    "name": null,
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-08T08:11:24"
+   "as_of": "2026-12-08T14:12:11"
   },
   {
    "ticker": "BWN",
@@ -322848,7 +323063,7 @@
    "isin": "AU000000CHC0",
    "name": "CHARTER HALL GROUP",
    "share_desc": "Stapled Securities Us Prohibited",
-   "as_of": "2026-12-06T09:48:44"
+   "as_of": "2026-12-08T14:08:06"
   },
   {
    "ticker": "CHI",
@@ -323513,7 +323728,7 @@
    "isin": "AU0000440166",
    "name": "L1 GLOBAL LONG SHORT FUND LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-08T08:15:31"
+   "as_of": "2026-12-08T14:16:28"
   },
   {
    "ticker": "GMD",
@@ -323625,7 +323840,7 @@
    "isin": "AU000000HAV4",
    "name": null,
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-08T08:16:14"
+   "as_of": "2026-12-08T14:17:12"
   },
   {
    "ticker": "HC1HA",
@@ -323919,7 +324134,7 @@
    "isin": "AU0000457392",
    "name": "KAPSTREAM INVESTMENT TRUST",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-08T08:13:13"
+   "as_of": "2026-12-08T14:14:04"
   },
   {
    "ticker": "KKC",
@@ -323961,7 +324176,7 @@
    "isin": "AU0000423501",
    "name": "L1 GROUP LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-08T08:14:59"
+   "as_of": "2026-12-08T14:15:54"
   },
   {
    "ticker": "LAU",
@@ -323996,7 +324211,7 @@
    "isin": "AU0000398133",
    "name": "LA TROBE PRIVATE CREDIT FUND",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-08T08:15:49"
+   "as_of": "2026-12-08T14:16:47"
   },
   {
    "ticker": "LFG",
@@ -324101,7 +324316,7 @@
    "isin": null,
    "name": "MACQUARIE BANK LIMITED",
    "share_desc": null,
-   "as_of": "2026-12-06T12:17:56"
+   "as_of": "2026-12-08T14:07:31"
   },
   {
    "ticker": "MCY",
@@ -325025,7 +325240,7 @@
    "isin": "AU0000414286",
    "name": "REVOLUTION PRIVATE CREDIT INCOME TRUST",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-08T08:12:58"
+   "as_of": "2026-12-08T14:13:49"
   },
   {
    "ticker": "RF1",
@@ -325046,7 +325261,7 @@
    "isin": "AU0000434920",
    "name": "REGAL PARTNERS GLOBAL INVESTMENTS LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-08T08:15:14"
+   "as_of": "2026-12-08T14:16:09"
   },
   {
    "ticker": "RG8",
@@ -326010,6 +326225,78 @@
  ],
  "announcements": [
   {
+   "ann_id": "03176045",
+   "ann_date": "20261208",
+   "ticker": "CKF",
+   "title": "Dividend/Distribution - CKF PDF --> 5 pages 15.3KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176045"
+  },
+  {
+   "ann_id": "03176488",
+   "ann_date": "20261208",
+   "ticker": "KPG",
+   "title": "Notification of buy-back - KPG PDF --> 5 pages 11.3KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176488"
+  },
+  {
+   "ann_id": "03176468",
+   "ann_date": "20261208",
+   "ticker": "TLS",
+   "title": "Update - Notification of buy-back - TLS PDF --> 6 pages 14.5KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176468"
+  },
+  {
+   "ann_id": "03176414",
+   "ann_date": "20261208",
+   "ticker": "MBL",
+   "title": "Dividend/Distribution - MBLPD PDF --> 5 pages 14.9KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176414"
+  },
+  {
+   "ann_id": "03176397",
+   "ann_date": "20261208",
+   "ticker": "NTU",
+   "title": "Entitlement Offer Opens PDF --> 105 pages 4.2MB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176397"
+  },
+  {
+   "ann_id": "03176394",
+   "ann_date": "20261208",
+   "ticker": "1GO",
+   "title": "Dividend component details PDF --> 4 pages 338.1KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176394"
+  },
+  {
+   "ann_id": "03176365",
+   "ann_date": "20261208",
+   "ticker": "ACW",
+   "title": "Notification of buy-back - ACW PDF --> 5 pages 11.1KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176365"
+  },
+  {
+   "ann_id": "03176314",
+   "ann_date": "20261208",
+   "ticker": "CHC",
+   "title": "Distribution for the half-year ending 31 December 2026 PDF --> 2 pages 208.2KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176314"
+  },
+  {
+   "ann_id": "03176309",
+   "ann_date": "20261208",
+   "ticker": "CHC",
+   "title": "Dividend/Distribution - CHC PDF --> 4 pages 11.7KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176309"
+  },
+  {
    "ann_id": "03176281",
    "ann_date": "20261208",
    "ticker": "X2M",
@@ -326376,14 +326663,6 @@
    "title": "Update - Notification of buy-back - VLS PDF --> 6 pages 14.3KB",
    "kind": "free_text",
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176050"
-  },
-  {
-   "ann_id": "03176045",
-   "ann_date": "20261208",
-   "ticker": "CKF",
-   "title": "Dividend/Distribution - CKF PDF --> 5 pages 15.3KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176045"
   },
   {
    "ann_id": "03176035",
@@ -329674,6 +329953,14 @@
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170093"
   },
   {
+   "ann_id": "03176343",
+   "ann_date": "2026-12-08",
+   "ticker": "M4M",
+   "title": "Letter to Shareholders & Notice of General Meeting PDF --> 45 pages 1.5MB",
+   "kind": "meeting",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176343"
+  },
+  {
    "ann_id": "03175664",
    "ann_date": "2026-12-07",
    "ticker": "INA",
@@ -329936,81 +330223,18 @@
    "title": "Update - Proposed issue of securities - SND PDF --> 5 pages 14.7KB",
    "kind": "structured_3b",
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03174165"
-  },
-  {
-   "ann_id": "03174206",
-   "ann_date": "2026-12-02",
-   "ticker": "WHK",
-   "title": "Proposed issue of securities - WHK PDF --> 5 pages 13.3KB",
-   "kind": "structured_3b",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03174206"
-  },
-  {
-   "ann_id": "03173814",
-   "ann_date": "2026-12-02",
-   "ticker": "1AD",
-   "title": "Addendum to Notice of AGM, Replacement Proxy Form & Letter PDF --> 13 pages 438.5KB",
-   "kind": "meeting",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173814"
-  },
-  {
-   "ann_id": "03173804",
-   "ann_date": "2026-12-02",
-   "ticker": "INN",
-   "title": "CEO AGM Recording & Investor Engagement Update PDF --> 23 pages 4.3MB",
-   "kind": "meeting",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173804"
-  },
-  {
-   "ann_id": "03174215",
-   "ann_date": "2026-12-02",
-   "ticker": "SAN",
-   "title": "Results of Meeting PDF --> 2 pages 228.6KB",
-   "kind": "meeting",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03174215"
-  },
-  {
-   "ann_id": "03173383",
-   "ann_date": "2026-12-01",
-   "ticker": "ANV",
-   "title": "Next Interest Payment Date - AUD150M Notes due 2043 PDF --> 1 page 123.6KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173383"
-  },
-  {
-   "ann_id": "03173231",
-   "ann_date": "2026-12-01",
-   "ticker": "EZL",
-   "title": "Return of Capital - EZL PDF --> 4 pages 11.3KB",
-   "kind": "structured_roc",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173231"
-  },
-  {
-   "ann_id": "03173219",
-   "ann_date": "2026-12-01",
-   "ticker": "SVG",
-   "title": "SVGOB Expiry PDF --> 1 page 154.7KB",
-   "kind": "expiry_notice",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173219"
-  },
-  {
-   "ann_id": "03173550",
-   "ann_date": "2026-12-01",
-   "ticker": "NCC",
-   "title": "Notification of Expiry of Listed Options PDF --> 2 pages 113.6KB",
-   "kind": "expiry_notice",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173550"
-  },
-  {
-   "ann_id": "03173552",
-   "ann_date": "2026-12-01",
-   "ticker": "NAC",
-   "title": "Notification of Expiry of Listed Options PDF --> 2 pages 97.8KB",
-   "kind": "expiry_notice",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173552"
   }
  ],
  "scrape_runs": [
+  {
+   "id": 13,
+   "started_at": "2026-12-08T14:07:14",
+   "finished_at": "2026-12-08T14:11:34",
+   "trigger": "schedule",
+   "rows_total": 476,
+   "rows_ca": 69,
+   "pdfs_ok": 55
+  },
   {
    "id": 12,
    "started_at": "2026-12-08T08:07:13",
@@ -330046,15 +330270,6 @@
    "rows_total": 784,
    "rows_ca": 76,
    "pdfs_ok": 72
-  },
-  {
-   "id": 8,
-   "started_at": "2026-12-03T00:07:46",
-   "finished_at": "2026-12-03T00:13:45",
-   "trigger": "manual",
-   "rows_total": 711,
-   "rows_ca": 67,
-   "pdfs_ok": 61
   }
  ]
 }

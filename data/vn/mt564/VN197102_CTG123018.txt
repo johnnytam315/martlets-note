@@ -15,9 +15,9 @@
 :92F::INTR//VND105880
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON HNX; VSDC NOTICE: Thanh toán lãi và gốc trái phiếu do mua lại toàn bộ trái phiếu trước hạn
+:70E::ADTX//TRADED ON HNX; VSDC NOTICE: Payment of interest and principal bond due to repurchase toan bo bond early
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 197102 — see source page for original.

@@ -16,9 +16,9 @@
 :92F::GRSS//VND3000
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//RATIO: 30%/cổ phiếu (1 cổ phiếu được nhận 3.000 đồng); TRADED ON UpCOM; VSDC NOTICE: Tạm ứng cổ tức bằng tiền năm tài chính 2026
+:70E::ADTX//RATIO: 30% per share (1 share entitles to 3.000 VND); TRADED ON UpCOM; VSDC NOTICE: advance payment dividend in cash financial year 2026
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 201083 — see source page for original.

@@ -16,9 +16,9 @@
 :98A::MEET//20260911
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; PERIOD NOTE: until 20260925; TRADED ON HNX; VSDC NOTICE: Lấy ý kiến cổ đông bằng văn bản lần 01 năm 2026
+:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; PERIOD NOTE: until 20260925; TRADED ON HNX; VSDC NOTICE: written consultation of shareholders round 01 year 2026
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 198763 — see source page for original.

@@ -9,9 +9,9 @@
 :98A::RDTE//20260728
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//RATIO: 7%/cổ phiếu (Người sở hữu 100 cổ phiếu sẽ nhận được nhận 07 cổ phiếu mới); TRADED ON HNX; VSDC NOTICE: Trả cổ tức năm 2025 bằng cổ phiếu
+:70E::ADTX//RATIO: 7% per share (holders of 100 share will entitles to receive 07 share new); TRADED ON HNX; VSDC NOTICE: Dividend payable in shares
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 198110 — see source page for original.

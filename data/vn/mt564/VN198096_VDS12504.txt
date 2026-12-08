@@ -9,9 +9,9 @@
 :98A::RDTE//20260729
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Trái phiếu riêng lẻ; VSDC NOTICE: Thanh toán lãi trái phiếu kỳ 10 (từ và bao gồm ngày 07/7/2026 đến và không bao gồm ngày 07/8/2026) của trái phiếu VDS12504
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Payment of bond interest period 10 (from and including 07/7/2026 up to but excluding 07/8/2026) of bond VDS12504
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 198096 — see source page for original.

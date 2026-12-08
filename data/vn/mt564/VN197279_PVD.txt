@@ -9,9 +9,9 @@
 :98A::RDTE//20260715
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//RATIO: 66,9% (Người sở hữu 100 cổ phiếu được nhận thêm 66,9 cổ phiếu mới); TRADED ON HOSE; VSDC NOTICE: Phát hành cổ phiếu để tăng vốn cổ phần từ nguồn vốn chủ sở hữu
+:70E::ADTX//RATIO: 66,9% (holders of 100 share get receive additional 66,9 share new); TRADED ON HOSE; VSDC NOTICE: Shares issued to capitalise equity reserves
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 197279 — see source page for original.

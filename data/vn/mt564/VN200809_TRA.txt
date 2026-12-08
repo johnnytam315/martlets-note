@@ -15,9 +15,9 @@
 :98C::RDTE//20261015
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; TRADED ON HOSE; VSDC NOTICE: Lấy ý kiến cổ đông bằng văn bản năm 2026
+:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; TRADED ON HOSE; VSDC NOTICE: written consultation of shareholders year 2026
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 200809 — see source page for original.

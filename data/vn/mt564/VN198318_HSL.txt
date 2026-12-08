@@ -15,9 +15,9 @@
 :98C::RDTE//20260805
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//SHAREHOLDERS MEETING; TRADED ON HOSE; VSDC NOTICE: Tham dự Đại hội đồng cổ đông bất thường năm 2026 lần 2
+:70E::ADTX//SHAREHOLDERS MEETING; TRADED ON HOSE; VSDC NOTICE: Attendance at extraordinary general meeting of shareholders year 2026 round 2
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 198318 — see source page for original.

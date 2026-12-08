@@ -16,9 +16,9 @@
 :92F::GRSS//VND12500
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//RATIO: 125%/ cổ phiếu (1 cổ phiếu được nhận 12.500 đồng); TRADED ON UpCOM; VSDC NOTICE: Chi trả cổ tức bằng tiền năm 2025
+:70E::ADTX//RATIO: 125%/ share (1 share entitles to 12.500 VND); TRADED ON UpCOM; VSDC NOTICE: Cash dividend year 2025
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 196344 — see source page for original.

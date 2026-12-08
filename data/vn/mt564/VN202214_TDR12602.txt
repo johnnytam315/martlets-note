@@ -10,9 +10,9 @@
 :98A::PAYD//20261218
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Trái phiếu riêng lẻ; VSDC NOTICE: Thanh toán lãi trái phiếu doanh nghiệp kỳ thứ 1 (từ và bao gồm ngày 18/6/2026 đến và không bao gồm ngày 18/12/2026) của trái phiếu TDR12602
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Payment of corporate bond interest period 1 (from and including 18/6/2026 up to but excluding 18/12/2026) of bond TDR12602
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 202214 — see source page for original.

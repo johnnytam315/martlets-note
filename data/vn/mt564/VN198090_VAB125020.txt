@@ -15,9 +15,9 @@
 :92F::INTR//VND7600
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON HNX; VSDC NOTICE: Thanh toán lãi kỳ tính lãi thứ 01 (tính từ và bao gồm ngày 13/8/2025 cho đến nhưng không bao gồm ngày 13/8/2026)
+:70E::ADTX//TRADED ON HNX; VSDC NOTICE: Payment of interest interest period thu 01 (tinh from and including 13/8/2025 up to but excluding 13/8/2026)
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 198090 — see source page for original.

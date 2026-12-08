@@ -15,9 +15,9 @@
 :98C::RDTE//20261118
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//SHAREHOLDERS MEETING; TRADED ON HOSE; VSDC NOTICE: Tạm ứng cổ tức đợt 2 năm 2025 bằng tiền theo Nghị quyết đại hội đồng cổ đông thường niên năm 2026 số 27/NQ-ĐHĐCĐ2026
+:70E::ADTX//SHAREHOLDERS MEETING; TRADED ON HOSE; VSDC NOTICE: advance payment dividend round 2 year 2025 in cash theo resolution annual general meeting of shareholders year 2026 No. 27/NQ-DHDCD2026
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 202029 — see source page for original.

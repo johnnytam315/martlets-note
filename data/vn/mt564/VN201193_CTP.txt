@@ -11,9 +11,9 @@
 :92D::NEWO//1,/5,
 :92D::RTUN//1,/5,
 :16R:ADDINFO
-:70E::ADTX//RATIO: 5:1 (Người sở hữu 05 (năm) cổ phiếu sẽ được nhận thêm 01 (một) cổ phiếu mới); TRADED ON HNX; VSDC NOTICE: Nhận cổ phiếu phát hành do thực hiện tăng vốn cổ phần từ nguồn vốn chủ sở hữu
+:70E::ADTX//RATIO: 5:1 (holders of 05 (year) share will additionally receive 01 (mot) share new); TRADED ON HNX; VSDC NOTICE: receive share issue due to execution capitalise equity reserves
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 201193 — see source page for original.

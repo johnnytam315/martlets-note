@@ -16,9 +16,9 @@
 :92F::GRSS//VND1515
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//RATIO: 15,15%/cổ phiếu (1 cổ phiếu được nhận 1.515 đồng). Trong đó: Chi cổ tức còn lại năm 2023 là 2,15%/cổ phiếu và Chi cổ tức năm 2025 là 13%/cổ phiếu.; TRADED ON UpCOM; VSDC NOTICE: Chi trả cổ tức năm 2023 và năm 2025 bằng tiền
+:70E::ADTX//RATIO: 15,15% per share (1 share entitles to 1.515 VND). in due to: pay dividend remaining year 2023 namely 2,15% per share and pay dividend year 2025 namely 13% per share.; TRADED ON UpCOM; VSDC NOTICE: Cash dividend
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 195499 — see source page for original.

@@ -12,9 +12,9 @@
 :98A::PAYD//20260626
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//VSDC NOTICE: Thực hiện chứng quyền do đáo hạn; REDEMPTION PRICE CALCULATED AND ANNOUNCED BY THE ISSUER (not stated on notice)
+:70E::ADTX//VSDC NOTICE: Settlement of warrants upon expiry; REDEMPTION PRICE CALCULATED AND ANNOUNCED BY THE ISSUER (not stated on notice)
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 195553 — see source page for original.

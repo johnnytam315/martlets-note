@@ -11,9 +11,9 @@
 :92D::NEWO//3.029,/10.000,
 :92D::RTUN//3.029,/10.000,
 :16R:ADDINFO
-:70E::ADTX//RATIO: 10.000:3.029 (Người sở hữu 10.000 cổ phiếu được nhận 3.029 cổ phiếu mới); TRADED ON UpCOM; VSDC NOTICE: Phát hành cổ phiếu để tăng vốn cổ phần từ nguồn vốn chủ sở hữu
+:70E::ADTX//RATIO: 10.000:3.029 (holders of 10.000 share(s) receive 3.029 new share(s)); TRADED ON UpCOM; VSDC NOTICE: Shares issued to capitalise equity reserves
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 197932 — see source page for original.

@@ -15,9 +15,9 @@
 :92F::INTR//VND4710,96
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON HNX; VSDC NOTICE: Thanh toán lãi kỳ 5 (từ ngày 31/01/2026 đến hết ngày 30/7/2026)
+:70E::ADTX//TRADED ON HNX; VSDC NOTICE: Payment of interest period 5 (from 31/01/2026 to 30/7/2026)
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 197655 — see source page for original.

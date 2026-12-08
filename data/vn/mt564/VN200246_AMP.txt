@@ -15,9 +15,9 @@
 :98C::RDTE//20261002
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; TRADED ON UpCOM; VSDC NOTICE: Tham gia và thực hiện quyền biểu quyết của cổ đông tại đợt lấy ý kiến cổ đông bằng văn bản năm 2026
+:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; TRADED ON UpCOM; VSDC NOTICE: participation in and execution right(s) vote on of shareholder at round written consultation of shareholders year 2026
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 200246 — see source page for original.

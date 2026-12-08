@@ -15,9 +15,9 @@
 :98C::RDTE//20260924
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//SHAREHOLDERS MEETING; TRADED ON UpCOM; VSDC NOTICE: Đại hội
+:70E::ADTX//SHAREHOLDERS MEETING; TRADED ON UpCOM; VSDC NOTICE: general meeting
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 199844 — see source page for original.

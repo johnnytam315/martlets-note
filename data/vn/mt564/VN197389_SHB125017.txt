@@ -15,9 +15,9 @@
 :92F::INTR//VND4066,3014
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON HNX; VSDC NOTICE: Thanh toán lãi trái phiếu kỳ 02 kể từ (và bao gồm) ngày 28/01/2026 cho đến (nhưng không bao gồm) ngày 28/7/2026
+:70E::ADTX//TRADED ON HNX; VSDC NOTICE: Payment of bond interest period 02 ke from (and bao gom) 28/01/2026 (nhung excluding) 28/7/2026
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 197389 — see source page for original.

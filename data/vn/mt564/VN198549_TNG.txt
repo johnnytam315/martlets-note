@@ -16,9 +16,9 @@
 :92F::GRSS//VND1000
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//RATIO: 10%/cổ phiếu (1 cổ phiếu được nhận 1.000 đồng); TRADED ON HNX; VSDC NOTICE: Tạm ứng cổ tức đợt 1 năm 2026 bằng tiền
+:70E::ADTX//RATIO: 10% per share (1 share entitles to 1.000 VND); TRADED ON HNX; VSDC NOTICE: advance payment dividend round 1 year 2026 in cash
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 198549 — see source page for original.

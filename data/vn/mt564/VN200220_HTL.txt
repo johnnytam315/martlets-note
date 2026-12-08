@@ -16,9 +16,9 @@
 :92F::GRSS//VND2000
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//RATIO: 20%/cổ phiếu (01 cổ phiếu được nhận 2.000 đồng); TRADED ON HOSE; VSDC NOTICE: Chi cổ tức năm 2025 bằng tiền
+:70E::ADTX//RATIO: 20% per share (01 share entitles to 2.000 VND); TRADED ON HOSE; VSDC NOTICE: pay dividend year 2025 in cash
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 200220 — see source page for original.

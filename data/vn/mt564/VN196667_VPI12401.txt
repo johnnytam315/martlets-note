@@ -9,9 +9,9 @@
 :98A::RDTE//20260617
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Trái phiếu riêng lẻ; VSDC NOTICE: Thanh toán lãi kỳ 4 (từ ngày 27/12/2025 đến hết ngày 28/6/2026) và gốc trái phiếu
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Payment of interest period 4 (from 27/12/2025 to 28/6/2026) and principal bond
 :16S:ADDINFO
 
-SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
 
 SOURCE: VSDC announcement 196667 — see source page for original.
