@@ -1,0 +1,23 @@
+:20C::CORP//VN195483
+:20C::SEME//VN19548301
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VNTD17474311
+:98A::RDTE//20260609
+:16S:USECU
+:16R:CAOPTN
+:13A::CAON//001
+:22F::CAOP//CASH
+:17B::DFLT//Y
+:92F::INTR//VND7300
+:16S:CAOPTN
+:16R:ADDINFO
+:70E::ADTX//TRADED ON Trái phiếu chuyên biệt; VSDC NOTICE: Thanh toán tiền lãi trái phiếu năm 2026
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 195483 — see source page for original.

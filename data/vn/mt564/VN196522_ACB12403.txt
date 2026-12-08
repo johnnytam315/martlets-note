@@ -1,0 +1,24 @@
+:20C::CORP//VN196522
+:20C::SEME//VN19652201
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN0ACB124030
+:98A::RDTE//20260622
+:98A::PAYD//20260702
+:16S:USECU
+:16R:CAOPTN
+:13A::CAON//001
+:22F::CAOP//CASH
+:17B::DFLT//Y
+:92F::INTR//VND60000000
+:16S:CAOPTN
+:16R:ADDINFO
+:70E::ADTX//TRADED ON Trái phiếu riêng lẻ; VSDC NOTICE: Thanh toán lãi trái phiếu kỳ 2 (từ ngày 02/07/2025 cho đến, nhưng không bao gồm ngày 02/07/2026)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 196522 — see source page for original.

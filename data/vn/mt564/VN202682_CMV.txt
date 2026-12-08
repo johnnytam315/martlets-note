@@ -1,0 +1,21 @@
+:20C::CORP//VN202682
+:20C::SEME//VN20268201
+:23G:NEWM
+:22F::CAEV//RHTS
+:22F::CAMV//CHOS
+:25D::PROC//COMP
+:22F::CAOP//EXER
+:22F::CAOP//LAPS
+:16R:USECU
+:35B:ISIN VN000000CMV1
+:98A::RDTE//20261126
+:98A::EXPI//20261228
+:16S:USECU
+:92D::NEWO//1,/5,
+:16R:ADDINFO
+:70E::ADTX//RATIO: 5:1 (01 cổ phiếu được hưởng 01 quyền, 05 quyền được mua 01 cổ phiếu mới).; SUBSCRIPTION 20261202 TO 20261228; RIGHTS TRANSFER 20261202 TO 20261222; TRADED ON HOSE; VSDC NOTICE: Thực hiện quyền mua cổ phiếu
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 202682 — see source page for original.

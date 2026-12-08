@@ -1,0 +1,19 @@
+:20C::CORP//VN199026
+:20C::SEME//VN19902601
+:23G:NEWM
+:22F::CAEV//BONU
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN000000VIX5
+:98A::RDTE//20260821
+:16S:USECU
+:92D::NEWO//1,/20,
+:92D::RTUN//1,/20,
+:16R:ADDINFO
+:70E::ADTX//RATIO: 20:1 (Người sở hữu 20 cổ phiếu được nhận 01 cổ phiếu mới); TRADED ON HOSE; VSDC NOTICE: Trả cổ tức năm 2025 bằng cổ phiếu
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 199026 — see source page for original.

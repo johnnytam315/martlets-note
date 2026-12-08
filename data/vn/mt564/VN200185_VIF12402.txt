@@ -1,0 +1,18 @@
+:20C::CORP//VN200185
+:20C::SEME//VN20018501
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN0VIF124027
+:98A::RDTE//20261002
+:98A::PAYD//20261019
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON Trái phiếu riêng lẻ; VSDC NOTICE: Thanh toán lãi kỳ 08 (từ và bao gồm ngày 18/7/2026 đến và không bao gồm ngày 18/10/2026).
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 200185 — see source page for original.

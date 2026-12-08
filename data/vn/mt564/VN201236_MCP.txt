@@ -1,0 +1,24 @@
+:20C::CORP//VN201236
+:20C::SEME//VN20123601
+:23G:NEWM
+:22F::CAEV//DVCA
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN000000MCP3
+:98A::RDTE//20261023
+:98A::PAYD//20261225
+:16S:USECU
+:16R:CAOPTN
+:13A::CAON//001
+:22F::CAOP//CASH
+:17B::DFLT//Y
+:92F::GRSS//VND400
+:16S:CAOPTN
+:16R:ADDINFO
+:70E::ADTX//RATIO: 4%/cổ phiếu (01 cổ phiếu được nhận 400 đồng); TRADED ON HOSE; VSDC NOTICE: Trả cổ tức năm 2025 bằng tiền
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 201236 — see source page for original.

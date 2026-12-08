@@ -1,0 +1,19 @@
+:20C::CORP//VN196329
+:20C::SEME//VN19632901
+:23G:NEWM
+:22F::CAEV//BONU
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN000000GEG0
+:98A::RDTE//20260611
+:16S:USECU
+:92D::NEWO//05,/100,
+:92D::RTUN//05,/100,
+:16R:ADDINFO
+:70E::ADTX//RATIO: + Đối với cổ phiếu phổ thông: 100:5 (Người sở hữu 100 cổ phiếu được nhận 05 cổ phiếu mới);; TRADED ON HOSE; VSDC NOTICE: Trả cổ tức năm 2025 bằng cổ phiếu cho cổ đông sở hữu cổ phiếu phổ thông
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 196329 — see source page for original.

@@ -1,0 +1,23 @@
+:20C::CORP//VN202878
+:20C::SEME//VN20287801
+:23G:NEWM
+:22F::CAEV//DVCA
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN000000IDP9
+:98A::RDTE//20261204
+:16S:USECU
+:16R:CAOPTN
+:13A::CAON//001
+:22F::CAOP//CASH
+:17B::DFLT//Y
+:92F::GRSS//VND3200
+:16S:CAOPTN
+:16R:ADDINFO
+:70E::ADTX//RATIO: 32%/cổ phiếu (01 cổ phiếu được nhận 3.200 đồng); TRADED ON UpCOM; VSDC NOTICE: Tạm ứng cổ tức bằng tiền đợt 2 năm 2026
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 202878 — see source page for original.

@@ -1,0 +1,17 @@
+:20C::CORP//VN199128
+:20C::SEME//VN19912801
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN0VDS126022
+:98A::RDTE//20260903
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON Trái phiếu riêng lẻ; VSDC NOTICE: Thanh toán lãi trái phiếu kỳ 04 (từ và bao gồm ngày 12/8/2026 đến và không bao gồm ngày 12/9/2026) của trái phiếu VDS12602
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 199128 — see source page for original.

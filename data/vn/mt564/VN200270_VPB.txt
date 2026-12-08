@@ -1,0 +1,17 @@
+:20C::CORP//VN200270
+:20C::SEME//VN20027001
+:23G:NEWM
+:22F::CAEV//BONU
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN000000VPB6
+:98A::RDTE//20260925
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//RATIO: 26,04104%/cổ phiếu (người sở hữu 10.000.000 cổ phiếu phổ thông được nhận 2.604.104 cổ phiếu mới); TRADED ON HOSE; VSDC NOTICE: Thực hiện chi trả cổ tức bằng cổ phiếu
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 200270 — see source page for original.

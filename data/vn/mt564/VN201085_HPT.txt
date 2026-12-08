@@ -1,0 +1,19 @@
+:20C::CORP//VN201085
+:20C::SEME//VN20108501
+:23G:NEWM
+:22F::CAEV//BONU
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN000000HPT7
+:98A::RDTE//20261022
+:16S:USECU
+:92D::NEWO//15,/100,
+:92D::RTUN//15,/100,
+:16R:ADDINFO
+:70E::ADTX//RATIO: 100:15 (Cổ đông sở hữu 100 cổ phiếu sẽ nhận thêm 15 cổ phiếu mới); TRADED ON UpCOM; VSDC NOTICE: Trả cổ tức năm 2025 bằng cổ phiếu
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 201085 — see source page for original.

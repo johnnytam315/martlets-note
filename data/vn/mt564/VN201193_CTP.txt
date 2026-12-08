@@ -1,0 +1,19 @@
+:20C::CORP//VN201193
+:20C::SEME//VN20119301
+:23G:NEWM
+:22F::CAEV//BONU
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN000000CTP8
+:98A::RDTE//20261021
+:16S:USECU
+:92D::NEWO//1,/5,
+:92D::RTUN//1,/5,
+:16R:ADDINFO
+:70E::ADTX//RATIO: 5:1 (Người sở hữu 05 (năm) cổ phiếu sẽ được nhận thêm 01 (một) cổ phiếu mới); TRADED ON HNX; VSDC NOTICE: Nhận cổ phiếu phát hành do thực hiện tăng vốn cổ phần từ nguồn vốn chủ sở hữu
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 201193 — see source page for original.

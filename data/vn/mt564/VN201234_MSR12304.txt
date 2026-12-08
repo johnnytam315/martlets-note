@@ -1,0 +1,24 @@
+:20C::CORP//VN201234
+:20C::SEME//VN20123401
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN0MSR123040
+:98A::RDTE//20261030
+:98A::PAYD//20261116
+:16S:USECU
+:16R:CAOPTN
+:13A::CAON//001
+:22F::CAOP//CASH
+:17B::DFLT//Y
+:92F::INTR//VND5835068,493
+:16S:CAOPTN
+:16R:ADDINFO
+:70E::ADTX//TRADED ON Trái phiếu riêng lẻ; VSDC NOTICE: Thanh toán lãi kỳ 06 (từ và bao gồm ngày 14/05/2026 đến và không bao gồm ngày 14/11/2026)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 201234 — see source page for original.

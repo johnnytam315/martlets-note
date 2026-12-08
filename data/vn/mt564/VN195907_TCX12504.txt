@@ -1,0 +1,17 @@
+:20C::CORP//VN195907
+:20C::SEME//VN19590701
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN0TCX125048
+:98A::RDTE//20260610
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON Trái phiếu riêng lẻ; VSDC NOTICE: Thanh toán lãi kỳ 1 (từ và bao gồm ngày 25/12/2025 đến và không bao gồm ngày 25/6/2026)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 195907 — see source page for original.

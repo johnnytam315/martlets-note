@@ -1,0 +1,18 @@
+:20C::CORP//VN202231
+:20C::SEME//VN20223101
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN0MBB125299
+:98A::RDTE//20261126
+:98A::PAYD//20261217
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON Trái phiếu riêng lẻ; VSDC NOTICE: Thanh toán lãi trái phiếu kỳ 2 (từ và bao gồm ngày 17/6/2026 đến nhưng không bao gồm ngày 17/12/2026)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement — see source page for original.
+
+SOURCE: VSDC announcement 202231 — see source page for original.
