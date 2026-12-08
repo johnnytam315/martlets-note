@@ -86,8 +86,8 @@ document.addEventListener('DOMContentLoaded',themeInit);
         <div onclick="setMarket('nz')"><b>New Zealand — NZX</b></div>
         <div onclick="setMarket('hk')"><b>Hong Kong — HKEX</b></div>
         <div onclick="setMarket('vn')"><b>Vietnam — VSDC</b></div>
+        <div onclick="setMarket('cn')"><b>China — cninfo</b></div>
         <div class="planned"><b>Singapore — SGX</b> <span class="mktag">planned</span></div>
-        <div class="planned"><b>China — Shanghai (SSE) + Shenzhen (SZSE)</b> <span class="mktag">planned</span></div>
         <div class="planned"><b>Japan — Tokyo Stock Exchange</b> <span class="mktag">planned</span></div>
         <div class="planned"><b>South Korea — KRX</b> <span class="mktag">planned</span></div>
         <div class="planned"><b>Taiwan — TWSE</b> <span class="mktag">planned</span></div>
@@ -261,10 +261,10 @@ const EV=()=>DATA.events.filter(e=>{const meet=e.event_kind==="meeting"||e.event
 const ASX_CO="https://www.asx.com.au/markets/company/";
 const NZX_CO="https://www.nzx.com/companies/";   // owner: ISIN + company name live on the NZX individual security page
 const HK_CO="https://www.hkex.com.hk/Market-Data/Securities-Prices/Equities/Equities-Quote?sc_lang=en&sym=";
-let MARKET=(()=>{const m=new URLSearchParams(location.search).get("m");return(m==="nz"||m==="hk"||m==="vn")?m:"au";})();
-const DP=()=>MARKET==="nz"?"data/nz/":MARKET==="hk"?"data/hk/":MARKET==="vn"?"data/vn/":"data/";
+let MARKET=(()=>{const m=new URLSearchParams(location.search).get("m");return(m==="nz"||m==="hk"||m==="vn"||m==="cn")?m:"au";})();
+const DP=()=>MARKET==="nz"?"data/nz/":MARKET==="hk"?"data/hk/":MARKET==="vn"?"data/vn/":MARKET==="cn"?"data/cn/":"data/";
 const SEC_URL=()=>MARKET==="nz"?NZX_CO:MARKET==="hk"?HK_CO:MARKET==="vn"?"":ASX_CO;
-const TK=(e)=>MARKET==="vn"?`<td class="tk">${e.ticker}</td>`:`<td class="tk"><a href="${SEC_URL()}${encodeURIComponent(e.ticker)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${e.ticker}</a></td>`;
+const TK=(e)=>(MARKET==="vn"||MARKET==="cn")?`<td class="tk">${e.ticker}</td>`:`<td class="tk"><a href="${SEC_URL()}${encodeURIComponent(e.ticker)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${e.ticker}</a></td>`;
 function setMarket(m){location.href="index.html"+(m==="au"?"":"?m="+m);}
 const MEET_HEAD=`<tr>
       <th onclick="sortCol('announced_date')">Announced <i class="sarrow"></i></th>
@@ -374,7 +374,7 @@ async function boot(){
     return;
   }
   const run=DATA.scrape_runs&&DATA.scrape_runs[0];
-  document.getElementById("mkBtn").textContent=(MARKET==="nz"?"New Zealand":MARKET==="hk"?"Hong Kong":MARKET==="vn"?"Vietnam":"Australia")+" ▾";
+  document.getElementById("mkBtn").textContent=(MARKET==="nz"?"New Zealand":MARKET==="hk"?"Hong Kong":MARKET==="vn"?"Vietnam":MARKET==="cn"?"China":"Australia")+" ▾";
   document.getElementById("strip").innerHTML=
     `Last Updated: <b>${(DATA.generated_at||"").replace("T"," ").slice(0,16)||"—"}</b>`;
   if(new URLSearchParams(location.search).get("view")==="meet") SCOPE="meet";
@@ -462,12 +462,12 @@ async function detail(tr,e){
   document.querySelectorAll("tr.detail").forEach(r=>r.remove());
   const row=document.createElement("tr"); row.className="detail";
   const cell=document.createElement("td"); cell.colSpan=document.querySelectorAll("#evTable thead tr:first-child th").length;
-  const file=`${DP()}mt564/${e.mtfile||((MARKET==="nz"?"NZ":MARKET==="hk"?"HK":MARKET==="vn"?"VN":"")+e.ann_id+"_"+e.ticker+".txt")}`;
-  const ex=MARKET==="nz"?"NZX":MARKET==="hk"?"HKEXnews":MARKET==="vn"?"VSDC":"ASX";
+  const file=`${DP()}mt564/${e.mtfile||((MARKET==="nz"?"NZ":MARKET==="hk"?"HK":MARKET==="vn"?"VN":MARKET==="cn"?"CN":"")+e.ann_id+"_"+e.ticker+".txt")}`;
+  const ex=MARKET==="nz"?"NZX":MARKET==="hk"?"HKEXnews":MARKET==="vn"?"VSDC":MARKET==="cn"?"cninfo":"ASX";
   cell.innerHTML=`Source: ${ex} announcement ${e.ann_id} — <a href="${e.source_page}" target="_blank" rel="noopener">view at ${ex} ↗</a> &nbsp; <button class="btn" onclick="copyMsg(this)">⧉ Copy message</button>`+
     (SCOPE==="meet"
       ? (e.meeting_date?`<br>Meeting date: <b>${d8(e.meeting_date)}</b>`:"")+(e.summary_note?` — ${e.summary_note}`:"")
-      : (MARKET==="nz"||MARKET==="vn"
+      : (MARKET==="nz"||MARKET==="vn"||MARKET==="cn"
         ? ""
         : `<br>Dividend character: <b>${e.divi_freq?FREQ[e.divi_freq]:"not stated in the announcement"}</b>`+
         (e.declared_period?` — declared on the form as relating to <i>${e.declared_period==="none_specific"?"no specific period within the financial year":e.declared_period}</i>`:""))+
