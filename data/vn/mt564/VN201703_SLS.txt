@@ -16,7 +16,7 @@
 :92F::GRSS//VND10000
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//RATIO: 100% per share (01 share entitles to 10.000 VND); TRADED ON HNX; VSDC NOTICE: Cash dividend
+:70E::ADTX//RATIO: 100% per share (01 share entitles to 10.000 VND); TRADED ON HNX; VSDC NOTICE: Payment of 2025-2026 cash dividend
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

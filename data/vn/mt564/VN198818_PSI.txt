@@ -16,7 +16,7 @@
 :98A::MEET//20260912
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//SHAREHOLDERS MEETING; TRADED ON HNX; VSDC NOTICE: Attendance at extraordinary general meeting of shareholders year 2026
+:70E::ADTX//SHAREHOLDERS MEETING; TRADED ON HNX; VSDC NOTICE: 2026 Extraordinary General Meeting
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

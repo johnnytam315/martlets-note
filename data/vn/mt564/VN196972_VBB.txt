@@ -11,7 +11,7 @@
 :92D::NEWO//10,/100,
 :92D::RTUN//10,/100,
 :16R:ADDINFO
-:70E::ADTX//RATIO: 100:10 (shareholder holding 100 share will additionally receive 10 share new)); TRADED ON UpCOM; VSDC NOTICE: Shares issued to capitalise equity reserves
+:70E::ADTX//RATIO: 100:10 (shareholder holding 100 share will additionally receive 10 share new)); TRADED ON UpCOM; VSDC NOTICE: Share issuance for raising share capital from owner's equity
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

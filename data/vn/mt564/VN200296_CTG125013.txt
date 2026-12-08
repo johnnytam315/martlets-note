@@ -16,7 +16,7 @@
 :92F::INTR//VND3484,521
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON HNX; VSDC NOTICE: Payment of bond interest period 3 (from 16/4/2026 , nhung excluding 16/10/2026)
+:70E::ADTX//TRADED ON HNX; VSDC NOTICE: 3rd Payment of Bond Interest (from 16/10/2026 to 16/10/2026 exclusive)
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

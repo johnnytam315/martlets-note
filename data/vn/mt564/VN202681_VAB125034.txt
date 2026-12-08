@@ -16,7 +16,7 @@
 :92F::INTR//VND7700
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON HNX; VSDC NOTICE: Payment of interest interest period thu 01 tinh from (and bao gom) 12/12/2025 (nhung excluding) 12/12/2026
+:70E::ADTX//TRADED ON HNX; VSDC NOTICE: 1st Payment of Bond Interest from 12/12/2025 inclusive to 12/12/2026 exclusive - Executive rate: VND 7,700 per bond. - Bond interest is calculated according to the following formula = Interest accrued during the interest period = Bond par value 7.7 (%/annum) 365/365 (days); rounded up to 3 decimal places. + The total amount of bond interest actually received by the bondholder is rounded to the whole number (if the first dp is equal to or greater than 5, the amount is 
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

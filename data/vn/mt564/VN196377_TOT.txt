@@ -11,7 +11,7 @@
 :92D::NEWO//13,/100,
 :92D::RTUN//13,/100,
 :16R:ADDINFO
-:70E::ADTX//RATIO: 100:13 (holders of 100 share(s) receive 13 new share(s)); TRADED ON HNX; VSDC NOTICE: Cash dividend for year 2025 and in share
+:70E::ADTX//RATIO: 100:13 (holders of 100 share(s) receive 13 new share(s)); TRADED ON HNX; VSDC NOTICE: Payment of 2025 cash and stock dividend a. Payment of 2025 cash dividend
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

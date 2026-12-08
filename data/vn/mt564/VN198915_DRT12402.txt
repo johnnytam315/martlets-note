@@ -15,7 +15,7 @@
 :92F::INTR//VND5206849,315
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Payment of bond interest period 4 (from and including 28/02/2026 up to but excluding 28/8/2026, interest accrual days 181 date)
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: 4th interest payment (from 28/02/2026 inclusive to 28/8/2026 exclusive, interest calculation period: 181 days) - Interest payment: VND 5,206,849.315/bond + The bond interest is calculated according to the formula: VND 100,000,000 x 10.5% x 181/365 days, rounded to 3 dp; + The total amount of bond interest will be rounded to the whole number (if the first dp is equal to or greater than 5, then the number is rounded up; if the first dp is less than 5
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

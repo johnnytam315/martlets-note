@@ -16,7 +16,7 @@
 :92F::GRSS//VND8000
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//RATIO: 80% per share (1 share entitles to 8.000 VND), in due to:; TRADED ON HOSE; VSDC NOTICE: advance payment dividend in cash round 1 year 2026 and pay phan dividend in cash remaining year 2025
+:70E::ADTX//RATIO: 80% per share (1 share entitles to 8.000 VND), in due to:; TRADED ON HOSE; VSDC NOTICE: 1st Advance Payment of 2026 Cash Dividend and Residual Payment of 2025 cash dividend
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

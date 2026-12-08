@@ -11,7 +11,7 @@
 :98A::RDTE//20261130
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//VSDC NOTICE: Settlement of warrants upon expiry; REDEMPTION PRICE CALCULATED AND ANNOUNCED BY THE ISSUER (not stated on notice)
+:70E::ADTX//VSDC NOTICE: Covered Warrant Exercising at Maturity 2. Details: a. For in-the-money covered warrants: - Finalizing the list of covered warrant holders: VSDC shall finalize the list of covered warrant holders on the record date mentioned above. The list of holders will be sent to Depository Members (DMs) in electronic format on the business day immediately following the Record Date. - Confirming the list of covered warrant holders: DMs shall reconcile the information in the covered warrant holder
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

@@ -11,7 +11,7 @@
 :92D::NEWO//1,1125,/100,
 :92D::RTUN//1,1125,/100,
 :16R:ADDINFO
-:70E::ADTX//RATIO: 100 : 1,1125 (tuong duong 1.000.000 : 11.125) (shareholder holding 100 share will additionally receive 1,1125 share new).; TRADED ON HNX; VSDC NOTICE: Dividend payable in shares
+:70E::ADTX//RATIO: 100 : 1,1125 (tuong duong 1.000.000 : 11.125) (shareholder holding 100 share will additionally receive 1,1125 share new).; TRADED ON HNX; VSDC NOTICE: Payment of 2025 stock dividend
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

@@ -15,7 +15,7 @@
 :98C::RDTE//20261104
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//SHAREHOLDERS MEETING; TRADED ON UpCOM; VSDC NOTICE: Attendance at extraordinary general meeting of shareholders round 02 year 2026
+:70E::ADTX//SHAREHOLDERS MEETING; TRADED ON UpCOM; VSDC NOTICE: 2nd 2026 Extraordinary General Meeting
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

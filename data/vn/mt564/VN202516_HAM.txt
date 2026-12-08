@@ -13,7 +13,7 @@
 :16S:USECU
 :92D::NEWO//03,/10,
 :16R:ADDINFO
-:70E::ADTX//RATIO: 10:03 (01 share get enjoy 01 right(s), 10 right(s) get purchase 03 share new); SUBSCRIPTION 20261127 TO 20261228; RIGHTS TRANSFER 20261127 TO 20261224; TRADED ON UpCOM; VSDC NOTICE: execution right(s) purchase share additional offering to the public for existing shareholders
+:70E::ADTX//RATIO: 10:03 (01 share get enjoy 01 right(s), 10 right(s) get purchase 03 share new); SUBSCRIPTION 20261127 TO 20261228; RIGHTS TRANSFER 20261127 TO 20261224; TRADED ON UpCOM; VSDC NOTICE: Right Issue to existing shareholders + Right code: MIRHAM261 + ISIN code: VNMIRHAM2610 (Effective date of code allocation: 27/11/2026; effective date of code cancellation: 31/12/2026) + Planned quantity of issued shares: 4,481,114 shares + Issue price: 10,000 VND/share + Execution rate: 10:03 (shareholders are
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

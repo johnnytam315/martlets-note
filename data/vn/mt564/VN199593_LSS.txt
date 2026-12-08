@@ -15,7 +15,7 @@
 :98C::RDTE//20260911
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//SHAREHOLDERS MEETING; TRADED ON HOSE; VSDC NOTICE: Attendance at annual general meeting of shareholders for financial year from 01/07/2026 - 30/06/2027
+:70E::ADTX//SHAREHOLDERS MEETING; TRADED ON HOSE; VSDC NOTICE: Attending the Annual General Meeting for the fiscal year from 01/07/2026 to 30/06/2027
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

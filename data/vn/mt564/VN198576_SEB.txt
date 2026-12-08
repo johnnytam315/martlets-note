@@ -15,7 +15,7 @@
 :92F::GRSS//VND1800
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//RATIO: 18% per share (01 share entitles to 1.800 VND).; TRADED ON HNX; VSDC NOTICE: advance payment dividend round 02 year 2026
+:70E::ADTX//RATIO: 18% per share (01 share entitles to 1.800 VND).; TRADED ON HNX; VSDC NOTICE: 2nd Advance Payment of 2026 Cash Dividend
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

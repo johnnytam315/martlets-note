@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 14:07",
+ "generated": "2026-12-08 15:07",
  "markets": [
   {
    "key": "au",
@@ -135,7 +135,7 @@
     "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar"
    ],
    "note": "ASX may declare extra Non-Business Days; this page is re-fetched every autoupdate tick.",
-   "fetched": "2026-12-08 14:07"
+   "fetched": "2026-12-08 15:07"
   },
   {
    "key": "nz",
@@ -348,7 +348,7 @@
     "https://api.nzx.com/public/announcement/484808/attachment/482895/484808-482895.pdf"
    ],
    "note": "NZXO MEMO PDFs; new memos discovered via NZX market announcement list pages.",
-   "fetched": "2026-12-08 14:07"
+   "fetched": "2026-12-08 15:07"
   },
   {
    "key": "hk",
@@ -447,7 +447,7 @@
     "https://www.hkex.com.hk/-/media/HKEX-Market/Mutual-Market/Stock-Connect/Reference-Materials/Trading-Hour,-Trading-and-Settlement-Calendar/2026-Calendar_csv_e.csv"
    ],
    "note": "Circular PDFs give names; Stock Connect CSVs give dates for future years automatically. Typhoon suspensions are NOT in these static calendars.",
-   "fetched": "2026-12-08 14:07"
+   "fetched": "2026-12-08 15:07"
   }
  ]
 }

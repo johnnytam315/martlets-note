@@ -9,7 +9,7 @@
 :98A::RDTE//20260806
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Payment of corporate bond interest period 10 (from 19/02/2026 , nhung excluding 19/8/2026) and principal bond
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: 10th Payment of Bond Interest (from 19/02/2026 inclusive to 19/8/2026 exclusive)
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

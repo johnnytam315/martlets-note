@@ -11,7 +11,7 @@
 :92D::NEWO//58,/1000,
 :92D::RTUN//58,/1000,
 :16R:ADDINFO
-:70E::ADTX//RATIO: 5,8% (holders of 1000 share(s) receive 58 new share(s)); TRADED ON HNX; VSDC NOTICE: Dividend payable in shares
+:70E::ADTX//RATIO: 5,8% (holders of 1000 share(s) receive 58 new share(s)); TRADED ON HNX; VSDC NOTICE: Payment of 2025 Stock Dividend
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

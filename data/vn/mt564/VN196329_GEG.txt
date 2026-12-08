@@ -11,7 +11,7 @@
 :92D::NEWO//05,/100,
 :92D::RTUN//05,/100,
 :16R:ADDINFO
-:70E::ADTX//RATIO: + for ordinary shares: 100:5 (holders of 100 share(s) receive 05 new share(s));; TRADED ON HOSE; VSDC NOTICE: Dividend payable in shares for shareholder holding ordinary shares
+:70E::ADTX//RATIO: + for ordinary shares: 100:5 (holders of 100 share(s) receive 05 new share(s));; TRADED ON HOSE; VSDC NOTICE: Payment of 2025 Stock Dividend for shareholders owning common shares
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

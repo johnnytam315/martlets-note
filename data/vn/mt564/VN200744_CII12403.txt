@@ -10,7 +10,7 @@
 :98A::PAYD//20261026
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Payment of bond interest period 04 (from and including 25/4/2026 up to but excluding 25/10/2026)
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: 4th Payment of Bond Interest (from 25/04/2026 inclusive to 25/10/2026 exclusive) - Interest rate: 10.4%/year
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

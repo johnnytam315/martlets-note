@@ -15,7 +15,7 @@
 :98C::RDTE//20260602
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//SHAREHOLDERS MEETING; TRADED ON HOSE; VSDC NOTICE: record-date registration for Attendance at general meeting of fund unitholders extraordinary of Fund Dau from Tang truong Thien Viet 3
+:70E::ADTX//SHAREHOLDERS MEETING; TRADED ON HOSE; VSDC NOTICE: Finalizing the list of attendees for the Extraordinary Investor Meeting
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

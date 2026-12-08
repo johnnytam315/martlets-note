@@ -9,7 +9,7 @@
 :98A::RDTE//20260817
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//RATIO: -; TRADED ON HOSE; VSDC NOTICE: Dividend payable in shares year 2024
+:70E::ADTX//RATIO: -; TRADED ON HOSE; VSDC NOTICE: Payment of 2024 Stock Dividend - Execution ratio: 10:2 (Holders of 10 shares will receive 2 new shares). - Principle of rounding and handling fractional shares: The number of shares issued for the dividend payment will be rounded down to the whole number; any fractional portion (if any) will be cancelled. Example: On the record date, shareholder Nguyen document A holds 253 shares and is thus entitled to receive 2 additional shares. Accordingly, the number o
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

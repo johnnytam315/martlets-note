@@ -10,7 +10,7 @@
 :98A::PAYD//20261126
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Payment of interest period 01 (from 26/8/2026 to nhung excluding 26/11/2026)
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: 1st Payment of Bond Interest (from 26/8/2026 inclusive to 26/11/2026 exclusive)
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

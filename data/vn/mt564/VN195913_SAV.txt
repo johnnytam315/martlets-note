@@ -16,7 +16,7 @@
 :92F::GRSS//VND1000
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//RATIO: 10% per share (01 share entitles to 1.000 VND); TRADED ON HOSE; VSDC NOTICE: Cash dividend year 2025; share issue to execution capitalise equity reserves
+:70E::ADTX//RATIO: 10% per share (01 share entitles to 1.000 VND); TRADED ON HOSE; VSDC NOTICE: Payment of 2025 Cash Dividend and Share Issuance due to Raising Share Capital from Owner's Equity 1. Payment of 2025 Cash Dividend
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

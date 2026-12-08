@@ -15,7 +15,7 @@
 :98C::RDTE//20260702
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//SHAREHOLDERS MEETING; TRADED ON HOSE; VSDC NOTICE: Convening annual general meeting of shareholders year 2026
+:70E::ADTX//SHAREHOLDERS MEETING; TRADED ON HOSE; VSDC NOTICE: 2026 Annual General Meeting
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

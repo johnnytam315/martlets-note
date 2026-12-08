@@ -16,7 +16,7 @@
 :92F::INTR//VND5780000
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Payment of bond interest period 5 (from and including 22/12/2025 up to but excluding 22/12/2026)
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: 5th Payment of Bond Interest (from 22/12/2025 inclusive to 22/12/2026 exclusive)
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

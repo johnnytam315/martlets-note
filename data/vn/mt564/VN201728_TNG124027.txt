@@ -10,7 +10,7 @@
 :98A::PAYD//20261125
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//TRADED ON HNX; VSDC NOTICE: Payment of interest period 8 (from and including 25/8/2026 up to but excluding 25/11/2026)
+:70E::ADTX//TRADED ON HNX; VSDC NOTICE: 8th Payment of Bond Interest (from 25/8/2026 inclusive to 25/11/2026 exclusive)
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

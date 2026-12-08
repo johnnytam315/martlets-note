@@ -15,7 +15,7 @@
 :92F::INTR//VND100000000
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Payment of interest period 1 (from and including 30/12/2025 up to but excluding 30/6/2026)
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: 1st Payment of Bond Interest (from 30/12/2025 inclusive to 30/6/2026 exclusive) - Bond interest is calculated as follows: 100,000,000 VND x 7.025% x 182 days / 365 days = 3,502,876.71233 , rounded to 5 decimal places; +The total amount of bond interest actually received by the bondholder will be rounded to the whole number (if the first decimal is equal to or greater than 5, the amount is rounded up; if the first decimal is less than 5 then the fra
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

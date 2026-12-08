@@ -11,7 +11,7 @@
 :92D::NEWO//49,/100,
 :92D::RTUN//49,/100,
 :16R:ADDINFO
-:70E::ADTX//RATIO: 100:49 (holders of 100 share(s) receive 49 new share(s)).; TRADED ON UpCOM; VSDC NOTICE: Shares issued to capitalise equity reserves
+:70E::ADTX//RATIO: 100:49 (holders of 100 share(s) receive 49 new share(s)).; TRADED ON UpCOM; VSDC NOTICE: Share Issuance for raising share capital from owner's equity - Execution ratio: 100:49 (shareholders owning 100 shares will receive 49 new shares). - Principle of rounding, handling fractional shares (if any): The number of shares additionally issued will be rounded down to the whole number, the fractional shares (if any) will be removed. For example: Shareholder A owns 102 shares. Based on the 100:49
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

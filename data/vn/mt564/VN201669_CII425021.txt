@@ -16,7 +16,7 @@
 :92F::INTR//VND2369,315
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON HNX; VSDC NOTICE: Payment of bond interest period 05 (from and including 18/08/2026 up to but excluding 18/11/2026)
+:70E::ADTX//TRADED ON HNX; VSDC NOTICE: 5th Payment of Bond Interest (from 18/08/2026 inclusive to 18/11/2026 exclusive) - Interest rate: 9.4%/year
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

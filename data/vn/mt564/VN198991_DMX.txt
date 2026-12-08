@@ -15,7 +15,7 @@
 :92F::GRSS//VND4000
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//RATIO: -; TRADED ON HOSE; VSDC NOTICE: Cash dividend from loi nhuan after thue not yet phan phoi theo BCTC kiem toan 2025
+:70E::ADTX//RATIO: -; TRADED ON HOSE; VSDC NOTICE: Payment of cash dividend from undistributed after-tax profits according to 2025 audited financial statements Payment rate: 40%/share (4,000 VND per share) Payment time: 26/08/2026 Payment place: - The holders whose shares have been deposited will receive dividend at the depository member where they opened depository account. - The holders whose shares have not been deposited: the holders will make dividend procedure at The business address of Dien May Xanh 
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

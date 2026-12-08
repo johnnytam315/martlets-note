@@ -15,7 +15,7 @@
 :92F::INTR//VND7600
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON HNX; VSDC NOTICE: Payment of interest interest period thu 01 (tinh from and including 13/8/2025 up to but excluding 13/8/2026)
+:70E::ADTX//TRADED ON HNX; VSDC NOTICE: 1st Payment of Bond Interest (from 13/8/2025 inclusive to 13/8/2026 exclusive)
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

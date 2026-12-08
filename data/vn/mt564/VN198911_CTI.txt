@@ -11,7 +11,7 @@
 :92D::NEWO//10,/100,
 :92D::RTUN//10,/100,
 :16R:ADDINFO
-:70E::ADTX//RATIO: 100:10 (holders of 100 share will get receive 10 share new); TRADED ON HOSE; VSDC NOTICE: Dividend payable in shares
+:70E::ADTX//RATIO: 100:10 (holders of 100 share will get receive 10 share new); TRADED ON HOSE; VSDC NOTICE: Payment of 2025 Stock Dividend - Execution ratio: 100:10 (Holders of 100 shares will receive 10 new shares). - Rounding method and treatment of fractional shares (if any): The number of shares issued for the dividend payment will be rounded down to the nearest whole number; any fractional portion (if any) will be cancelled. Example: On the record date, shareholder Nguyen document A holds 106 shares a
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

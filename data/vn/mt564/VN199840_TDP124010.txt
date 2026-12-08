@@ -9,7 +9,7 @@
 :98A::RDTE//20260916
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//TRADED ON HNX; VSDC NOTICE: Payment of corporate bond interest interest period thu 10 (from and including 29/6/2026 up to but excluding 29/9/2026)
+:70E::ADTX//TRADED ON HNX; VSDC NOTICE: 10th Payment of Interest (from 29/6/2026 inclusive to 29/9/2026 exclusive)
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

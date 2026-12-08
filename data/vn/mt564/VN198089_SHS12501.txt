@@ -15,7 +15,7 @@
 :92F::INTR//VND103967123,29
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: payment principal at date expiry and interest bond period 2 (from and including 14/2/2026 up to but excluding 14/8/2026)
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Payment of principal at maturity and bond interest for the 2nd term (from 14/2/2026 inclusive to 14/8/2026 exclusive)
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

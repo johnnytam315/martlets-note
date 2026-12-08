@@ -15,7 +15,7 @@
 :92F::INTR//VND105880
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON HNX; VSDC NOTICE: Payment of interest and principal bond due to repurchase toan bo bond early
+:70E::ADTX//TRADED ON HNX; VSDC NOTICE: Payment of Bond Interest and Principal due to redemption before maturity - Expected number of securities to be redeemed: 20,000,000 bonds,
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

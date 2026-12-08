@@ -15,7 +15,7 @@
 :98C::RDTE//20260707
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; TRADED ON HNX; VSDC NOTICE: written consultation of shareholders
+:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; TRADED ON HNX; VSDC NOTICE: Postal ballot
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

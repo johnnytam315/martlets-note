@@ -15,7 +15,7 @@
 :98C::RDTE//20260630
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; TRADED ON Private placement bonds; VSDC NOTICE: execution consultation holders of Corporate bonds in document
+:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; TRADED ON Private placement bonds; VSDC NOTICE: Postal Ballot of bondholders
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

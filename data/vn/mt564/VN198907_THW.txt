@@ -15,7 +15,7 @@
 :98C::RDTE//20260827
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; TRADED ON UpCOM; VSDC NOTICE: written consultation of shareholders
+:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; TRADED ON UpCOM; VSDC NOTICE: Postal ballot - Execution ratio: 1:1 (01 share 01 voting right) - Execution time: September 2026, tentatively. The specific official date will be determined and announced on the Company's website; additionally, a letter seeking shareholder opinion will be sent in accordance with regulations. - Execution venue: Business location of Tan Hoa Water Supply Joint stock company No. 1392 Vo document Kiet, Binh cash Ward, Ho pay Minh Cit
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

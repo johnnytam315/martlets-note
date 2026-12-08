@@ -15,7 +15,7 @@
 :92F::INTR//VND6680
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON HNX; VSDC NOTICE: Payment of corporate bond interest period 02 (from and including 14/8/2025 up to but excluding 14/8/2026)
+:70E::ADTX//TRADED ON HNX; VSDC NOTICE: 2nd Payment of Interest (from 14/8/2025 inclusive to 14/8/2026 exclusive)
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

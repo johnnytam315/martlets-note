@@ -9,7 +9,7 @@
 :98A::RDTE//20260918
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//RATIO: 10% per share (holders of 100 share will get receive 10 share new); TRADED ON HOSE; VSDC NOTICE: Dividend payable in shares year 2025
+:70E::ADTX//RATIO: 10% per share (holders of 100 share will get receive 10 share new); TRADED ON HOSE; VSDC NOTICE: Payment of 2025 Stock Dividend
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

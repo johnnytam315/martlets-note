@@ -12,7 +12,7 @@
 :98A::EXPI//20261104
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//RATIO: -; SUBSCRIPTION 20261015 TO 20261104; RIGHTS TRANSFER 20261015 TO 20261028; TRADED ON UpCOM; VSDC NOTICE: execution right(s) purchase share additional offering for existing shareholders round 1
+:70E::ADTX//RATIO: -; SUBSCRIPTION 20261015 TO 20261104; RIGHTS TRANSFER 20261015 TO 20261028; TRADED ON UpCOM; VSDC NOTICE: 1st Right Issue + Right code: MIRPGB261 + ISIN code: VNMIRPGB2617 (Effective date of code allocation: 15/10/2026 ; effective date of code cancellation: 09/11/2026 ) + Planned quantity of issued shares: 150,000,000 shares + Issue price: VND 10,000/share + Execution rate: 100,000 : 20,472 (shareholders are entitled to 1 right for each share that they own and to buy 20,472 new shares for
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

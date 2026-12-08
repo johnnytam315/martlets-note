@@ -16,7 +16,7 @@
 :92F::GRSS//VND1250
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//RATIO: 12,5% per share (01 share entitles to 1.250 VND); TRADED ON HOSE; VSDC NOTICE: Attendance at annual general meeting of shareholders year 2026, pay advance payment dividend in cash round 2 year 2026
+:70E::ADTX//RATIO: 12,5% per share (01 share entitles to 1.250 VND); TRADED ON HOSE; VSDC NOTICE: 2026 Annual General Meeting, 2nd Advance Payment of 2026 Cash Dividend 1. 2026 Annual General Meeting
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

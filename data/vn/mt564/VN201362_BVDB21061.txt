@@ -16,7 +16,7 @@
 :92F::INTR//VND101100
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Specialised bonds; VSDC NOTICE: Payment of bond principal and interest year 2026
+:70E::ADTX//TRADED ON Specialised bonds; VSDC NOTICE: Payment of 2026 Principal and Bond Interest
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

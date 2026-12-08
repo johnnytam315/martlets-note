@@ -15,7 +15,7 @@
 :98C::RDTE//20261009
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; TRADED ON Private placement bonds; VSDC NOTICE: consultation holders of bond in document
+:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; TRADED ON Private placement bonds; VSDC NOTICE: Postal ballot of bondholders Execution rate:1 bond - 1 voting right - Execution time: From September 2026 to October 2026 tentatively - Execution venue: Bondholders send ballots to Shinhan Securities Vietnam, Level 18, The Mett building, 15 Tran Bach Dang, Anh Khanh ward , Hochiminh city - Content: Approval of issues within the authority of the bondholders Depository members (DMs) are requested to compare the s
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

@@ -11,7 +11,7 @@
 :92D::NEWO//45,/100,
 :92D::RTUN//45,/100,
 :16R:ADDINFO
-:70E::ADTX//RATIO: 100:45 (holders of 100 share(s) receive 45 new share(s)); TRADED ON HOSE; VSDC NOTICE: receive share issue due to execution capitalise equity reserves
+:70E::ADTX//RATIO: 100:45 (holders of 100 share(s) receive 45 new share(s)); TRADED ON HOSE; VSDC NOTICE: Receipt of shares issued for increasing share capital from owner's equity
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

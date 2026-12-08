@@ -13,7 +13,7 @@
 :16S:USECU
 :92D::NEWO//1,/1,
 :16R:ADDINFO
-:70E::ADTX//RATIO: 1:1 (01 share get enjoy 01 right(s) purchase, 01 right(s) purchase get purchase 01 share new); SUBSCRIPTION 20261110 TO 20261207; RIGHTS TRANSFER 20261110 TO 20261202; TRADED ON HNX; VSDC NOTICE: execution right(s) purchase share
+:70E::ADTX//RATIO: 1:1 (01 share get enjoy 01 right(s) purchase, 01 right(s) purchase get purchase 01 share new); SUBSCRIPTION 20261110 TO 20261207; RIGHTS TRANSFER 20261110 TO 20261202; TRADED ON HNX; VSDC NOTICE: Right issue - Right code: MIRPRC261 - ISIN code: VNMIRPRC2613 (Effective date of code allocation: 10/11/2026 ; effective date of code cancellation: 10/12/2026 ) - Planned quantity of issued shares: 6,199,698 shares - Issue price: VND11,500 per share
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

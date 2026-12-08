@@ -16,7 +16,7 @@
 :92F::INTR//VND1000000000
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Early corporate bond redemption of Convening issue
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Bond redemption before maturity - Number of securities to be redeemed: 600 bonds, equal to the face value of 600,000,000,000 VND
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

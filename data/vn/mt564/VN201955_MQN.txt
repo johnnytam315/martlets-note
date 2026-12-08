@@ -11,7 +11,7 @@
 :92D::NEWO//13,5,/100,
 :92D::RTUN//13,5,/100,
 :16R:ADDINFO
-:70E::ADTX//RATIO: 100:13,5 (holders of 100 share(s) receive 13,5 new share(s)); TRADED ON UpCOM; VSDC NOTICE: Dividend payable in shares year 2025
+:70E::ADTX//RATIO: 100:13,5 (holders of 100 share(s) receive 13,5 new share(s)); TRADED ON UpCOM; VSDC NOTICE: Payment of 2025 Stock Dividend
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

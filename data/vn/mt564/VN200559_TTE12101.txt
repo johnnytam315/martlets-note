@@ -10,7 +10,7 @@
 :98A::PAYD//20261019
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: payment principal and interest bond period 10 (from and excluding 19/4/2026 to and bao gom 19/10/2026)
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: 10th Payment of Bond Principal and Interest (from 19/4/2026 inclusive to 19/10/2026 exclusive)
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

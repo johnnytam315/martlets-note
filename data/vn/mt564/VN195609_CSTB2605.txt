@@ -11,7 +11,7 @@
 :98A::RDTE//20260629
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//VSDC NOTICE: Settlement of warrants upon expiry; REDEMPTION PRICE CALCULATED AND ANNOUNCED BY THE ISSUER (not stated on notice)
+:70E::ADTX//VSDC NOTICE: Covered Warrant Exercising at Maturity - Settlement price: to be calculated and announced by the Securities Registering Institution - Payment date: 06/7/2026 - Payment place: + The holders whose covered warrants have been deposited will receive payment at the depository member where they opened depository account. + Undeposited covered warrants: not applicable Depository members (DMs) are requested to compare the securities holders information in the List generated and sent in the f
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

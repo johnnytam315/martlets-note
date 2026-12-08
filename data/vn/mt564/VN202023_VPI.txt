@@ -11,7 +11,7 @@
 :92D::NEWO//1,/10,
 :92D::RTUN//1,/10,
 :16R:ADDINFO
-:70E::ADTX//RATIO: 10:1 (holders of 10 share(s) receive 1 new share(s)); TRADED ON HOSE; VSDC NOTICE: Dividend payable in shares lan thu 2
+:70E::ADTX//RATIO: 10:1 (holders of 10 share(s) receive 1 new share(s)); TRADED ON HOSE; VSDC NOTICE: 2nd Payment of 2025 Stock Dividend
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

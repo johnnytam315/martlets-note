@@ -9,7 +9,7 @@
 :98A::RDTE//20260824
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Payment of interest period 5 (from and including 31/8/2025 up to but excluding 31/8/2026)
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: 5th Payment of bond interest (from 31/8/2025 inclusive and 31/8/2026 exclusive )
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

@@ -16,7 +16,7 @@
 :92F::GRSS//VND6000
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//RATIO: 60% per share (01 share entitles to 6.000 VND); TRADED ON HOSE; VSDC NOTICE: Cash dividend for shareholder Company from loi nhuan after thue luy ke year 2025
+:70E::ADTX//RATIO: 60% per share (01 share entitles to 6.000 VND); TRADED ON HOSE; VSDC NOTICE: Payment of cash dividend from 2025 accumulated after-tax profit
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

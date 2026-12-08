@@ -9,7 +9,7 @@
 :98A::RDTE//20260918
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//RATIO: 8%/ share (1 share entitles to 800 VND); TRADED ON HNX; VSDC NOTICE: advance payment dividend in cash round 1 year 2026
+:70E::ADTX//RATIO: 8%/ share (1 share entitles to 800 VND); TRADED ON HNX; VSDC NOTICE: 1st advanced payment of 2026 cash dividend
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

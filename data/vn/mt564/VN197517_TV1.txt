@@ -16,7 +16,7 @@
 :98A::MEET//20260810
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; TRADED ON UpCOM; VSDC NOTICE: written consultation of shareholders
+:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; TRADED ON UpCOM; VSDC NOTICE: Postal Ballot
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

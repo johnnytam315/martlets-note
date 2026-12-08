@@ -15,7 +15,7 @@
 :92F::INTR//VND3150684,932
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Payment of bond interest period 02 (from and including 16/3/2026 up to but excluding 16/6/2026)
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: 2nd Payment of Bond Interest (from 16/3/2026 inclusive to 16/6/2026 exclusive)
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

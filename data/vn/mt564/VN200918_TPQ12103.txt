@@ -16,7 +16,7 @@
 :92F::INTR//VND5113,973
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Payment of corporate bond interest in cash period 10 (from and including 21/4/2026 to and bao gom 20/10/2026)
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: 10th Payment of Bond Interest (from 21/4/2026 inclusive to 20/10/2026 exclusive)
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

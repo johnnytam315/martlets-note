@@ -16,7 +16,7 @@
 :92F::GRSS//VND2000
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//RATIO: 20% per share (01 share entitles to 2.000 VND); TRADED ON UpCOM; VSDC NOTICE: Cash dividend
+:70E::ADTX//RATIO: 20% per share (01 share entitles to 2.000 VND); TRADED ON UpCOM; VSDC NOTICE: Residual Payment of 2025 Cash Dividend
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

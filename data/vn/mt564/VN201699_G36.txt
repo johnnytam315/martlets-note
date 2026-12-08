@@ -10,7 +10,7 @@
 :98A::PAYD//20261120
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//RATIO: 4,18% per share (01 share entitles to 418 VND); TRADED ON UpCOM; VSDC NOTICE: Cash dividend from source loi nhuan not yet phan phoi to interest year 2021 and 2025
+:70E::ADTX//RATIO: 4,18% per share (01 share entitles to 418 VND); TRADED ON UpCOM; VSDC NOTICE: Payment of Cash dividend from undistributed earnings retained from 2021 and 2025
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

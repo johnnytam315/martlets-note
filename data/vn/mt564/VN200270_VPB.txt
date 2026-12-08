@@ -9,7 +9,7 @@
 :98A::RDTE//20260925
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//RATIO: 26,04104% per share (holders of 10.000.000 ordinary shares get receive 2.604.104 share new); TRADED ON HOSE; VSDC NOTICE: execution Dividend payable in shares
+:70E::ADTX//RATIO: 26,04104% per share (holders of 10.000.000 ordinary shares get receive 2.604.104 share new); TRADED ON HOSE; VSDC NOTICE: Payment of Stock Dividend
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

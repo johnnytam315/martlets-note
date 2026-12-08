@@ -12,7 +12,7 @@
 :16S:USECU
 :92D::NEWO//1,/2,
 :16R:ADDINFO
-:70E::ADTX//RATIO: 2:1 (01 share get enjoy 01 right(s), 02 right(s) get purchase 01 share new).; TRADED ON HOSE; VSDC NOTICE: execution right(s) purchase share additional offering to the public for existing shareholders
+:70E::ADTX//RATIO: 2:1 (01 share get enjoy 01 right(s), 02 right(s) get purchase 01 share new).; TRADED ON HOSE; VSDC NOTICE: right issue - Right code: MIRBVB261 - ISIN code: VNMIRBVB2614 (Effective date of code allocation: 29/9/2026; effective date of code cancellation: 22/10/2026) - Planned quantity of issued shares: 320,410,000 shares - Issue price: VND 10,000/share
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

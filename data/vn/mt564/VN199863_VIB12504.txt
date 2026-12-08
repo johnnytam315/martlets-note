@@ -15,7 +15,7 @@
 :92F::INTR//VND71750000
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Payment of bond interest period 1 from (and bao gom) 26/9/2025 to (nhung excluding) 26/9/2026
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: 1st Payment of Bond Interest (from 26/9/2025 inclusive to 26/9/2026 exclusive)
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

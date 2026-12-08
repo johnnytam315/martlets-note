@@ -11,7 +11,7 @@
 :92D::NEWO//1,/1,
 :92D::RTUN//1,/1,
 :16R:ADDINFO
-:70E::ADTX//RATIO: 1:1 (holders of 01 share(s) receive 01 new share(s)); TRADED ON HOSE; VSDC NOTICE: receive share issue due to execution capitalise equity reserves; Cash dividend
+:70E::ADTX//RATIO: 1:1 (holders of 01 share(s) receive 01 new share(s)); TRADED ON HOSE; VSDC NOTICE: Share issuance for raising share capital from owner's equity; 2nd Payment of 2025 cash dividend 1. Share issuance for raising share capital from owner's equity; 2nd Payment of 2025 cash dividend - Execution rate: 1:1 (shareholders are entitled to receive 1 new share for every share they own) - Principle of rounding and handling fractional shares: Because the exercise ratio is 1:1, fractional shares will not
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

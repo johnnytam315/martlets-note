@@ -9,7 +9,7 @@
 :98A::RDTE//20260914
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Payment of corporate bond interest period 9 (from and including 30/3/2026 up to but excluding 30/9/2026) of bond TDR12203
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: 9th Payment of Bond Interest (from 30/3/2026 inclusive to 30/9/2026 exclusive) of TDR12203 bond
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

@@ -10,7 +10,7 @@
 :98A::PAYD//20260630
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Payment of bond interest period 04 (from and including 30/03/2026 up to but excluding 30/06/2026
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: 4th Payment of Bond Interest (from 30/03/2026 inclusive to 30/06/2026 exclusive) - Payment rate: VND 2,419,726.027/bond + Interest payment is calculated according to the formula of 100,000,000 (VND) x 9.6%/year x 92 (days)/365 (days), rounded to 3 decimal places. + The total amount of bond interest actually received by the bondholder is rounded to the whole number (if the first dp is equal to or greater than 5, the amount is rounded up; if the firs
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

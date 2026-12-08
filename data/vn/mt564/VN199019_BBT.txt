@@ -16,7 +16,7 @@
 :98A::MEET//20260926
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//SHAREHOLDERS MEETING; TRADED ON UpCOM; VSDC NOTICE: Convening extraordinary general meeting of shareholders
+:70E::ADTX//SHAREHOLDERS MEETING; TRADED ON UpCOM; VSDC NOTICE: Extraordinary General Meeting - Execution rate: 1 share - 1voting right - Meeting time: 26/09/2026 (Details will be announced in the meeting invitation) - Meeting venue: The Company will announce this in the meeting invitation. - Meeting Agenda: To present to the General Meeting for consideration and approval of the transfer of 1,203,800 BBT shares, equivalent to 6.14% of the total voting shares of the Company, to SGI Holdings Investment Joint 
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

@@ -15,7 +15,7 @@
 :98C::RDTE//20260824
 :16S:USECU
 :16R:ADDINFO
-:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; TRADED ON UpCOM; VSDC NOTICE: written consultation of shareholders
+:70E::ADTX//WRITTEN CONSULTATION OF SHAREHOLDERS; TRADED ON UpCOM; VSDC NOTICE: Postal ballot - Reason and purpose: Postal ballot - Execution ratio: 01 share 01 voting right. - Execution time: Expected in September 2026. The official schedule will be specifically determined and announced on the Company's website, as well as notified to shareholders in accordance with regulations. - Location: No. 449-451 Tan Son Street, An Hoi Tay Ward, Ho pay Minh City. - Agenda: Approval of the dismissal and election of ad
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

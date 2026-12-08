@@ -11,7 +11,7 @@
 :92D::NEWO//29,50,/100,
 :92D::RTUN//29,50,/100,
 :16R:ADDINFO
-:70E::ADTX//RATIO: 100 : 29,50 (shareholder holding 100 share will additionally receive 29,50 share new).; TRADED ON HOSE; VSDC NOTICE: receive share issue due to execution capitalise equity reserves
+:70E::ADTX//RATIO: 100 : 29,50 (shareholder holding 100 share will additionally receive 29,50 share new).; TRADED ON HOSE; VSDC NOTICE: Share issuance for raising share capital from owner's equity - Execution rate: 100 : 29.50 (shareholders are entitled to receive 29.50 new shares for every 100 shares they own) - Principle of rounding and handling fractional shares: The number of shares issued for existing shareholders will be rounded down to the whole number, the fractional shares (if any) will be removed 
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.

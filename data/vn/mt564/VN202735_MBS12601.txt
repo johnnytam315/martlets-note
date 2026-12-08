@@ -16,7 +16,7 @@
 :92F::INTR//VND2019452,055
 :16S:CAOPTN
 :16R:ADDINFO
-:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Payment of corporate bond interest interest period from and including 19/9/2026 up to but excluding 19/12/2026 (interest period 3)
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: 3rd Payment of Bond Interest (from 19/9/2026 inclusive to 19/12/2026 exclusive)
 :16S:ADDINFO
 
 SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
