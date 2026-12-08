@@ -110,8 +110,9 @@ Promise.all([
   fetch('data/summary.json').then(r=>r.json()).catch(()=>null),
   fetch('data/nz/summary.json').then(r=>r.json()).catch(()=>null),
   fetch('data/hk/summary.json').then(r=>r.json()).catch(()=>null),
-  fetch('data/vn/summary.json').then(r=>r.json()).catch(()=>null)
-]).then(([au,nz,hk,vn])=>{
+  fetch('data/vn/summary.json').then(r=>r.json()).catch(()=>null),
+  fetch('data/cn/summary.json').then(r=>r.json()).catch(()=>null)
+]).then(([au,nz,hk,vn,cn])=>{
   if(!au && !nz && !hk && !vn){document.getElementById('cov').textContent='coverage summary not built yet';return;}
   const DESC={DVCA:"Cash dividend",DVOP:"Dividend with bonus-option election",DRIP:"Dividend reinvestment plan election",
     INTR:"Interest / coupon distribution",BONU:"Bonus issue",RHTS:"Entitlements / rights offer",
@@ -122,11 +123,11 @@ Promise.all([
   const byCode=new Map();
   const addRow=(s)=>s.families.forEach(f=>{
     const k=f.code||f.name;const e=byCode.get(k)||{name:DESC[k]||f.name,code:k,au:0,nz:0,hk:0,first:null,last:null};
-    if(s.market==="ASX")e.au+=f.events; else if(s.market==="HKEX")e.hk+=f.events; else if(s.market==="VSDC")e.vn=(e.vn||0)+f.events; else e.nz+=f.events;
+    if(s.market==="ASX")e.au+=f.events; else if(s.market==="HKEX")e.hk+=f.events; else if(s.market==="ASX")e.au+=f.events; else if(s.market==="HKEX")e.hk+=f.events; else if(s.market==="VSDC")e.vn=(e.vn||0)+f.events; else if(s.market==="CN")e.cn=(e.cn||0)+f.events; else e.nz+=f.events;
     if(f.first&&(e.first===null||f.first<e.first))e.first=f.first;
     if(f.last&&(e.last===null||f.last>e.last))e.last=f.last;
     byCode.set(k,e);});
-  [au,nz,hk,vn].filter(Boolean).forEach(addRow);
+  [au,nz,hk,vn,cn].filter(Boolean).forEach(addRow);
   const order=["DVCA","DVOP","DRIP","INTR","BONU","RHTS","SPLR","SPLF","DECR","BIDS","EXWA","SOFF","MEET","OMET","XMET","CMET"];
   const keys=[...byCode.keys()].sort((a,b)=>{const ia=order.indexOf(a),ib=order.indexOf(b);return (ia<0?99:ia)-(ib<0?99:ib);});
   const rows=keys.map(k=>{const e=byCode.get(k);
