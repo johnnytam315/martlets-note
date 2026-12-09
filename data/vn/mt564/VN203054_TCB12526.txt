@@ -1,0 +1,18 @@
+:20C::CORP//VN203054
+:20C::SEME//VN20305401
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN0TCB125267
+:98A::RDTE//20261209
+:98A::PAYD//20261224
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: 1st interest payment (from 24/12/2025 inclusive to 24/12/2026 exclusive)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
+
+SOURCE: VSDC announcement 203054 - see source page for original.
