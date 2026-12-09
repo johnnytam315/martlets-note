@@ -1,39 +1,39 @@
 {
- "generated_at": "2026-12-09T17:07:38",
+ "generated_at": "2026-12-09T17:21:01",
  "market": "HKEX",
- "total_events": 7601,
+ "total_events": 7708,
  "securities": 17067,
  "first_ann": "2026-06-01",
- "last_ann": "2026-12-07",
- "link_rows": 11991,
+ "last_ann": "2026-12-09",
+ "link_rows": 12186,
  "link_days": null,
  "families": [
   {
    "name": "Notice of Meeting",
-   "events": 3391,
+   "events": 3472,
    "first": "2026-06-01",
-   "last": "2026-12-07",
+   "last": "2026-12-09",
    "code": "MEET"
   },
   {
    "name": "Poll Results of Meeting",
-   "events": 2553,
+   "events": 2567,
    "first": "2026-06-01",
-   "last": "2026-12-07",
+   "last": "2026-12-09",
    "code": "OMET"
   },
   {
-   "name": "Fund Distribution",
-   "events": 1335,
+   "name": "Cash Dividend",
+   "events": 1341,
    "first": "2026-06-01",
-   "last": "2026-12-04",
+   "last": "2026-12-09",
    "code": "DVCA"
   },
   {
    "name": "Rights Issue",
-   "events": 254,
+   "events": 260,
    "first": "2026-06-02",
-   "last": "2026-12-04",
+   "last": "2026-12-09",
    "code": "RHTS"
   },
   {
