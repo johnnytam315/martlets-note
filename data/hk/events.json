@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T10:07:38",
+ "generated_at": "2026-12-09T17:07:38",
  "market": "HKEX",
  "note": "Academic experiment. Verify against the exchange original — used at your own risk. Hong Kong showcase: Jun-Dec 2026, built from the HKEXnews disclosure platform (title search) and the exchange's own List of Securities workbook (ISIN/name source, because the prescribed EF dividend forms print no ISINs). Dividend and distribution rows use HKEXnews prescribed forms EF001/EF002; meeting rows are parsed from announcement titles only. Other event families for Hong Kong are in progress.",
  "events": [
