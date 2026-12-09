@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T08:40:24",
+ "generated_at": "2026-12-09T14:37:29",
  "market": "ASX",
  "note": "Academic experiment. Verify against the exchange original — used at your own risk.",
  "events": [
@@ -90,6 +90,178 @@
    "mtfile": "03176801_MA1.txt"
   },
   {
+   "ann_id": "03176993",
+   "ticker": "MAM",
+   "isin": null,
+   "security_desc": "MAM - ORDINARY FULLY PAID",
+   "entity_name": "MICROEQUITIES ASSET MANAGEMENT GROUP LIMITED",
+   "caev_code": "BIDS",
+   "display_name": "Buy-back - On-Market",
+   "asx_name": "MAM",
+   "event_kind": "buyback",
+   "estimated": 0,
+   "amount_per_security": null,
+   "currency": "AUD",
+   "franked_pct": null,
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": null,
+   "record_date": null,
+   "pay_date": null,
+   "announced_date": "20261209",
+   "status": "machine_verified",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176993",
+   "security_name": "MICROEQUITIES ASSET MANAGEMENT GROUP LIMITED",
+   "declared_type": null,
+   "declared_period": null,
+   "divi_freq": null,
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "On market buy-back; max 13,140,917 of 131,409,173 shares; window 2026-12-23 to 2027-12-22",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Repurchase / redemption",
+   "mtfile": "03176993_MAM.txt"
+  },
+  {
+   "ann_id": "03176903",
+   "ticker": "PIA",
+   "isin": "AU000000PIA4",
+   "security_desc": "ORDINARY FULLY PAID",
+   "entity_name": "PENGANA INTERNATIONAL EQUITIES LIMITED",
+   "caev_code": "DVOP",
+   "display_name": "Cash Dividend (update)",
+   "asx_name": "PENGANA INTERNATIONAL EQUITIES LIMITED",
+   "event_kind": "ordinary",
+   "estimated": 0,
+   "amount_per_security": "0.01400000",
+   "currency": "AUD",
+   "franked_pct": "100.0000",
+   "tax_rate": "25.0000",
+   "drp": 1,
+   "bsp": 0,
+   "election_date": "20261202",
+   "ex_date": "20261130",
+   "record_date": "20261201",
+   "pay_date": "20261215",
+   "announced_date": "20261209",
+   "status": "verified",
+   "update_of": "03151254",
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176903",
+   "security_name": "PENGANA INTERNATIONAL EQUITIES LIMITED",
+   "declared_type": "Ordinary",
+   "declared_period": "one quarter",
+   "divi_freq": "REGR",
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "For personal use only",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03176903_PIA.txt"
+  },
+  {
+   "ann_id": "03176919",
+   "ticker": "PMM",
+   "isin": null,
+   "security_desc": "All Registry communications to:",
+   "entity_name": "PMM",
+   "caev_code": "OMET",
+   "display_name": "General meeting",
+   "asx_name": "PIONEER MINERALS LIMITED",
+   "event_kind": "meeting",
+   "estimated": 0,
+   "amount_per_security": null,
+   "currency": null,
+   "franked_pct": null,
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": null,
+   "record_date": null,
+   "pay_date": null,
+   "announced_date": "20261209",
+   "status": "review",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176919",
+   "security_name": null,
+   "declared_type": null,
+   "declared_period": null,
+   "divi_freq": null,
+   "pending_reason": "voting record date not stated/parsed - check; no agenda/resolutions parsed - check; extraction validation errors",
+   "reviewed_at": null,
+   "summary_note": "PMM General meeting 2027-01-08 10:00am (AWST); Virtual/online meeting; resolutions: 0; voting record date not parsed",
+   "meeting_date": "20270108",
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Meeting",
+   "mtfile": "03176919_PMM.txt"
+  },
+  {
+   "ann_id": "03176918",
+   "ticker": "PMM",
+   "isin": null,
+   "security_desc": "PIONEER MINERALS LIMITED",
+   "entity_name": "PMM",
+   "caev_code": "OMET",
+   "display_name": "General meeting",
+   "asx_name": "PIONEER MINERALS LIMITED",
+   "event_kind": "meeting",
+   "estimated": 0,
+   "amount_per_security": null,
+   "currency": null,
+   "franked_pct": null,
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": null,
+   "record_date": "20270106",
+   "pay_date": null,
+   "announced_date": "20261209",
+   "status": "verified",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176918",
+   "security_name": null,
+   "declared_type": null,
+   "declared_period": null,
+   "divi_freq": null,
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "PMM General meeting 2027-01-08 10:00am (AWST); Level 50, 108 St Georges Terrace, Perth WA 6000; resolutions: 7; voting record date 2027-01-06",
+   "meeting_date": "20270108",
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Meeting",
+   "mtfile": "03176918_PMM.txt"
+  },
+  {
    "ann_id": "03176815",
    "ticker": "REV",
    "isin": "AU0000414286",
@@ -131,6 +303,49 @@
    "wht_pct": null,
    "event_group": "Cash payment to holders",
    "mtfile": "03176815_REV.txt"
+  },
+  {
+   "ann_id": "03176929",
+   "ticker": "SKG",
+   "isin": "AU0000477440",
+   "security_desc": null,
+   "entity_name": "STORAGE KING GROUP",
+   "caev_code": "DVCA",
+   "display_name": "Cash Dividend",
+   "asx_name": "SKG",
+   "event_kind": "ordinary",
+   "estimated": 0,
+   "amount_per_security": "0.02250000",
+   "currency": "AUD",
+   "franked_pct": "25.0000",
+   "tax_rate": "30.0000",
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": "20261230",
+   "record_date": "20261231",
+   "pay_date": "20270226",
+   "announced_date": "20261209",
+   "status": "verified",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176929",
+   "security_name": "STORAGE KING GROUP",
+   "declared_type": "Ordinary",
+   "declared_period": "six months",
+   "divi_freq": null,
+   "pending_reason": "dividend frequency not stated on form",
+   "reviewed_at": null,
+   "summary_note": "For personal use only",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03176929_SKG.txt"
   },
   {
    "ann_id": "03176365",
@@ -89250,7 +89465,7 @@
    "record_date": "20261201",
    "pay_date": "20261215",
    "announced_date": "20261012",
-   "status": "verified",
+   "status": "superseded",
    "update_of": null,
    "supp_amount": null,
    "supp_currency": null,
@@ -323010,7 +323225,7 @@
    "isin": "AU000000BWF4",
    "name": null,
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-09T08:11:26"
+   "as_of": "2026-12-09T14:11:56"
   },
   {
    "ticker": "BWN",
@@ -323857,7 +324072,7 @@
    "isin": "AU0000440166",
    "name": "L1 GLOBAL LONG SHORT FUND LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-09T08:15:40"
+   "as_of": "2026-12-09T14:16:16"
   },
   {
    "ticker": "GMD",
@@ -323969,7 +324184,7 @@
    "isin": "AU000000HAV4",
    "name": null,
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-09T08:16:22"
+   "as_of": "2026-12-09T14:17:00"
   },
   {
    "ticker": "HC1HA",
@@ -324263,7 +324478,7 @@
    "isin": "AU0000457392",
    "name": "KAPSTREAM INVESTMENT TRUST",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-09T08:13:16"
+   "as_of": "2026-12-09T14:13:52"
   },
   {
    "ticker": "KKC",
@@ -324305,7 +324520,7 @@
    "isin": "AU0000423501",
    "name": "L1 GROUP LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-09T08:15:05"
+   "as_of": "2026-12-09T14:15:43"
   },
   {
    "ticker": "LAU",
@@ -324340,7 +324555,7 @@
    "isin": "AU0000398133",
    "name": "LA TROBE PRIVATE CREDIT FUND",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-09T08:15:58"
+   "as_of": "2026-12-09T14:16:36"
   },
   {
    "ticker": "LFG",
@@ -325131,7 +325346,7 @@
    "isin": "AU000000PIA4",
    "name": "PENGANA INTERNATIONAL EQUITIES LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-06T12:04:20"
+   "as_of": "2026-12-09T14:08:01"
   },
   {
    "ticker": "PIC",
@@ -325369,7 +325584,7 @@
    "isin": "AU0000414286",
    "name": "REVOLUTION PRIVATE CREDIT INCOME TRUST",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-09T08:13:00"
+   "as_of": "2026-12-09T14:13:35"
   },
   {
    "ticker": "RF1",
@@ -325390,7 +325605,7 @@
    "isin": "AU0000434920",
    "name": "REGAL PARTNERS GLOBAL INVESTMENTS LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-09T08:15:21"
+   "as_of": "2026-12-09T14:15:58"
   },
   {
    "ticker": "RG8",
@@ -325719,7 +325934,7 @@
    "isin": "AU0000477440",
    "name": "STORAGE KING GROUP",
    "share_desc": "Fully Paid Ordinary/units Stapled Securities",
-   "as_of": "2026-12-06T10:25:55"
+   "as_of": "2026-12-09T14:07:51"
   },
   {
    "ticker": "SKS",
@@ -326354,6 +326569,94 @@
  ],
  "announcements": [
   {
+   "ann_id": "03176815",
+   "ann_date": "20261209",
+   "ticker": "REV",
+   "title": "Update - Dividend/Distribution - REV PDF --> 5 pages 14.8KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176815"
+  },
+  {
+   "ann_id": "03176809",
+   "ann_date": "20261209",
+   "ticker": "KIT",
+   "title": "Update - Dividend/Distribution - KIT PDF --> 5 pages 14.9KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176809"
+  },
+  {
+   "ann_id": "03176801",
+   "ann_date": "20261209",
+   "ticker": "MA1",
+   "title": "Update - Dividend/Distribution - MA1 PDF --> 5 pages 15.0KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176801"
+  },
+  {
+   "ann_id": "03177023",
+   "ann_date": "20261209",
+   "ticker": "MEM",
+   "title": "Post-Consolidation Appendices 3Y PDF --> 7 pages 670.5KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177023"
+  },
+  {
+   "ann_id": "03177007",
+   "ann_date": "20261209",
+   "ticker": "TLS",
+   "title": "Update - Notification of buy-back - TLS PDF --> 6 pages 14.5KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177007"
+  },
+  {
+   "ann_id": "03176993",
+   "ann_date": "20261209",
+   "ticker": "MAM",
+   "title": "Notification of buy-back - MAM PDF --> 5 pages 11.3KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176993"
+  },
+  {
+   "ann_id": "03176986",
+   "ann_date": "20261209",
+   "ticker": "MAM",
+   "title": "Final share buy-back notice - Appendix 3F PDF --> 2 pages 529.4KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176986"
+  },
+  {
+   "ann_id": "03176975",
+   "ann_date": "20261209",
+   "ticker": "VHL",
+   "title": "VHL Completes Share and Unlisted Options Consolidation PDF --> 2 pages 206.9KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176975"
+  },
+  {
+   "ann_id": "03176929",
+   "ann_date": "20261209",
+   "ticker": "SKG",
+   "title": "Dividend/Distribution - SKG PDF --> 4 pages 11.7KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176929"
+  },
+  {
+   "ann_id": "03176903",
+   "ann_date": "20261209",
+   "ticker": "PIA",
+   "title": "Update - Dividend/Distribution - PIA PDF --> 5 pages 14.9KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176903"
+  },
+  {
+   "ann_id": "03176897",
+   "ann_date": "20261209",
+   "ticker": "OLL",
+   "title": "OLL Raises $1.59 Million from Placements & Entitlement Offer PDF --> 3 pages 464.6KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176897"
+  },
+  {
    "ann_id": "03176855",
    "ann_date": "20261209",
    "ticker": "BCN",
@@ -326386,36 +326689,12 @@
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176817"
   },
   {
-   "ann_id": "03176815",
-   "ann_date": "20261209",
-   "ticker": "REV",
-   "title": "Update - Dividend/Distribution - REV PDF --> 5 pages 14.8KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176815"
-  },
-  {
    "ann_id": "03176810",
    "ann_date": "20261209",
    "ticker": "AN3",
    "title": "AN3 - wholesale debt AN3HBA - interest payment details PDF --> 12 pages 323.0KB",
    "kind": "free_text",
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176810"
-  },
-  {
-   "ann_id": "03176809",
-   "ann_date": "20261209",
-   "ticker": "KIT",
-   "title": "Update - Dividend/Distribution - KIT PDF --> 5 pages 14.9KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176809"
-  },
-  {
-   "ann_id": "03176801",
-   "ann_date": "20261209",
-   "ticker": "MA1",
-   "title": "Update - Dividend/Distribution - MA1 PDF --> 5 pages 15.0KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03176801"
   },
   {
    "ann_id": "03176800",
@@ -330288,73 +330567,18 @@
    "title": "Tyro on-market buy-back program PDF --> 2 pages 172.4KB",
    "kind": "free_text",
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170175"
-  },
-  {
-   "ann_id": "03170174",
-   "ann_date": "20261125",
-   "ticker": "AUI",
-   "title": "Update - Notification of buy-back - AUI PDF --> 6 pages 14.4KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170174"
-  },
-  {
-   "ann_id": "03170173",
-   "ann_date": "20261125",
-   "ticker": "WHF",
-   "title": "Update - Notification of buy-back - WHF PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170173"
-  },
-  {
-   "ann_id": "03170168",
-   "ann_date": "20261125",
-   "ticker": "KAR",
-   "title": "Update - Notification of buy-back - KAR PDF --> 6 pages 14.2KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170168"
-  },
-  {
-   "ann_id": "03170166",
-   "ann_date": "20261125",
-   "ticker": "CSL",
-   "title": "Update - Notification of buy-back - CSL PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170166"
-  },
-  {
-   "ann_id": "03170165",
-   "ann_date": "20261125",
-   "ticker": "S32",
-   "title": "Update - Notification of buy-back - S32 PDF --> 6 pages 14.4KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170165"
-  },
-  {
-   "ann_id": "03170160",
-   "ann_date": "20261125",
-   "ticker": "JHX",
-   "title": "Update - Notification of buy-back - JHX PDF --> 6 pages 14.6KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170160"
-  },
-  {
-   "ann_id": "03170158",
-   "ann_date": "20261125",
-   "ticker": "AZJ",
-   "title": "Update - Notification of buy-back - AZJ PDF --> 6 pages 14.4KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170158"
-  },
-  {
-   "ann_id": "03170155",
-   "ann_date": "20261125",
-   "ticker": "XRO",
-   "title": "Update - Notification of buy-back - XRO PDF --> 6 pages 14.4KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170155"
   }
  ],
  "scrape_runs": [
+  {
+   "id": 15,
+   "started_at": "2026-12-09T14:07:14",
+   "finished_at": "2026-12-09T14:11:22",
+   "trigger": "schedule",
+   "rows_total": 411,
+   "rows_ca": 55,
+   "pdfs_ok": 52
+  },
   {
    "id": 14,
    "started_at": "2026-12-09T08:07:14",
@@ -330390,15 +330614,6 @@
    "rows_total": 546,
    "rows_ca": 56,
    "pdfs_ok": 48
-  },
-  {
-   "id": 10,
-   "started_at": "2026-12-07T08:45:28",
-   "finished_at": "2026-12-07T08:48:50",
-   "trigger": "manual",
-   "rows_total": 354,
-   "rows_ca": 47,
-   "pdfs_ok": 42
   }
  ]
 }
