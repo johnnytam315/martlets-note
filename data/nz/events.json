@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T08:49:28",
+ "generated_at": "2026-12-10T13:14:41",
  "market": "NZX",
  "note": "Academic experiment. Verify against the exchange original — used at your own risk. NZ showcase: Jun-Dec 2026 (coverage incomplete: six issuers' announcement lists are blocked by the exchange for automated fetching; their events may be missing). ISIN and company name for any NZX security are published by the exchange on its individual security page, e.g. https://www.nzx.com/companies/SML.",
  "events": [
@@ -24379,6 +24379,30 @@
    "source_page": "https://www.nzx.com/announcements/485344"
   },
   {
+   "ann_id": 485350,
+   "ann_date": "20261210",
+   "ticker": "RAD",
+   "title": "Capital Change Notice - 10-year employee share scheme",
+   "kind": "SECISSUE",
+   "source_page": "https://www.nzx.com/announcements/485350"
+  },
+  {
+   "ann_id": 485353,
+   "ann_date": "20261210",
+   "ticker": "BIF",
+   "title": "BIF – Updated Offer Documents",
+   "kind": "OFFER",
+   "source_page": "https://www.nzx.com/announcements/485353"
+  },
+  {
+   "ann_id": 485354,
+   "ann_date": "20261210",
+   "ticker": "PGW",
+   "title": "PGW Executive Leadership Update",
+   "kind": "ADMIN",
+   "source_page": "https://www.nzx.com/announcements/485354"
+  },
+  {
    "ann_id": 485271,
    "ann_date": "20261209",
    "ticker": "HLG",
@@ -28345,30 +28369,6 @@
    "title": "Rua announces detail of rights offer",
    "kind": "OFFER",
    "source_page": "https://www.nzx.com/announcements/480318"
-  },
-  {
-   "ann_id": 480319,
-   "ann_date": "20260922",
-   "ticker": "MPG",
-   "title": "2026 Annual Shareholders' Meeting Results",
-   "kind": "MEETING",
-   "source_page": "https://www.nzx.com/announcements/480319"
-  },
-  {
-   "ann_id": 480320,
-   "ann_date": "20260922",
-   "ticker": "SKO",
-   "title": "Capital Change Notice - Restricted Share Units",
-   "kind": "SECISSUE",
-   "source_page": "https://www.nzx.com/announcements/480320"
-  },
-  {
-   "ann_id": 480325,
-   "ann_date": "20260922",
-   "ticker": "RUA",
-   "title": "Quotation Notice - Rua Bioscience Limited (“RUARC\") Rights",
-   "kind": "OFFER",
-   "source_page": "https://www.nzx.com/announcements/480325"
   }
  ],
  "scrape_runs": []
