@@ -1,0 +1,19 @@
+:20C::CORP//VN202447
+:20C::SEME//VN20244701
+:23G:NEWM
+:22F::CAEV//BONU
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN000000FOX6
+:98A::RDTE//20261210
+:16S:USECU
+:92D::NEWO//15,/100,
+:92D::RTUN//15,/100,
+:16R:ADDINFO
+:70E::ADTX//RATIO: 15% (holders of 100 share(s) receive 15 new share(s)); TRADED ON UpCOM; VSDC NOTICE: Payment of 2025 Cash Dividend; Share Issuance for raising share capital from owner's equity
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
+
+SOURCE: VSDC announcement 202447 - see source page for original.
