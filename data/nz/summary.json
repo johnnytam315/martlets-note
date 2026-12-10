@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-09T13:14:14",
+ "generated_at": "2026-12-10T08:49:28",
  "market": "NZX",
- "total_events": 512,
+ "total_events": 514,
  "securities": 323,
  "first_ann": "2026-06-01",
  "last_ann": "2026-12-09",
- "link_rows": 1157,
+ "link_rows": 1162,
  "link_days": null,
  "families": [
   {
    "name": "Annual meeting",
-   "events": 352,
+   "events": 353,
    "first": "2026-06-01",
    "last": "2026-12-09",
    "code": "MEET"
   },
   {
    "name": "Repurchase / redemption",
-   "events": 74,
+   "events": 75,
    "first": "2026-06-07",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "code": "DECR"
   },
   {
