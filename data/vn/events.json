@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T10:15:17",
+ "generated_at": "2026-12-10T13:51:58",
  "market": "VSDC",
  "note": "Academic experiment. Verify against the notice original — used at your own risk. Vietnam showcase: built from public announcements of VSDC (Vietnam Depository and Clearing Corporation), the national central securities deposit, which publishes one corporate-action calendar for HOSE, HNX and UPCoM. Notices are issued in Vietnamese; VSDC also publishes an English version of each notice, and its own English names and narratives are used wherever available - the remainder are our translation. Amounts are VND (Vietnamese dong; source format dot-thousands, comma-decimal kept verbatim). Ex-dates are not published by VSDC and are left blank. Bond principal repayment and share-buyback families are not covered yet.",
  "events": [
@@ -53896,6 +53896,7 @@
    "ann_id": "200944",
    "ann_date": "20261210",
    "ticker": "CNC",
+   "title": "Traphaco high tech Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200944"
   },
@@ -53903,6 +53904,7 @@
    "ann_id": "202731",
    "ann_date": "20261210",
    "ticker": "BID12560",
+   "title": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202731"
   },
@@ -53910,6 +53912,7 @@
    "ann_id": "202447",
    "ann_date": "20261210",
    "ticker": "FOX",
+   "title": "FPT Telecom Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202447"
   },
@@ -53917,6 +53920,7 @@
    "ann_id": "202807",
    "ann_date": "20261210",
    "ticker": "VHC",
+   "title": "Vinh Hoan Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202807"
   },
@@ -53924,6 +53928,7 @@
    "ann_id": "202250",
    "ann_date": "20261210",
    "ticker": "AVT12402",
+   "title": "Allgreen – Vuong Thanh – Trung Duong Co., Ltd.",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202250"
   },
@@ -53931,6 +53936,7 @@
    "ann_id": "202583",
    "ann_date": "20261210",
    "ticker": "VDS12603",
+   "title": "Viet Dragon Securities Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202583"
   },
@@ -53938,6 +53944,7 @@
    "ann_id": "202750",
    "ann_date": "20261210",
    "ticker": "BID12608",
+   "title": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202750"
   },
@@ -53945,6 +53952,7 @@
    "ann_id": "202951",
    "ann_date": "20261210",
    "ticker": "FOX",
+   "title": "FOX: Điều chỉnh thời gian chi trả cổ tức bằng tiền năm 2025",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202951"
   },
@@ -53952,6 +53960,7 @@
    "ann_id": "203367",
    "ann_date": "20261210",
    "ticker": "AFX",
+   "title": "An Giang Agriculture and Foods Import –  Export Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/203367"
   },
@@ -53959,6 +53968,7 @@
    "ann_id": "203175",
    "ann_date": "20261210",
    "ticker": "VCP12501",
+   "title": "VCP Power & Construction Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/203175"
   },
@@ -53966,6 +53976,7 @@
    "ann_id": "202178",
    "ann_date": "20261209",
    "ticker": "GDT",
+   "title": "DucThanh Wood Processing Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202178"
   },
@@ -53973,6 +53984,7 @@
    "ann_id": "202593",
    "ann_date": "20261209",
    "ticker": "BVBS15178",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202593"
   },
@@ -53980,6 +53992,7 @@
    "ann_id": "201371",
    "ann_date": "20261209",
    "ticker": "F88C12603",
+   "title": "F88 Business Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201371"
   },
@@ -53987,6 +54000,7 @@
    "ann_id": "202732",
    "ann_date": "20261209",
    "ticker": "BID12561",
+   "title": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202732"
   },
@@ -53994,6 +54008,7 @@
    "ann_id": "202228",
    "ann_date": "20261209",
    "ticker": "MBB12532",
+   "title": "Military Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202228"
   },
@@ -54001,6 +54016,7 @@
    "ann_id": "202232",
    "ann_date": "20261209",
    "ticker": "MBB12533",
+   "title": "Military Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202232"
   },
@@ -54008,6 +54024,7 @@
    "ann_id": "203086",
    "ann_date": "20261209",
    "ticker": "AMY",
+   "title": "ASIA-US INDUSTRIAL JOINT STOCK COMPANY",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/203086"
   },
@@ -54015,6 +54032,7 @@
    "ann_id": "203326",
    "ann_date": "20261209",
    "ticker": "TPX12601",
+   "title": "Green City Development Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/203326"
   },
@@ -54022,6 +54040,7 @@
    "ann_id": "203179",
    "ann_date": "20261209",
    "ticker": "VIB12410",
+   "title": "Vietnam International Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/203179"
   },
@@ -54029,6 +54048,7 @@
    "ann_id": "203054",
    "ann_date": "20261209",
    "ticker": "TCB12526",
+   "title": "Vietnam Technological and Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/203054"
   },
@@ -54036,6 +54056,7 @@
    "ann_id": "202606",
    "ann_date": "20261208",
    "ticker": "BVDB18041",
+   "title": "Vietnam Development Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202606"
   },
@@ -54043,6 +54064,7 @@
    "ann_id": "202607",
    "ann_date": "20261208",
    "ticker": "BVDB18061",
+   "title": "Vietnam Development Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202607"
   },
@@ -54050,6 +54072,7 @@
    "ann_id": "202879",
    "ann_date": "20261208",
    "ticker": "TGI12403",
+   "title": "THANH THANH CONG INVESTMENT JOINT STOCK COMPANY",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202879"
   },
@@ -54057,6 +54080,7 @@
    "ann_id": "202707",
    "ann_date": "20261208",
    "ticker": "CVPB2528",
+   "title": "VNDirect Securities Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202707"
   },
@@ -54064,6 +54088,7 @@
    "ann_id": "202708",
    "ann_date": "20261208",
    "ticker": "CVNM2523",
+   "title": "VNDirect Securities Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202708"
   },
@@ -54071,6 +54096,7 @@
    "ann_id": "202478",
    "ann_date": "20261208",
    "ticker": "HSG",
+   "title": "Hoa Sen Group",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202478"
   },
@@ -54078,6 +54104,7 @@
    "ann_id": "202734",
    "ann_date": "20261208",
    "ticker": "MBS12302",
+   "title": "MB Securities Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202734"
   },
@@ -54085,6 +54112,7 @@
    "ann_id": "202528",
    "ann_date": "20261208",
    "ticker": "TD1828120",
+   "title": "State Treasury - Ministry of Finance",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202528"
   },
@@ -54092,6 +54120,7 @@
    "ann_id": "202630",
    "ann_date": "20261208",
    "ticker": "CVIB2513",
+   "title": "VNDirect Securities Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202630"
   },
@@ -54099,6 +54128,7 @@
    "ann_id": "202592",
    "ann_date": "20261208",
    "ticker": "BVBS22275",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202592"
   },
@@ -54106,6 +54136,7 @@
    "ann_id": "202882",
    "ann_date": "20261207",
    "ticker": "SJ1",
+   "title": "Hung Hau Agricultural Corporation.",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202882"
   },
@@ -54113,6 +54144,7 @@
    "ann_id": "202742",
    "ann_date": "20261207",
    "ticker": "MBSL12602",
+   "title": "MB Securities Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202742"
   },
@@ -54120,6 +54152,7 @@
    "ann_id": "201923",
    "ann_date": "20261207",
    "ticker": "MSF12405",
+   "title": "MB SHINSEI FINANCE LIMITED LIABILITY COMPANY",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201923"
   },
@@ -54127,6 +54160,7 @@
    "ann_id": "202245",
    "ann_date": "20261207",
    "ticker": "BID12375",
+   "title": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202245"
   },
@@ -54134,6 +54168,7 @@
    "ann_id": "201147",
    "ann_date": "20261207",
    "ticker": "TSO12503",
+   "title": "Thai Son Investment Construction Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201147"
   },
@@ -54141,6 +54176,7 @@
    "ann_id": "202735",
    "ann_date": "20261207",
    "ticker": "MBS12601",
+   "title": "MB Securities Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202735"
   },
@@ -54148,6 +54184,7 @@
    "ann_id": "202909",
    "ann_date": "20261207",
    "ticker": "VBA12105",
+   "title": "Viet Nam Bank For Agriculture and Rural Development",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202909"
   },
@@ -54155,6 +54192,7 @@
    "ann_id": "203171",
    "ann_date": "20261207",
    "ticker": "VJC12406",
+   "title": "VIETJET Aviation Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/203171"
   },
@@ -54162,6 +54200,7 @@
    "ann_id": "203172",
    "ann_date": "20261207",
    "ticker": "VJC12505",
+   "title": "VIETJET Aviation Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/203172"
   },
@@ -54169,6 +54208,7 @@
    "ann_id": "202603",
    "ann_date": "20261204",
    "ticker": "BVDB21063",
+   "title": "Vietnam Development Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202603"
   },
@@ -54176,6 +54216,7 @@
    "ann_id": "202604",
    "ann_date": "20261204",
    "ticker": "BVDB21078",
+   "title": "Vietnam Development Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202604"
   },
@@ -54183,6 +54224,7 @@
    "ann_id": "202605",
    "ann_date": "20261204",
    "ticker": "BVDB21093",
+   "title": "Vietnam Development Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202605"
   },
@@ -54190,6 +54232,7 @@
    "ann_id": "202675",
    "ann_date": "20261204",
    "ticker": "G36",
+   "title": "36 Corporation -JCS",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202675"
   },
@@ -54197,6 +54240,7 @@
    "ann_id": "202878",
    "ann_date": "20261204",
    "ticker": "IDP",
+   "title": "Lof International Dairy Products Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202878"
   },
@@ -54204,6 +54248,7 @@
    "ann_id": "202755",
    "ann_date": "20261204",
    "ticker": "WSS",
+   "title": "Wall Street Securities Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202755"
   },
@@ -54211,6 +54256,7 @@
    "ann_id": "202214",
    "ann_date": "20261204",
    "ticker": "TDR12602",
+   "title": "Tandoland Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202214"
   },
@@ -54218,6 +54264,7 @@
    "ann_id": "202895",
    "ann_date": "20261204",
    "ticker": "VHM12607",
+   "title": "Vinhomes Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202895"
   },
@@ -54225,6 +54272,7 @@
    "ann_id": "202754",
    "ann_date": "20261204",
    "ticker": "SZC",
+   "title": "Sonadezi Chau Duc Shareholding Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202754"
   },
@@ -54232,6 +54280,7 @@
    "ann_id": "202897",
    "ann_date": "20261204",
    "ticker": "VHM12609",
+   "title": "Vinhomes Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202897"
   },
@@ -54239,6 +54288,7 @@
    "ann_id": "202681",
    "ann_date": "20261203",
    "ticker": "VAB125034",
+   "title": "VietNam - Asia Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202681"
   },
@@ -54246,6 +54296,7 @@
    "ann_id": "202118",
    "ann_date": "20261203",
    "ticker": "SPM",
+   "title": "S.P.M Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202118"
   },
@@ -54253,6 +54304,7 @@
    "ann_id": "202578",
    "ann_date": "20261203",
    "ticker": "VDS12602",
+   "title": "Viet Dragon Securities Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202578"
   },
@@ -54260,6 +54312,7 @@
    "ann_id": "202225",
    "ann_date": "20261203",
    "ticker": "MBB12512",
+   "title": "Military Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202225"
   },
@@ -54267,6 +54320,7 @@
    "ann_id": "202601",
    "ann_date": "20261203",
    "ticker": "BVDB20086",
+   "title": "Vietnam Development Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202601"
   },
@@ -54274,6 +54328,7 @@
    "ann_id": "202576",
    "ann_date": "20261203",
    "ticker": "HDB12431",
+   "title": "Ho Chi Minh City Development Joint Stock Commercial Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202576"
   },
@@ -54281,6 +54336,7 @@
    "ann_id": "202602",
    "ann_date": "20261203",
    "ticker": "BVDB20101",
+   "title": "Vietnam Development Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202602"
   },
@@ -54288,6 +54344,7 @@
    "ann_id": "202396",
    "ann_date": "20261203",
    "ticker": "GND",
+   "title": "Dong Nai Brick and Tile Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202396"
   },
@@ -54295,6 +54352,7 @@
    "ann_id": "203057",
    "ann_date": "20261203",
    "ticker": "DDN",
+   "title": "Da Nang Pharmaceutical - Medical Equipment Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/203057"
   },
@@ -54302,6 +54360,7 @@
    "ann_id": "202497",
    "ann_date": "20261202",
    "ticker": "MTA",
+   "title": "Ha Tinh Minerals And Trading Joint Stock Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202497"
   },
@@ -54309,6 +54368,7 @@
    "ann_id": "202034",
    "ann_date": "20261202",
    "ticker": "MPY",
+   "title": "Phu Yen Town Environment Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202034"
   },
@@ -54316,6 +54376,7 @@
    "ann_id": "202526",
    "ann_date": "20261202",
    "ticker": "TD2232114",
+   "title": "State Treasury - Ministry of Finance",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202526"
   },
@@ -54323,6 +54384,7 @@
    "ann_id": "202803",
    "ann_date": "20261202",
    "ticker": "TA9",
+   "title": "Thanh An 96 Installation and Construction Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202803"
   },
@@ -54330,6 +54392,7 @@
    "ann_id": "202573",
    "ann_date": "20261202",
    "ticker": "VNZ",
+   "title": "VNG GROUP JSC",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202573"
   },
@@ -54337,6 +54400,7 @@
    "ann_id": "202815",
    "ann_date": "20261202",
    "ticker": "TPB12604",
+   "title": "Tien Phong Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202815"
   },
@@ -54344,6 +54408,7 @@
    "ann_id": "201918",
    "ann_date": "20261202",
    "ticker": "MSF12404",
+   "title": "MB SHINSEI FINANCE LIMITED LIABILITY COMPANY",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201918"
   },
@@ -54351,6 +54416,7 @@
    "ann_id": "202224",
    "ann_date": "20261202",
    "ticker": "MBB12430",
+   "title": "Military Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202224"
   },
@@ -54358,6 +54424,7 @@
    "ann_id": "202591",
    "ann_date": "20261202",
    "ticker": "BVBS15177",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202591"
   },
@@ -54365,6 +54432,7 @@
    "ann_id": "202222",
    "ann_date": "20261202",
    "ticker": "MBB12429",
+   "title": "Military Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202222"
   },
@@ -54372,6 +54440,7 @@
    "ann_id": "202574",
    "ann_date": "20261201",
    "ticker": "HDB12332",
+   "title": "Ho Chi Minh City Development Joint Stock Commercial Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202574"
   },
@@ -54379,6 +54448,7 @@
    "ann_id": "202524",
    "ann_date": "20261201",
    "ticker": "TD1929181",
+   "title": "State Treasury - Ministry of Finance",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202524"
   },
@@ -54386,6 +54456,7 @@
    "ann_id": "202525",
    "ann_date": "20261201",
    "ticker": "TD2333122",
+   "title": "State Treasury - Ministry of Finance",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202525"
   },
@@ -54393,6 +54464,7 @@
    "ann_id": "202671",
    "ann_date": "20261201",
    "ticker": "VAB12301",
+   "title": "VietNam - Asia Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202671"
   },
@@ -54400,6 +54472,7 @@
    "ann_id": "202589",
    "ann_date": "20261201",
    "ticker": "BVBS17065",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202589"
   },
@@ -54407,6 +54480,7 @@
    "ann_id": "202672",
    "ann_date": "20261201",
    "ticker": "VAB12301",
+   "title": "VietNam - Asia Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202672"
   },
@@ -54414,6 +54488,7 @@
    "ann_id": "202226",
    "ann_date": "20261201",
    "ticker": "MBB12530",
+   "title": "Military Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202226"
   },
@@ -54421,6 +54496,7 @@
    "ann_id": "202165",
    "ann_date": "20261201",
    "ticker": "PSL",
+   "title": "Phu Son Livestock JSC.",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202165"
   },
@@ -54428,6 +54504,7 @@
    "ann_id": "202507",
    "ann_date": "20261201",
    "ticker": "BCM12402",
+   "title": "BECAMEX INVESTMENT AND INDUSTRIAL DEVELOPMENT GROUP",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202507"
   },
@@ -54435,6 +54512,7 @@
    "ann_id": "202887",
    "ann_date": "20261201",
    "ticker": "SWC",
+   "title": "Southern Waterborne Transport Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202887"
   },
@@ -54442,6 +54520,7 @@
    "ann_id": "202886",
    "ann_date": "20261130",
    "ticker": "VPX",
+   "title": "VPBank Securities Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202886"
   },
@@ -54449,6 +54528,7 @@
    "ann_id": "201443",
    "ann_date": "20261130",
    "ticker": "CVRE2605",
+   "title": "KIS VIET NAM SECURITIES CORPORATION",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201443"
   },
@@ -54456,6 +54536,7 @@
    "ann_id": "201578",
    "ann_date": "20261130",
    "ticker": "CVIC2602",
+   "title": "KIS VIET NAM SECURITIES CORPORATION",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201578"
   },
@@ -54463,6 +54544,7 @@
    "ann_id": "202579",
    "ann_date": "20261130",
    "ticker": "HDB12513",
+   "title": "Ho Chi Minh City Development Joint Stock Commercial Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202579"
   },
@@ -54470,6 +54552,7 @@
    "ann_id": "201420",
    "ann_date": "20261130",
    "ticker": "CVPB2613",
+   "title": "KIS VIET NAM SECURITIES CORPORATION",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201420"
   },
@@ -54477,6 +54560,7 @@
    "ann_id": "201468",
    "ann_date": "20261130",
    "ticker": "CVJC2604",
+   "title": "KIS VIET NAM SECURITIES CORPORATION",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201468"
   },
@@ -54484,6 +54568,7 @@
    "ann_id": "202597",
    "ann_date": "20261130",
    "ticker": "BVDB19064",
+   "title": "Vietnam Development Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202597"
   },
@@ -54491,6 +54576,7 @@
    "ann_id": "201646",
    "ann_date": "20261130",
    "ticker": "CHPG2619",
+   "title": "KIS VIET NAM SECURITIES CORPORATION",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201646"
   },
@@ -54498,6 +54584,7 @@
    "ann_id": "202221",
    "ann_date": "20261130",
    "ticker": "MBB12428",
+   "title": "Military Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202221"
   },
@@ -54505,6 +54592,7 @@
    "ann_id": "201454",
    "ann_date": "20261130",
    "ticker": "CSTB2612",
+   "title": "KIS VIET NAM SECURITIES CORPORATION",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201454"
   },
@@ -54512,6 +54600,7 @@
    "ann_id": "202800",
    "ann_date": "20261127",
    "ticker": "SBT426026",
+   "title": "Thanh Thanh Cong – Bien Hoa Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202800"
   },
@@ -54519,6 +54608,7 @@
    "ann_id": "202809",
    "ann_date": "20261127",
    "ticker": "SGA12301",
+   "title": "Sai Gon Anpha Real Estate Transaction Floor Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202809"
   },
@@ -54526,6 +54616,7 @@
    "ann_id": "202764",
    "ann_date": "20261127",
    "ticker": "GDA",
+   "title": "Ton Dong A Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202764"
   },
@@ -54533,6 +54624,7 @@
    "ann_id": "202802",
    "ann_date": "20261127",
    "ticker": "OCB12530",
+   "title": "Orient Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202802"
   },
@@ -54540,6 +54632,7 @@
    "ann_id": "202397",
    "ann_date": "20261127",
    "ticker": "IRC",
+   "title": "Industrial Rubber Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202397"
   },
@@ -54547,6 +54640,7 @@
    "ann_id": "202018",
    "ann_date": "20261127",
    "ticker": "ISG",
+   "title": "International Shipping and Labour Cooperation Joint stock company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202018"
   },
@@ -54554,6 +54648,7 @@
    "ann_id": "202506",
    "ann_date": "20261127",
    "ticker": "APG12501",
+   "title": "APG Securities Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202506"
   },
@@ -54561,6 +54656,7 @@
    "ann_id": "202649",
    "ann_date": "20261127",
    "ticker": "BVH",
+   "title": "Bao Viet Holdings",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202649"
   },
@@ -54568,6 +54664,7 @@
    "ann_id": "202669",
    "ann_date": "20261127",
    "ticker": "PVS",
+   "title": "Petro Vietnam Technical Services Corpoporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202669"
   },
@@ -54575,6 +54672,7 @@
    "ann_id": "202737",
    "ann_date": "20261127",
    "ticker": "APM12501",
+   "title": "Agricultural Products and Materials Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202737"
   },
@@ -54582,6 +54680,7 @@
    "ann_id": "202682",
    "ann_date": "20261126",
    "ticker": "CMV",
+   "title": "CA MAU TRADING Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202682"
   },
@@ -54589,6 +54688,7 @@
    "ann_id": "202582",
    "ann_date": "20261126",
    "ticker": "VDSL12604",
+   "title": "Viet Dragon Securities Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202582"
   },
@@ -54596,6 +54696,7 @@
    "ann_id": "202026",
    "ann_date": "20261126",
    "ticker": "KLB125031",
+   "title": "Kien Long Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202026"
   },
@@ -54603,6 +54704,7 @@
    "ann_id": "202753",
    "ann_date": "20261126",
    "ticker": "DMX",
+   "title": "Dien May Xanh Investment Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202753"
   },
@@ -54610,6 +54712,7 @@
    "ann_id": "202326",
    "ann_date": "20261126",
    "ticker": "MBB12425",
+   "title": "Military Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202326"
   },
@@ -54617,6 +54720,7 @@
    "ann_id": "202442",
    "ann_date": "20261126",
    "ticker": "CPH",
+   "title": "Haiphong Funeral Services Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202442"
   },
@@ -54624,6 +54728,7 @@
    "ann_id": "202751",
    "ann_date": "20261126",
    "ticker": "TMI12304",
+   "title": "Trung Minh New Urban Areas Company Limited",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202751"
   },
@@ -54631,6 +54736,7 @@
    "ann_id": "202223",
    "ann_date": "20261126",
    "ticker": "CTG12339",
+   "title": "Vietnam Joint Stock Commercial Bank for Industry and Trade",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202223"
   },
@@ -54638,6 +54744,7 @@
    "ann_id": "202738",
    "ann_date": "20261126",
    "ticker": "NSH",
+   "title": "Song Hong Aluminum Shalumi Group Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202738"
   },
@@ -54645,6 +54752,7 @@
    "ann_id": "202231",
    "ann_date": "20261126",
    "ticker": "MBB12529",
+   "title": "Military Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202231"
   },
@@ -54652,6 +54760,7 @@
    "ann_id": "202489",
    "ann_date": "20261125",
    "ticker": "SMB",
+   "title": "Sai Gon - Mien Trung Beer Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202489"
   },
@@ -54659,6 +54768,7 @@
    "ann_id": "202683",
    "ann_date": "20261125",
    "ticker": "PS1L12601",
+   "title": "Phuoc Son Investment Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202683"
   },
@@ -54666,6 +54776,7 @@
    "ann_id": "202670",
    "ann_date": "20261125",
    "ticker": "ECF12502",
+   "title": "Encapital Financial Technology Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202670"
   },
@@ -54673,6 +54784,7 @@
    "ann_id": "202739",
    "ann_date": "20261125",
    "ticker": "BHD12401",
+   "title": "Joint Stock Company Huy Duong Group",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202739"
   },
@@ -54680,6 +54792,7 @@
    "ann_id": "202623",
    "ann_date": "20261125",
    "ticker": "IPA12405",
+   "title": "IPA Investments Group Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202623"
   },
@@ -54687,6 +54800,7 @@
    "ann_id": "201906",
    "ann_date": "20261125",
    "ticker": "BID12211",
+   "title": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201906"
   },
@@ -54694,6 +54808,7 @@
    "ann_id": "202344",
    "ann_date": "20261125",
    "ticker": "AFX",
+   "title": "An Giang Agriculture and Foods Import –  Export Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202344"
   },
@@ -54701,6 +54816,7 @@
    "ann_id": "201917",
    "ann_date": "20261125",
    "ticker": "MSF12403",
+   "title": "MB SHINSEI FINANCE LIMITED LIABILITY COMPANY",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201917"
   },
@@ -54708,6 +54824,7 @@
    "ann_id": "202205",
    "ann_date": "20261125",
    "ticker": "NHV",
+   "title": "Nirvana Health Vietnam Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202205"
   },
@@ -54715,6 +54832,7 @@
    "ann_id": "202230",
    "ann_date": "20261125",
    "ticker": "MBB12528",
+   "title": "Military Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202230"
   },
@@ -54722,6 +54840,7 @@
    "ann_id": "202801",
    "ann_date": "20261124",
    "ticker": "OCB12530",
+   "title": "OCB12530: Hủy ngày đăng ký cuối cùng để thực hiện quyền",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202801"
   },
@@ -54729,6 +54848,7 @@
    "ann_id": "202678",
    "ann_date": "20261124",
    "ticker": "OCB12530",
+   "title": "Orient Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202678"
   },
@@ -54736,6 +54856,7 @@
    "ann_id": "201151",
    "ann_date": "20261123",
    "ticker": "TSO12604",
+   "title": "Thai Son Investment Construction Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201151"
   },
@@ -54743,6 +54864,7 @@
    "ann_id": "202106",
    "ann_date": "20261123",
    "ticker": "CTG12419",
+   "title": "Vietnam Joint Stock Commercial Bank for Industry and Trade",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202106"
   },
@@ -54750,6 +54872,7 @@
    "ann_id": "202229",
    "ann_date": "20261123",
    "ticker": "MBB12527",
+   "title": "Military Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202229"
   },
@@ -54757,6 +54880,7 @@
    "ann_id": "202622",
    "ann_date": "20261123",
    "ticker": "MNB425035",
+   "title": "Nha Be Garment Corporation – Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202622"
   },
@@ -54764,6 +54888,7 @@
    "ann_id": "201557",
    "ann_date": "20261123",
    "ticker": "SSA12105",
+   "title": "Sunshine AM Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201557"
   },
@@ -54771,6 +54896,7 @@
    "ann_id": "202516",
    "ann_date": "20261123",
    "ticker": "HAM",
+   "title": "Hau Giang Materials Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202516"
   },
@@ -54778,6 +54904,7 @@
    "ann_id": "201274",
    "ann_date": "20261123",
    "ticker": "TD2328101",
+   "title": "State Treasury - Ministry of Finance",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201274"
   },
@@ -54785,6 +54912,7 @@
    "ann_id": "202011",
    "ann_date": "20261123",
    "ticker": "MVB",
+   "title": "Vinacomin – Viet Bac Mining Industry Holding Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202011"
   },
@@ -54792,6 +54920,7 @@
    "ann_id": "201344",
    "ann_date": "20261123",
    "ticker": "BVBS17064",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201344"
   },
@@ -54799,6 +54928,7 @@
    "ann_id": "201978",
    "ann_date": "20261123",
    "ticker": "TIX",
+   "title": "TAN BINH IMPORT-EXPORT JOINT STOCK CORPORATION",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201978"
   },
@@ -54806,6 +54936,7 @@
    "ann_id": "202504",
    "ann_date": "20261120",
    "ticker": "BAB12510",
+   "title": "Bac A Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202504"
   },
@@ -54813,6 +54944,7 @@
    "ann_id": "202443",
    "ann_date": "20261120",
    "ticker": "ORS12502",
+   "title": "Tien Phong Securities Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202443"
   },
@@ -54820,6 +54952,7 @@
    "ann_id": "202155",
    "ann_date": "20261120",
    "ticker": "KSV",
+   "title": "Vinacomin – Minerals Holding Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202155"
   },
@@ -54827,6 +54960,7 @@
    "ann_id": "202408",
    "ann_date": "20261120",
    "ticker": "TPB12447",
+   "title": "Tien Phong Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202408"
   },
@@ -54834,6 +54968,7 @@
    "ann_id": "202069",
    "ann_date": "20261120",
    "ticker": "MH3",
+   "title": "Binh Long Rubber Industrial Park Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202069"
   },
@@ -54841,6 +54976,7 @@
    "ann_id": "202393",
    "ann_date": "20261120",
    "ticker": "SZB",
+   "title": "Sonadezi Long Binh Shareholding Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202393"
   },
@@ -54848,6 +54984,7 @@
    "ann_id": "201476",
    "ann_date": "20261120",
    "ticker": "VJC12335",
+   "title": "VIETJET Aviation Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201476"
   },
@@ -54855,6 +54992,7 @@
    "ann_id": "201955",
    "ann_date": "20261120",
    "ticker": "MQN",
+   "title": "Quang Ngai Urban Environment Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201955"
   },
@@ -54862,6 +55000,7 @@
    "ann_id": "201342",
    "ann_date": "20261120",
    "ticker": "BVBS20120",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201342"
   },
@@ -54869,6 +55008,7 @@
    "ann_id": "201343",
    "ann_date": "20261120",
    "ticker": "BVBS20126",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201343"
   },
@@ -54876,6 +55016,7 @@
    "ann_id": "201483",
    "ann_date": "20261119",
    "ticker": "VJC12309",
+   "title": "VIETJET Aviation Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201483"
   },
@@ -54883,6 +55024,7 @@
    "ann_id": "201677",
    "ann_date": "20261119",
    "ticker": "PVB",
+   "title": "PetroVietnam Coating Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201677"
   },
@@ -54890,6 +55032,7 @@
    "ann_id": "202025",
    "ann_date": "20261119",
    "ticker": "MBN",
+   "title": "Bac Ninh Urban Environment And Public Works Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202025"
   },
@@ -54897,6 +55040,7 @@
    "ann_id": "201623",
    "ann_date": "20261119",
    "ticker": "CTG12338",
+   "title": "Vietnam Joint Stock Commercial Bank for Industry and Trade",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201623"
   },
@@ -54904,6 +55048,7 @@
    "ann_id": "202390",
    "ann_date": "20261119",
    "ticker": "NLG12501",
+   "title": "Nam Long Investment Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202390"
   },
@@ -54911,6 +55056,7 @@
    "ann_id": "202422",
    "ann_date": "20261119",
    "ticker": "TPB12445",
+   "title": "Tien Phong Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202422"
   },
@@ -54918,6 +55064,7 @@
    "ann_id": "202129",
    "ann_date": "20261119",
    "ticker": "DLT",
+   "title": "Vinacomin - Tourism & Trading Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202129"
   },
@@ -54925,6 +55072,7 @@
    "ann_id": "201273",
    "ann_date": "20261119",
    "ticker": "TD2035028",
+   "title": "State Treasury - Ministry of Finance",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201273"
   },
@@ -54932,6 +55080,7 @@
    "ann_id": "202674",
    "ann_date": "20261119",
    "ticker": "DSD",
+   "title": "DSD: Hủy Thông báo về ngày đăng ký cuối cùng để thực hiện quyền  cho người sở hữu chứng khoán",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202674"
   },
@@ -54939,6 +55088,7 @@
    "ann_id": "201364",
    "ann_date": "20261118",
    "ticker": "BVDB21076",
+   "title": "Vietnam Development Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201364"
   },
@@ -54946,6 +55096,7 @@
    "ann_id": "201477",
    "ann_date": "20261118",
    "ticker": "VJC12334",
+   "title": "VIETJET Aviation Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201477"
   },
@@ -54953,6 +55104,7 @@
    "ann_id": "201271",
    "ann_date": "20261118",
    "ticker": "TD2136030",
+   "title": "State Treasury - Ministry of Finance",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201271"
   },
@@ -54960,6 +55112,7 @@
    "ann_id": "201365",
    "ann_date": "20261118",
    "ticker": "BVDB21091",
+   "title": "Vietnam Development Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201365"
   },
@@ -54967,6 +55120,7 @@
    "ann_id": "202211",
    "ann_date": "20261118",
    "ticker": "CMW",
+   "title": "Ca Mau Water Supply Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202211"
   },
@@ -54974,6 +55128,7 @@
    "ann_id": "202237",
    "ann_date": "20261118",
    "ticker": "TSL12101",
+   "title": "Thai Son – Long An Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202237"
   },
@@ -54981,6 +55136,7 @@
    "ann_id": "202238",
    "ann_date": "20261118",
    "ticker": "TSL12102",
+   "title": "Thai Son – Long An Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202238"
   },
@@ -54988,6 +55144,7 @@
    "ann_id": "201362",
    "ann_date": "20261118",
    "ticker": "BVDB21061",
+   "title": "Vietnam Development Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201362"
   },
@@ -54995,6 +55152,7 @@
    "ann_id": "202029",
    "ann_date": "20261118",
    "ticker": "NSC",
+   "title": "National Seed Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202029"
   },
@@ -55002,6 +55160,7 @@
    "ann_id": "201146",
    "ann_date": "20261118",
    "ticker": "TSO12502",
+   "title": "Thai Son Investment Construction Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201146"
   },
@@ -55009,6 +55168,7 @@
    "ann_id": "201339",
    "ann_date": "20261117",
    "ticker": "BVBS23246",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201339"
   },
@@ -55016,6 +55176,7 @@
    "ann_id": "202098",
    "ann_date": "20261117",
    "ticker": "TIN",
+   "title": "VietCredit Finance Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202098"
   },
@@ -55023,6 +55184,7 @@
    "ann_id": "202219",
    "ann_date": "20261117",
    "ticker": "PRT",
+   "title": "Binh Duong Producing and Trading Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202219"
   },
@@ -55030,6 +55192,7 @@
    "ann_id": "202327",
    "ann_date": "20261117",
    "ticker": "SHS12503",
+   "title": "SaiGon - Hanoi Securities Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202327"
   },
@@ -55037,6 +55200,7 @@
    "ann_id": "201340",
    "ann_date": "20261117",
    "ticker": "BVBS23272",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201340"
   },
@@ -55044,6 +55208,7 @@
    "ann_id": "201341",
    "ann_date": "20261117",
    "ticker": "BVBS25022",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201341"
   },
@@ -55051,6 +55216,7 @@
    "ann_id": "202115",
    "ann_date": "20261117",
    "ticker": "TPQ12104",
+   "title": "Toan Hai Van Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202115"
   },
@@ -55058,6 +55224,7 @@
    "ann_id": "201338",
    "ann_date": "20261117",
    "ticker": "BVBS17063",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201338"
   },
@@ -55065,6 +55232,7 @@
    "ann_id": "201358",
    "ann_date": "20261117",
    "ticker": "BVDB20085",
+   "title": "Vietnam Development Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201358"
   },
@@ -55072,6 +55240,7 @@
    "ann_id": "202040",
    "ann_date": "20261117",
    "ticker": "TCB12524",
+   "title": "Vietnam Technological and Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202040"
   },
@@ -55079,6 +55248,7 @@
    "ann_id": "201864",
    "ann_date": "20261116",
    "ticker": "KNCL12601",
+   "title": "KN Cam Ranh Company Limited",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201864"
   },
@@ -55086,6 +55256,7 @@
    "ann_id": "201927",
    "ann_date": "20261116",
    "ticker": "GIL",
+   "title": "Binh Thanh Import-Export Production and Trade Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201927"
   },
@@ -55093,6 +55264,7 @@
    "ann_id": "202752",
    "ann_date": "20261116",
    "ticker": "SSA12104",
+   "title": "SSA12104: Hủy thông báo ngày đăng ký cuối cùng chốt danh sách NSHTP thực hiện quyền",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202752"
   },
@@ -55100,6 +55272,7 @@
    "ann_id": "202162",
    "ann_date": "20261116",
    "ticker": "TPB12333",
+   "title": "Tien Phong Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202162"
   },
@@ -55107,6 +55280,7 @@
    "ann_id": "201728",
    "ann_date": "20261116",
    "ticker": "TNG124027",
+   "title": "TNG Investment And Trading Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201728"
   },
@@ -55114,6 +55288,7 @@
    "ann_id": "202028",
    "ann_date": "20261116",
    "ticker": "CPT12201",
+   "title": "Transportation Investment and Construction Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202028"
   },
@@ -55121,6 +55296,7 @@
    "ann_id": "202174",
    "ann_date": "20261116",
    "ticker": "BID12556",
+   "title": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202174"
   },
@@ -55128,6 +55304,7 @@
    "ann_id": "201671",
    "ann_date": "20261116",
    "ticker": "MTV",
+   "title": "Vung Tau Environment Services And Urban Project Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201671"
   },
@@ -55135,6 +55312,7 @@
    "ann_id": "201269",
    "ann_date": "20261116",
    "ticker": "TD2535029",
+   "title": "State Treasury - Ministry of Finance",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201269"
   },
@@ -55142,6 +55320,7 @@
    "ann_id": "201354",
    "ann_date": "20261116",
    "ticker": "BVDB19042",
+   "title": "Vietnam Development Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201354"
   },
@@ -55149,6 +55328,7 @@
    "ann_id": "201859",
    "ann_date": "20261113",
    "ticker": "VCB12105",
+   "title": "Joint Stock Commercial bank for Foreign Trade of Vietnam",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201859"
   },
@@ -55156,6 +55336,7 @@
    "ann_id": "201889",
    "ann_date": "20261113",
    "ticker": "BID12513",
+   "title": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201889"
   },
@@ -55163,6 +55344,7 @@
    "ann_id": "201812",
    "ann_date": "20261113",
    "ticker": "VBA12104",
+   "title": "Viet Nam Bank For Agriculture and Rural Development",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201812"
   },
@@ -55170,6 +55352,7 @@
    "ann_id": "201837",
    "ann_date": "20261113",
    "ticker": "LBM",
+   "title": "Lamdong Minerals and Building Materials Join Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201837"
   },
@@ -55177,6 +55360,7 @@
    "ann_id": "202082",
    "ann_date": "20261113",
    "ticker": "VEA",
+   "title": "VietNam Engine and Agricultural Machinery Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202082"
   },
@@ -55184,6 +55368,7 @@
    "ann_id": "201475",
    "ann_date": "20261113",
    "ticker": "VJC12405",
+   "title": "VIETJET Aviation Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201475"
   },
@@ -55191,6 +55376,7 @@
    "ann_id": "202119",
    "ann_date": "20261113",
    "ticker": "BPB12101",
+   "title": "Becamex Binh Phuoc Infrastructure Development  Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202119"
   },
@@ -55198,6 +55384,7 @@
    "ann_id": "201932",
    "ann_date": "20261113",
    "ticker": "BID12370",
+   "title": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201932"
   },
@@ -55205,6 +55392,7 @@
    "ann_id": "202179",
    "ann_date": "20261113",
    "ticker": "UDJ",
+   "title": "Becamex Urban Development Joint - Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202179"
   },
@@ -55212,6 +55400,7 @@
    "ann_id": "201862",
    "ann_date": "20261113",
    "ticker": "BID12557",
+   "title": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201862"
   },
@@ -55219,6 +55408,7 @@
    "ann_id": "201793",
    "ann_date": "20261112",
    "ticker": "VHM12606",
+   "title": "Vinhomes Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201793"
   },
@@ -55226,6 +55416,7 @@
    "ann_id": "201845",
    "ann_date": "20261112",
    "ticker": "HDB12509",
+   "title": "Ho Chi Minh City Development Joint Stock Commercial Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201845"
   },
@@ -55233,6 +55424,7 @@
    "ann_id": "201675",
    "ann_date": "20261112",
    "ticker": "TCB12523",
+   "title": "Vietnam Technological and Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201675"
   },
@@ -55240,6 +55432,7 @@
    "ann_id": "202039",
    "ann_date": "20261112",
    "ticker": "GMX",
+   "title": "My Xuan Brick Tile Pottery and Construction Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202039"
   },
@@ -55247,6 +55440,7 @@
    "ann_id": "201268",
    "ann_date": "20261112",
    "ticker": "TD2131019",
+   "title": "State Treasury - Ministry of Finance",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201268"
   },
@@ -55254,6 +55448,7 @@
    "ann_id": "202079",
    "ann_date": "20261112",
    "ticker": "NTP",
+   "title": "Tien Phong Plastic JSC",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202079"
   },
@@ -55261,6 +55456,7 @@
    "ann_id": "202089",
    "ann_date": "20261112",
    "ticker": "BNC12501",
+   "title": "Ba Na Service Cable Car Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202089"
   },
@@ -55268,6 +55464,7 @@
    "ann_id": "202090",
    "ann_date": "20261112",
    "ticker": "BNC12502",
+   "title": "Ba Na Service Cable Car Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202090"
   },
@@ -55275,6 +55472,7 @@
    "ann_id": "202108",
    "ann_date": "20261112",
    "ticker": "LPB12514",
+   "title": "Fortune Vietnam Joint Stock Commercial Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202108"
   },
@@ -55282,6 +55480,7 @@
    "ann_id": "201861",
    "ann_date": "20261112",
    "ticker": "WCS",
+   "title": "West Coach Station Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201861"
   },
@@ -55289,6 +55488,7 @@
    "ann_id": "201704",
    "ann_date": "20261111",
    "ticker": "TNG",
+   "title": "TNG Investment And Trading Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201704"
   },
@@ -55296,6 +55496,7 @@
    "ann_id": "202015",
    "ann_date": "20261111",
    "ticker": "TPB12547",
+   "title": "Tien Phong Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202015"
   },
@@ -55303,6 +55504,7 @@
    "ann_id": "201266",
    "ann_date": "20261111",
    "ticker": "TD2237126",
+   "title": "State Treasury - Ministry of Finance",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201266"
   },
@@ -55310,6 +55512,7 @@
    "ann_id": "201267",
    "ann_date": "20261111",
    "ticker": "TD2232112",
+   "title": "State Treasury - Ministry of Finance",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201267"
   },
@@ -55317,6 +55520,7 @@
    "ann_id": "201674",
    "ann_date": "20261111",
    "ticker": "PTC",
+   "title": "Icapital Investment Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201674"
   },
@@ -55324,6 +55528,7 @@
    "ann_id": "201737",
    "ann_date": "20261111",
    "ticker": "NPM12209",
+   "title": "Nui Phao Mining Company Ltd",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201737"
   },
@@ -55331,6 +55536,7 @@
    "ann_id": "201247",
    "ann_date": "20261111",
    "ticker": "NUE",
+   "title": "Nha Trang Urban Enviromental Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201247"
   },
@@ -55338,6 +55544,7 @@
    "ann_id": "201694",
    "ann_date": "20261111",
    "ticker": "NAG",
+   "title": "Nagakawa Vietnam JSC",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201694"
   },
@@ -55345,6 +55552,7 @@
    "ann_id": "202020",
    "ann_date": "20261111",
    "ticker": "TPB12442",
+   "title": "Tien Phong Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202020"
   },
@@ -55352,6 +55560,7 @@
    "ann_id": "202023",
    "ann_date": "20261111",
    "ticker": "VPI",
+   "title": "Van Phu Real Estate Development Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202023"
   },
@@ -55359,6 +55568,7 @@
    "ann_id": "201561",
    "ann_date": "20261110",
    "ticker": "NKG",
+   "title": "NamKim Steel Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201561"
   },
@@ -55366,6 +55576,7 @@
    "ann_id": "201602",
    "ann_date": "20261110",
    "ticker": "CTF",
+   "title": "City Auto Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201602"
   },
@@ -55373,6 +55584,7 @@
    "ann_id": "201933",
    "ann_date": "20261110",
    "ticker": "PIS",
+   "title": "PISICO Binh Dinh Corporation – Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201933"
   },
@@ -55380,6 +55592,7 @@
    "ann_id": "201684",
    "ann_date": "20261110",
    "ticker": "BID12552",
+   "title": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201684"
   },
@@ -55387,6 +55600,7 @@
    "ann_id": "201743",
    "ann_date": "20261110",
    "ticker": "VCB12103",
+   "title": "Joint Stock Commercial bank for Foreign Trade of Vietnam",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201743"
   },
@@ -55394,6 +55608,7 @@
    "ann_id": "201331",
    "ann_date": "20261110",
    "ticker": "BVBS23270",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201331"
   },
@@ -55401,6 +55616,7 @@
    "ann_id": "201698",
    "ann_date": "20261110",
    "ticker": "HAN",
+   "title": "Hanoi Construction Corporation - JSC",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201698"
   },
@@ -55408,6 +55624,7 @@
    "ann_id": "201919",
    "ann_date": "20261110",
    "ticker": "MSF12601",
+   "title": "MB SHINSEI FINANCE LIMITED LIABILITY COMPANY",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201919"
   },
@@ -55415,6 +55632,7 @@
    "ann_id": "201265",
    "ann_date": "20261110",
    "ticker": "TD1828119",
+   "title": "State Treasury - Ministry of Finance",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201265"
   },
@@ -55422,6 +55640,7 @@
    "ann_id": "201781",
    "ann_date": "20261110",
    "ticker": "CHS",
+   "title": "Ho Chi Minh City Public Lighting Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201781"
   },
@@ -55429,6 +55648,7 @@
    "ann_id": "201700",
    "ann_date": "20261109",
    "ticker": "HEV",
+   "title": "Higher Educational & Vocational Book JSC",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201700"
   },
@@ -55436,6 +55656,7 @@
    "ann_id": "201313",
    "ann_date": "20261109",
    "ticker": "F8812506",
+   "title": "F88 Business Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201313"
   },
@@ -55443,6 +55664,7 @@
    "ann_id": "201465",
    "ann_date": "20261109",
    "ticker": "CVPB2610",
+   "title": "Shinhan Securities Viet Nam Co., LTD",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201465"
   },
@@ -55450,6 +55672,7 @@
    "ann_id": "201739",
    "ann_date": "20261109",
    "ticker": "NPM12304",
+   "title": "Nui Phao Mining Company Ltd",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201739"
   },
@@ -55457,6 +55680,7 @@
    "ann_id": "201463",
    "ann_date": "20261109",
    "ticker": "CSTB2609",
+   "title": "Shinhan Securities Viet Nam Co., LTD",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201463"
   },
@@ -55464,6 +55688,7 @@
    "ann_id": "201834",
    "ann_date": "20261109",
    "ticker": "RBC",
+   "title": "Rubber industry and import - export joint stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201834"
   },
@@ -55471,6 +55696,7 @@
    "ann_id": "201644",
    "ann_date": "20261109",
    "ticker": "CSHB2608",
+   "title": "Shinhan Securities Viet Nam Co., LTD",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201644"
   },
@@ -55478,6 +55704,7 @@
    "ann_id": "201457",
    "ann_date": "20261109",
    "ticker": "CFPT2613",
+   "title": "Shinhan Securities Viet Nam Co., LTD",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201457"
   },
@@ -55485,6 +55712,7 @@
    "ann_id": "201740",
    "ann_date": "20261109",
    "ticker": "NPM12305",
+   "title": "Nui Phao Mining Company Ltd",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201740"
   },
@@ -55492,6 +55720,7 @@
    "ann_id": "201738",
    "ann_date": "20261109",
    "ticker": "NPM12303",
+   "title": "Nui Phao Mining Company Ltd",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201738"
   },
@@ -55499,6 +55728,7 @@
    "ann_id": "201021",
    "ann_date": "20261106",
    "ticker": "EIB12403",
+   "title": "Viet Nam Export Import Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201021"
   },
@@ -55506,6 +55736,7 @@
    "ann_id": "201022",
    "ann_date": "20261106",
    "ticker": "EIB12404",
+   "title": "Viet Nam Export Import Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201022"
   },
@@ -55513,6 +55744,7 @@
    "ann_id": "201799",
    "ann_date": "20261106",
    "ticker": "TPB12326",
+   "title": "Tien Phong Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201799"
   },
@@ -55520,6 +55752,7 @@
    "ann_id": "201575",
    "ann_date": "20261106",
    "ticker": "QNT",
+   "title": "Quang Nam Consulting and Investment Development Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201575"
   },
@@ -55527,6 +55760,7 @@
    "ann_id": "201954",
    "ann_date": "20261106",
    "ticker": "FCN12601",
+   "title": "FECON Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201954"
   },
@@ -55534,6 +55768,7 @@
    "ann_id": "201410",
    "ann_date": "20261106",
    "ticker": "TTZ",
+   "title": "Tien Trung Investment Construction And Technology Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201410"
   },
@@ -55541,6 +55776,7 @@
    "ann_id": "201874",
    "ann_date": "20261106",
    "ticker": "TV6",
+   "title": "EMA LAND Group Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201874"
   },
@@ -55548,6 +55784,7 @@
    "ann_id": "201734",
    "ann_date": "20261106",
    "ticker": "QTP",
+   "title": "Quang Ninh Thermal Power Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201734"
   },
@@ -55555,6 +55792,7 @@
    "ann_id": "201191",
    "ann_date": "20261106",
    "ticker": "BID12506",
+   "title": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201191"
   },
@@ -55562,6 +55800,7 @@
    "ann_id": "201024",
    "ann_date": "20261105",
    "ticker": "SGN",
+   "title": "Saigon Ground Services Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201024"
   },
@@ -55569,6 +55808,7 @@
    "ann_id": "200750",
    "ann_date": "20261105",
    "ticker": "SZG",
+   "title": "Sonadezi Giang Dien Shareholding Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200750"
   },
@@ -55576,6 +55816,7 @@
    "ann_id": "201479",
    "ann_date": "20261105",
    "ticker": "VJC12332",
+   "title": "VIETJET Aviation Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201479"
   },
@@ -55583,6 +55824,7 @@
    "ann_id": "201437",
    "ann_date": "20261105",
    "ticker": "LLP12301",
+   "title": "Lien Lap Investment Business Real Estate Company Limited",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201437"
   },
@@ -55590,6 +55832,7 @@
    "ann_id": "201726",
    "ann_date": "20261105",
    "ticker": "HDB12508",
+   "title": "Ho Chi Minh City Development Joint Stock Commercial Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201726"
   },
@@ -55597,6 +55840,7 @@
    "ann_id": "201516",
    "ann_date": "20261105",
    "ticker": "TPB12440",
+   "title": "Tien Phong Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201516"
   },
@@ -55604,6 +55848,7 @@
    "ann_id": "201149",
    "ann_date": "20261105",
    "ticker": "TSO12602",
+   "title": "Thai Son Investment Construction Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201149"
   },
@@ -55611,6 +55856,7 @@
    "ann_id": "201656",
    "ann_date": "20261105",
    "ticker": "PNT",
+   "title": "Phu Nhuan Technical Construction Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201656"
   },
@@ -55618,6 +55864,7 @@
    "ann_id": "201111",
    "ann_date": "20261105",
    "ticker": "VIC12506",
+   "title": "Vingroup Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201111"
   },
@@ -55625,6 +55872,7 @@
    "ann_id": "201448",
    "ann_date": "20261105",
    "ticker": "CTS",
+   "title": "VietinBank Securities Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201448"
   },
@@ -55632,6 +55880,7 @@
    "ann_id": "201798",
    "ann_date": "20261104",
    "ticker": "ENC12401",
+   "title": "DK ENC Viet Nam Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201798"
   },
@@ -55639,6 +55888,7 @@
    "ann_id": "201433",
    "ann_date": "20261104",
    "ticker": "SBH",
+   "title": "Song Ba Ha Hydro Power Join Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201433"
   },
@@ -55646,6 +55896,7 @@
    "ann_id": "201480",
    "ann_date": "20261104",
    "ticker": "VJC12331",
+   "title": "VIETJET Aviation Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201480"
   },
@@ -55653,6 +55904,7 @@
    "ann_id": "201777",
    "ann_date": "20261104",
    "ticker": "HGI",
+   "title": "Hoang Anh Gia Lai International Investment Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201777"
   },
@@ -55660,6 +55912,7 @@
    "ann_id": "201810",
    "ann_date": "20261104",
    "ticker": "VNS",
+   "title": "Vietnam Sun Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201810"
   },
@@ -55667,6 +55920,7 @@
    "ann_id": "201519",
    "ann_date": "20261104",
    "ticker": "ASG12501",
+   "title": "ASG Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201519"
   },
@@ -55674,6 +55928,7 @@
    "ann_id": "201324",
    "ann_date": "20261104",
    "ticker": "BVBS15173",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201324"
   },
@@ -55681,6 +55936,7 @@
    "ann_id": "201447",
    "ann_date": "20261104",
    "ticker": "VTM",
+   "title": "Vinacomin- Transportation and Miner Commuting Service Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201447"
   },
@@ -55688,6 +55944,7 @@
    "ann_id": "201548",
    "ann_date": "20261104",
    "ticker": "ISH",
+   "title": "IDICO Srok Phu Mieng Hydropower Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201548"
   },
@@ -55695,6 +55952,7 @@
    "ann_id": "201690",
    "ann_date": "20261104",
    "ticker": "C69",
+   "title": "1369 Construction Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201690"
   },
@@ -55702,6 +55960,7 @@
    "ann_id": "201699",
    "ann_date": "20261103",
    "ticker": "G36",
+   "title": "36 Corporation -JCS",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201699"
   },
@@ -55709,6 +55968,7 @@
    "ann_id": "201321",
    "ann_date": "20261103",
    "ticker": "BVBS17061",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201321"
   },
@@ -55716,6 +55976,7 @@
    "ann_id": "201322",
    "ann_date": "20261103",
    "ticker": "BVBS17092",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201322"
   },
@@ -55723,6 +55984,7 @@
    "ann_id": "201323",
    "ann_date": "20261103",
    "ticker": "BVBS22249",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201323"
   },
@@ -55730,6 +55992,7 @@
    "ann_id": "201770",
    "ann_date": "20261103",
    "ticker": "TCB",
+   "title": "Vietnam Technological and Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201770"
   },
@@ -55737,6 +56000,7 @@
    "ann_id": "201390",
    "ann_date": "20261103",
    "ticker": "HND",
+   "title": "Hai Phong Thermal Power Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201390"
   },
@@ -55744,6 +56008,7 @@
    "ann_id": "201522",
    "ann_date": "20261103",
    "ticker": "TPB12546",
+   "title": "Tien Phong Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201522"
   },
@@ -55751,6 +56016,7 @@
    "ann_id": "201703",
    "ann_date": "20261103",
    "ticker": "SLS",
+   "title": "Son La Sugar Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201703"
   },
@@ -55758,6 +56024,7 @@
    "ann_id": "201669",
    "ann_date": "20261103",
    "ticker": "CII425021",
+   "title": "Ho Chi Minh City Infrastructure Investment Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201669"
   },
@@ -55765,6 +56032,7 @@
    "ann_id": "201521",
    "ann_date": "20261103",
    "ticker": "TPB12546",
+   "title": "Tien Phong Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201521"
   },
@@ -55772,6 +56040,7 @@
    "ann_id": "201028",
    "ann_date": "20261102",
    "ticker": "PRC",
+   "title": "Portserco Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201028"
   },
@@ -55779,6 +56048,7 @@
    "ann_id": "200975",
    "ann_date": "20261102",
    "ticker": "CLW",
+   "title": "Cho Lon Water Supply Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200975"
   },
@@ -55786,6 +56056,7 @@
    "ann_id": "201320",
    "ann_date": "20261102",
    "ticker": "BVBS23187",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201320"
   },
@@ -55793,6 +56064,7 @@
    "ann_id": "202810",
    "ann_date": "20261102",
    "ticker": "SMC",
+   "title": "SMC TRADING INVESTMENT JOINT STOCK COMPANY",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/202810"
   },
@@ -55800,6 +56072,7 @@
    "ann_id": "201621",
    "ann_date": "20261102",
    "ticker": "VDS",
+   "title": "Viet Dragon Securities Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201621"
   },
@@ -55807,6 +56080,7 @@
    "ann_id": "201116",
    "ann_date": "20261102",
    "ticker": "PMJ",
+   "title": "Posts and Telecommunications Material Supply Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201116"
   },
@@ -55814,6 +56088,7 @@
    "ann_id": "201562",
    "ann_date": "20261102",
    "ticker": "SMC",
+   "title": "SMC TRADING INVESTMENT JOINT STOCK COMPANY",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201562"
   },
@@ -55821,6 +56096,7 @@
    "ann_id": "201347",
    "ann_date": "20261102",
    "ticker": "BVDB15251",
+   "title": "Vietnam Development Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201347"
   },
@@ -55828,6 +56104,7 @@
    "ann_id": "201670",
    "ann_date": "20261102",
    "ticker": "BCM12503",
+   "title": "BECAMEX INVESTMENT AND INDUSTRIAL DEVELOPMENT GROUP",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201670"
   },
@@ -55835,6 +56112,7 @@
    "ann_id": "201608",
    "ann_date": "20261102",
    "ticker": "TAU12502",
+   "title": "Tasco Auto Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201608"
   },
@@ -55842,6 +56120,7 @@
    "ann_id": "201218",
    "ann_date": "20261030",
    "ticker": "ANV",
+   "title": "Nam Viet Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201218"
   },
@@ -55849,6 +56128,7 @@
    "ann_id": "201636",
    "ann_date": "20261030",
    "ticker": "NED",
+   "title": "North-West Electric Investment And Development Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201636"
   },
@@ -55856,6 +56136,7 @@
    "ann_id": "201084",
    "ann_date": "20261030",
    "ticker": "SJG",
+   "title": "Song Da Corporation - JSC",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201084"
   },
@@ -55863,6 +56144,7 @@
    "ann_id": "201641",
    "ann_date": "20261030",
    "ticker": "TCB",
+   "title": "Vietnam Technological and Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201641"
   },
@@ -55870,6 +56152,7 @@
    "ann_id": "201234",
    "ann_date": "20261030",
    "ticker": "MSR12304",
+   "title": "Masan High-Tech Materials Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201234"
   },
@@ -55877,6 +56160,7 @@
    "ann_id": "201470",
    "ann_date": "20261030",
    "ticker": "VHM12502",
+   "title": "Vinhomes Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201470"
   },
@@ -55884,6 +56168,7 @@
    "ann_id": "201508",
    "ann_date": "20261030",
    "ticker": "GHC",
+   "title": "Gia Lai Hydropower Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201508"
   },
@@ -55891,6 +56176,7 @@
    "ann_id": "201517",
    "ann_date": "20261030",
    "ticker": "TPB12545",
+   "title": "Tien Phong Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201517"
   },
@@ -55898,6 +56184,7 @@
    "ann_id": "201568",
    "ann_date": "20261030",
    "ticker": "LPB12412",
+   "title": "Fortune Vietnam Joint Stock Commercial Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201568"
   },
@@ -55905,6 +56192,7 @@
    "ann_id": "201514",
    "ann_date": "20261030",
    "ticker": "NT2",
+   "title": "Petrovietnam Power Nhon Trach 2 Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201514"
   },
@@ -55912,6 +56200,7 @@
    "ann_id": "200992",
    "ann_date": "20261029",
    "ticker": "SGJ12303",
+   "title": "Sai Gon Capital Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200992"
   },
@@ -55919,6 +56208,7 @@
    "ann_id": "200824",
    "ann_date": "20261029",
    "ticker": "CTG12418",
+   "title": "Vietnam Joint Stock Commercial Bank for Industry and Trade",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200824"
   },
@@ -55926,6 +56216,7 @@
    "ann_id": "201315",
    "ann_date": "20261029",
    "ticker": "F88126015",
+   "title": "F88 Business Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201315"
   },
@@ -55933,6 +56224,7 @@
    "ann_id": "201088",
    "ann_date": "20261029",
    "ticker": "VIC12505",
+   "title": "Vingroup Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201088"
   },
@@ -55940,6 +56232,7 @@
    "ann_id": "201560",
    "ann_date": "20261029",
    "ticker": "DSH",
+   "title": "Dong Son Holdings Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201560"
   },
@@ -55947,6 +56240,7 @@
    "ann_id": "201258",
    "ann_date": "20261029",
    "ticker": "DAC",
+   "title": "382 Dong Anh JSC",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201258"
   },
@@ -55954,6 +56248,7 @@
    "ann_id": "201481",
    "ann_date": "20261029",
    "ticker": "VJC12330",
+   "title": "VIETJET Aviation Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201481"
   },
@@ -55961,6 +56256,7 @@
    "ann_id": "201482",
    "ann_date": "20261029",
    "ticker": "VJC12329",
+   "title": "VIETJET Aviation Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201482"
   },
@@ -55968,6 +56264,7 @@
    "ann_id": "201211",
    "ann_date": "20261029",
    "ticker": "TAH",
+   "title": "Thuan An Paper Service Trading Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201211"
   },
@@ -55975,6 +56272,7 @@
    "ann_id": "201372",
    "ann_date": "20261029",
    "ticker": "VPB12514",
+   "title": "Vietnam Prosperity Joint Stock Commercial Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201372"
   },
@@ -55982,6 +56280,7 @@
    "ann_id": "200393",
    "ann_date": "20261028",
    "ticker": "CHPG2621",
+   "title": "KIS VIET NAM SECURITIES CORPORATION",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200393"
   },
@@ -55989,6 +56288,7 @@
    "ann_id": "200342",
    "ann_date": "20261028",
    "ticker": "CSHB2610",
+   "title": "KIS VIET NAM SECURITIES CORPORATION",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200342"
   },
@@ -55996,6 +56296,7 @@
    "ann_id": "201000",
    "ann_date": "20261028",
    "ticker": "BAF",
+   "title": "BAF Viet Nam Agriculture Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201000"
   },
@@ -56003,6 +56304,7 @@
    "ann_id": "200650",
    "ann_date": "20261028",
    "ticker": "VAF",
+   "title": "Van Dien Fused Magnesium Phosphate Fertilizer Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200650"
   },
@@ -56010,6 +56312,7 @@
    "ann_id": "200392",
    "ann_date": "20261028",
    "ticker": "CFPT2616",
+   "title": "KIS VIET NAM SECURITIES CORPORATION",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200392"
   },
@@ -56017,6 +56320,7 @@
    "ann_id": "200425",
    "ann_date": "20261028",
    "ticker": "CSTB2614",
+   "title": "KIS VIET NAM SECURITIES CORPORATION",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200425"
   },
@@ -56024,6 +56328,7 @@
    "ann_id": "200335",
    "ann_date": "20261028",
    "ticker": "CHDB2606",
+   "title": "KIS VIET NAM SECURITIES CORPORATION",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200335"
   },
@@ -56031,6 +56336,7 @@
    "ann_id": "200345",
    "ann_date": "20261028",
    "ticker": "CSSB2607",
+   "title": "KIS VIET NAM SECURITIES CORPORATION",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200345"
   },
@@ -56038,6 +56344,7 @@
    "ann_id": "200334",
    "ann_date": "20261028",
    "ticker": "CVJC2602",
+   "title": "KIS VIET NAM SECURITIES CORPORATION",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200334"
   },
@@ -56045,6 +56352,7 @@
    "ann_id": "200386",
    "ann_date": "20261028",
    "ticker": "CVIC2606",
+   "title": "KIS VIET NAM SECURITIES CORPORATION",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200386"
   },
@@ -56052,6 +56360,7 @@
    "ann_id": "200096",
    "ann_date": "20261027",
    "ticker": "BVBS17091",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200096"
   },
@@ -56059,6 +56368,7 @@
    "ann_id": "201017",
    "ann_date": "20261027",
    "ticker": "VCP",
+   "title": "VCP Power & Construction Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201017"
   },
@@ -56066,6 +56376,7 @@
    "ann_id": "200095",
    "ann_date": "20261027",
    "ticker": "BVBS17060",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200095"
   },
@@ -56073,6 +56384,7 @@
    "ann_id": "201319",
    "ann_date": "20261027",
    "ticker": "BVBS22248",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201319"
   },
@@ -56080,6 +56392,7 @@
    "ann_id": "201179",
    "ann_date": "20261027",
    "ticker": "VPI12501",
+   "title": "Van Phu Real Estate Development Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201179"
   },
@@ -56087,6 +56400,7 @@
    "ann_id": "201087",
    "ann_date": "20261027",
    "ticker": "VIC12504",
+   "title": "Vingroup Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201087"
   },
@@ -56094,6 +56408,7 @@
    "ann_id": "201248",
    "ann_date": "20261027",
    "ticker": "IPA12404",
+   "title": "IPA Investments Group Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201248"
   },
@@ -56101,6 +56416,7 @@
    "ann_id": "201242",
    "ann_date": "20261027",
    "ticker": "VHM12603",
+   "title": "Vinhomes Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201242"
   },
@@ -56108,6 +56424,7 @@
    "ann_id": "201432",
    "ann_date": "20261027",
    "ticker": "TIN",
+   "title": "VietCredit Finance Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201432"
   },
@@ -56115,6 +56432,7 @@
    "ann_id": "201090",
    "ann_date": "20261027",
    "ticker": "VGS",
+   "title": "Vietnam Germany Steel Pipe Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201090"
   },
@@ -56122,6 +56440,7 @@
    "ann_id": "200346",
    "ann_date": "20261026",
    "ticker": "CTCB2601",
+   "title": "ACB Sercurities Company Ltd",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200346"
   },
@@ -56129,6 +56448,7 @@
    "ann_id": "200341",
    "ann_date": "20261026",
    "ticker": "CSTB2604",
+   "title": "ACB Sercurities Company Ltd",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200341"
   },
@@ -56136,6 +56456,7 @@
    "ann_id": "200897",
    "ann_date": "20261026",
    "ticker": "BTG",
+   "title": "Tien Giang Packaging Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200897"
   },
@@ -56143,6 +56464,7 @@
    "ann_id": "201026",
    "ann_date": "20261026",
    "ticker": "BSA",
+   "title": "BUON DON HYDROPOWER JOINT STOCK COMPANY",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201026"
   },
@@ -56150,6 +56472,7 @@
    "ann_id": "200391",
    "ann_date": "20261026",
    "ticker": "CMWG2604",
+   "title": "ACB Sercurities Company Ltd",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200391"
   },
@@ -56157,6 +56480,7 @@
    "ann_id": "200333",
    "ann_date": "20261026",
    "ticker": "CHPG2604",
+   "title": "ACB Sercurities Company Ltd",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200333"
   },
@@ -56164,6 +56488,7 @@
    "ann_id": "200424",
    "ann_date": "20261026",
    "ticker": "CMBB2604",
+   "title": "ACB Sercurities Company Ltd",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200424"
   },
@@ -56171,6 +56496,7 @@
    "ann_id": "200895",
    "ann_date": "20261026",
    "ticker": "TTT",
+   "title": "Tay Ninh Tourist –  Trading Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200895"
   },
@@ -56178,6 +56504,7 @@
    "ann_id": "200983",
    "ann_date": "20261026",
    "ticker": "ADG",
+   "title": "Clever Group Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200983"
   },
@@ -56185,6 +56512,7 @@
    "ann_id": "201246",
    "ann_date": "20261026",
    "ticker": "VMD",
+   "title": "Vimedimex Medi- Pharma Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201246"
   },
@@ -56192,6 +56520,7 @@
    "ann_id": "200939",
    "ann_date": "20261023",
    "ticker": "DTK",
+   "title": "Vinacomin – Power Holding Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200939"
   },
@@ -56199,6 +56528,7 @@
    "ann_id": "200985",
    "ann_date": "20261023",
    "ticker": "DDB",
+   "title": "Dong Duong Construction And Trading Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200985"
   },
@@ -56206,6 +56536,7 @@
    "ann_id": "200165",
    "ann_date": "20261023",
    "ticker": "TL1535302",
+   "title": "State Treasury - Ministry of Finance",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200165"
   },
@@ -56213,6 +56544,7 @@
    "ann_id": "200166",
    "ann_date": "20261023",
    "ticker": "TD2027010",
+   "title": "State Treasury - Ministry of Finance",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200166"
   },
@@ -56220,6 +56552,7 @@
    "ann_id": "201231",
    "ann_date": "20261023",
    "ticker": "HTL12501",
+   "title": "Hoang Anh Gia Lai International Investment Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201231"
   },
@@ -56227,6 +56560,7 @@
    "ann_id": "201300",
    "ann_date": "20261023",
    "ticker": "ACB12413",
+   "title": "Asia Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201300"
   },
@@ -56234,6 +56568,7 @@
    "ann_id": "201250",
    "ann_date": "20261023",
    "ticker": "DWC",
+   "title": "DAKLAK Water Supply Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201250"
   },
@@ -56241,6 +56576,7 @@
    "ann_id": "201236",
    "ann_date": "20261023",
    "ticker": "MCP",
+   "title": "My Chau Pringting & Packaging",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201236"
   },
@@ -56248,6 +56584,7 @@
    "ann_id": "201221",
    "ann_date": "20261023",
    "ticker": "MCC",
+   "title": "High - Grade Brick -Tile Joint Stock Co.",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201221"
   },
@@ -56255,6 +56592,7 @@
    "ann_id": "201389",
    "ann_date": "20261023",
    "ticker": "VUA",
+   "title": "Stanley Brothers Securities Incorporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201389"
   },
@@ -56262,6 +56600,7 @@
    "ann_id": "200501",
    "ann_date": "20261022",
    "ticker": "SBH",
+   "title": "Song Ba Ha Hydro Power Join Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200501"
   },
@@ -56269,6 +56608,7 @@
    "ann_id": "200164",
    "ann_date": "20261022",
    "ticker": "TD2126162",
+   "title": "State Treasury - Ministry of Finance",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200164"
   },
@@ -56276,6 +56616,7 @@
    "ann_id": "201064",
    "ann_date": "20261022",
    "ticker": "FHT12401",
+   "title": "Flamingo Hai Tien Limited",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201064"
   },
@@ -56283,6 +56624,7 @@
    "ann_id": "201284",
    "ann_date": "20261022",
    "ticker": "TGI12403",
+   "title": "THANH THANH CONG INVESTMENT JOINT STOCK COMPANY",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201284"
   },
@@ -56290,6 +56632,7 @@
    "ann_id": "201083",
    "ann_date": "20261022",
    "ticker": "TMG",
+   "title": "ThaiNguyen Non Ferous Metals Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201083"
   },
@@ -56297,6 +56640,7 @@
    "ann_id": "201067",
    "ann_date": "20261022",
    "ticker": "VPM12401",
+   "title": "VietNam Property Management Services Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201067"
   },
@@ -56304,6 +56648,7 @@
    "ann_id": "201110",
    "ann_date": "20261022",
    "ticker": "VHM12615",
+   "title": "Vinhomes Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201110"
   },
@@ -56311,6 +56656,7 @@
    "ann_id": "201085",
    "ann_date": "20261022",
    "ticker": "HPT",
+   "title": "HPT Vietnam Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201085"
   },
@@ -56318,6 +56664,7 @@
    "ann_id": "201285",
    "ann_date": "20261022",
    "ticker": "TGI12404",
+   "title": "THANH THANH CONG INVESTMENT JOINT STOCK COMPANY",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201285"
   },
@@ -56325,6 +56672,7 @@
    "ann_id": "201192",
    "ann_date": "20261022",
    "ticker": "AAS",
+   "title": "Smart Invest Securities Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201192"
   },
@@ -56332,6 +56680,7 @@
    "ann_id": "200844",
    "ann_date": "20261021",
    "ticker": "TCT",
+   "title": "TAY NINH CABLE CAR TOUR COMPANY",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200844"
   },
@@ -56339,6 +56688,7 @@
    "ann_id": "200743",
    "ann_date": "20261021",
    "ticker": "SPB",
+   "title": "Phu Bai Spinning Mill Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200743"
   },
@@ -56346,6 +56696,7 @@
    "ann_id": "201134",
    "ann_date": "20261021",
    "ticker": "VTT",
+   "title": "Viet Thanh Technology Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201134"
   },
@@ -56353,6 +56704,7 @@
    "ann_id": "201212",
    "ann_date": "20261021",
    "ticker": "OCB12528",
+   "title": "Orient Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201212"
   },
@@ -56360,6 +56712,7 @@
    "ann_id": "201096",
    "ann_date": "20261021",
    "ticker": "TCI",
+   "title": "ThanhCong Securities Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201096"
   },
@@ -56367,6 +56720,7 @@
    "ann_id": "201219",
    "ann_date": "20261021",
    "ticker": "ORS",
+   "title": "Tien Phong Securities Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201219"
   },
@@ -56374,6 +56728,7 @@
    "ann_id": "201193",
    "ann_date": "20261021",
    "ticker": "CTP",
+   "title": "CTP Group Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201193"
   },
@@ -56381,6 +56736,7 @@
    "ann_id": "201188",
    "ann_date": "20261021",
    "ticker": "VFS",
+   "title": "Viet First Securities Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201188"
   },
@@ -56388,6 +56744,7 @@
    "ann_id": "201062",
    "ann_date": "20261021",
    "ticker": "DLT",
+   "title": "Vinacomin - Tourism & Trading Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201062"
   },
@@ -56395,6 +56752,7 @@
    "ann_id": "201176",
    "ann_date": "20261021",
    "ticker": "STW",
+   "title": "Soc Trang Water Supply Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201176"
   },
@@ -56402,6 +56760,7 @@
    "ann_id": "200085",
    "ann_date": "20261020",
    "ticker": "BVBS16410",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200085"
   },
@@ -56409,6 +56768,7 @@
    "ann_id": "200862",
    "ann_date": "20261020",
    "ticker": "CJC",
+   "title": "Central Area Electrical Mechanical JSC",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200862"
   },
@@ -56416,6 +56776,7 @@
    "ann_id": "200947",
    "ann_date": "20261020",
    "ticker": "SSC",
+   "title": "Southern Seed Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200947"
   },
@@ -56423,6 +56784,7 @@
    "ann_id": "201030",
    "ann_date": "20261020",
    "ticker": "IDT12401",
+   "title": "Thu Thua Industrial Zone and Urban Development Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201030"
   },
@@ -56430,6 +56792,7 @@
    "ann_id": "200991",
    "ann_date": "20261020",
    "ticker": "TPB12315",
+   "title": "Tien Phong Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200991"
   },
@@ -56437,6 +56800,7 @@
    "ann_id": "200149",
    "ann_date": "20261020",
    "ticker": "ACB12412",
+   "title": "Asia Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200149"
   },
@@ -56444,6 +56808,7 @@
    "ann_id": "200084",
    "ann_date": "20261020",
    "ticker": "BVBS23186",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200084"
   },
@@ -56451,6 +56816,7 @@
    "ann_id": "200163",
    "ann_date": "20261020",
    "ticker": "TD2434027",
+   "title": "State Treasury - Ministry of Finance",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200163"
   },
@@ -56458,6 +56824,7 @@
    "ann_id": "200086",
    "ann_date": "20261020",
    "ticker": "BVBS22247",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200086"
   },
@@ -56465,6 +56832,7 @@
    "ann_id": "201019",
    "ann_date": "20261019",
    "ticker": "STC",
+   "title": "Book and Educational Equipment Joint Stock Company of Ho Chi Minh City",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201019"
   },
@@ -56472,6 +56840,7 @@
    "ann_id": "201016",
    "ann_date": "20261019",
    "ticker": "VTH",
+   "title": "Viet Thai Electric Cable Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201016"
   },
@@ -56479,6 +56848,7 @@
    "ann_id": "200374",
    "ann_date": "20261019",
    "ticker": "MBB12106",
+   "title": "Military Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200374"
   },
@@ -56486,6 +56856,7 @@
    "ann_id": "200748",
    "ann_date": "20261019",
    "ticker": "HEJ",
+   "title": "VietNam Hydraulic Engineering Consultants Corporation – JCS",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200748"
   },
@@ -56493,6 +56864,7 @@
    "ann_id": "200943",
    "ann_date": "20261019",
    "ticker": "SEP",
+   "title": "Quang Tri General Trading Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200943"
   },
@@ -56500,6 +56872,7 @@
    "ann_id": "200990",
    "ann_date": "20261019",
    "ticker": "TPB12543",
+   "title": "Tien Phong Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200990"
   },
@@ -56507,6 +56880,7 @@
    "ann_id": "200838",
    "ann_date": "20261019",
    "ticker": "CTG12417",
+   "title": "Vietnam Joint Stock Commercial Bank for Industry and Trade",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200838"
   },
@@ -56514,6 +56888,7 @@
    "ann_id": "200351",
    "ann_date": "20261019",
    "ticker": "MBB12107",
+   "title": "Military Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200351"
   },
@@ -56521,6 +56896,7 @@
    "ann_id": "201018",
    "ann_date": "20261019",
    "ticker": "CPT12201",
+   "title": "Transportation Investment and Construction Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201018"
   },
@@ -56528,6 +56904,7 @@
    "ann_id": "200730",
    "ann_date": "20261019",
    "ticker": "SBA",
+   "title": "Song Ba Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200730"
   },
@@ -56535,6 +56912,7 @@
    "ann_id": "200347",
    "ann_date": "20261016",
    "ticker": "CTCB2522",
+   "title": "KAFI Securities Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200347"
   },
@@ -56542,6 +56920,7 @@
    "ann_id": "201051",
    "ann_date": "20261016",
    "ticker": "DWC",
+   "title": "DAKLAK Water Supply Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201051"
   },
@@ -56549,6 +56928,7 @@
    "ann_id": "200946",
    "ann_date": "20261016",
    "ticker": "NNT",
+   "title": "Ninh Thuan Water Supply Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200946"
   },
@@ -56556,6 +56936,7 @@
    "ann_id": "200340",
    "ann_date": "20261016",
    "ticker": "CVPB2531",
+   "title": "KAFI Securities Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200340"
   },
@@ -56563,6 +56944,7 @@
    "ann_id": "200390",
    "ann_date": "20261016",
    "ticker": "CSTB2536",
+   "title": "KAFI Securities Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200390"
   },
@@ -56570,6 +56952,7 @@
    "ann_id": "201053",
    "ann_date": "20261016",
    "ticker": "CFV",
+   "title": "Thang loi Coffee Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201053"
   },
@@ -56577,6 +56960,7 @@
    "ann_id": "200799",
    "ann_date": "20261016",
    "ticker": "HDB12423",
+   "title": "Ho Chi Minh City Development Joint Stock Commercial Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200799"
   },
@@ -56584,6 +56968,7 @@
    "ann_id": "201020",
    "ann_date": "20261016",
    "ticker": "TV4",
+   "title": "Power Engineering Consulting Joint Stock Company 4",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201020"
   },
@@ -56591,6 +56976,7 @@
    "ann_id": "201023",
    "ann_date": "20261016",
    "ticker": "LPB12513",
+   "title": "Fortune Vietnam Joint Stock Commercial Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201023"
   },
@@ -56598,6 +56984,7 @@
    "ann_id": "200851",
    "ann_date": "20261015",
    "ticker": "GCF",
+   "title": "G.C Food Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200851"
   },
@@ -56605,6 +56992,7 @@
    "ann_id": "200752",
    "ann_date": "20261015",
    "ticker": "DRL",
+   "title": "Hydro Power Joint Stock Company - Power No.3",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200752"
   },
@@ -56612,6 +57000,7 @@
    "ann_id": "200790",
    "ann_date": "20261015",
    "ticker": "TBC",
+   "title": "Thac Ba Hydro Power Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200790"
   },
@@ -56619,6 +57008,7 @@
    "ann_id": "201052",
    "ann_date": "20261015",
    "ticker": "BMV",
+   "title": "Vinafood 1 Flour Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201052"
   },
@@ -56626,6 +57016,7 @@
    "ann_id": "200567",
    "ann_date": "20261015",
    "ticker": "ALC",
+   "title": "Aulac Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200567"
   },
@@ -56633,6 +57024,7 @@
    "ann_id": "201056",
    "ann_date": "20261015",
    "ticker": "SGG12101",
+   "title": "Sunshine Group Development Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201056"
   },
@@ -56640,6 +57032,7 @@
    "ann_id": "201057",
    "ann_date": "20261015",
    "ticker": "MZG",
+   "title": "Miza Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201057"
   },
@@ -56647,6 +57040,7 @@
    "ann_id": "200986",
    "ann_date": "20261015",
    "ticker": "TPB12542",
+   "title": "Tien Phong Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200986"
   },
@@ -56654,6 +57048,7 @@
    "ann_id": "200809",
    "ann_date": "20261015",
    "ticker": "TRA",
+   "title": "Traphaco Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200809"
   },
@@ -56661,6 +57056,7 @@
    "ann_id": "200891",
    "ann_date": "20261015",
    "ticker": "HVT",
+   "title": "Viet Tri Chemical Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200891"
   },
@@ -56668,6 +57064,7 @@
    "ann_id": "201001",
    "ann_date": "20261014",
    "ticker": "PVM",
+   "title": "Petrovietnam Machinery–Technology Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/201001"
   },
@@ -56675,6 +57072,7 @@
    "ann_id": "200938",
    "ann_date": "20261014",
    "ticker": "VPX",
+   "title": "VPBank Securities Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200938"
   },
@@ -56682,6 +57080,7 @@
    "ann_id": "200162",
    "ann_date": "20261014",
    "ticker": "TD2232111",
+   "title": "State Treasury - Ministry of Finance",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200162"
   },
@@ -56689,6 +57088,7 @@
    "ann_id": "200940",
    "ann_date": "20261014",
    "ticker": "DSE125018",
+   "title": "DNSE Securities Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200940"
   },
@@ -56696,6 +57096,7 @@
    "ann_id": "200949",
    "ann_date": "20261014",
    "ticker": "LPB12511",
+   "title": "Fortune Vietnam Joint Stock Commercial Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200949"
   },
@@ -56703,6 +57104,7 @@
    "ann_id": "200794",
    "ann_date": "20261014",
    "ticker": "TPB12541",
+   "title": "Tien Phong Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200794"
   },
@@ -56710,6 +57112,7 @@
    "ann_id": "200816",
    "ann_date": "20261014",
    "ticker": "VBB12102",
+   "title": "Vietnam Thuong Tin Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200816"
   },
@@ -56717,6 +57120,7 @@
    "ann_id": "200795",
    "ann_date": "20261014",
    "ticker": "TPB12541",
+   "title": "Tien Phong Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200795"
   },
@@ -56724,6 +57128,7 @@
    "ann_id": "200846",
    "ann_date": "20261014",
    "ticker": "HAG12601",
+   "title": "Hoang Anh Gia Lai Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200846"
   },
@@ -56731,6 +57136,7 @@
    "ann_id": "200919",
    "ann_date": "20261014",
    "ticker": "TCO",
+   "title": "JANUS GROUP JOINT STOCK COMPANY",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200919"
   },
@@ -56738,6 +57144,7 @@
    "ann_id": "200081",
    "ann_date": "20261013",
    "ticker": "BVBS22246",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200081"
   },
@@ -56745,6 +57152,7 @@
    "ann_id": "200690",
    "ann_date": "20261013",
    "ticker": "PTV",
+   "title": "Petroleum Trading Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200690"
   },
@@ -56752,6 +57160,7 @@
    "ann_id": "200769",
    "ann_date": "20261013",
    "ticker": "QTA12302",
+   "title": "Thien An Investment Management Limited Liability Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200769"
   },
@@ -56759,6 +57168,7 @@
    "ann_id": "200908",
    "ann_date": "20261013",
    "ticker": "KHX",
+   "title": "KHANH HOA PHAT HANH BOOK JOINT STOCK COMPANY",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200908"
   },
@@ -56766,6 +57176,7 @@
    "ann_id": "200918",
    "ann_date": "20261013",
    "ticker": "TPQ12103",
+   "title": "Toan Hai Van Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200918"
   },
@@ -56773,6 +57184,7 @@
    "ann_id": "200080",
    "ann_date": "20261013",
    "ticker": "BVBS16409",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200080"
   },
@@ -56780,6 +57192,7 @@
    "ann_id": "200362",
    "ann_date": "20261013",
    "ticker": "TKA",
+   "title": "TAN KHANH AN CO., LTD (Full name after equitization: Tan Khanh An Package Joint Stock Company)",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200362"
   },
@@ -56787,6 +57200,7 @@
    "ann_id": "200160",
    "ann_date": "20261013",
    "ticker": "TD1934192",
+   "title": "State Treasury - Ministry of Finance",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200160"
   },
@@ -56794,6 +57208,7 @@
    "ann_id": "200238",
    "ann_date": "20261013",
    "ticker": "NTH",
+   "title": "Nuoc trong Hydro-Power Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200238"
   },
@@ -56801,6 +57216,7 @@
    "ann_id": "200148",
    "ann_date": "20261013",
    "ticker": "ACB12411",
+   "title": "Asia Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200148"
   },
@@ -56808,6 +57224,7 @@
    "ann_id": "200692",
    "ann_date": "20261012",
    "ticker": "DPR",
+   "title": "Dong Phu Rubber Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200692"
   },
@@ -56815,6 +57232,7 @@
    "ann_id": "200843",
    "ann_date": "20261012",
    "ticker": "HTC",
+   "title": "HOCMON TRADE JOINT STOCK COMPANY",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200843"
   },
@@ -56822,6 +57240,7 @@
    "ann_id": "200472",
    "ann_date": "20261012",
    "ticker": "MTD12501",
+   "title": "Sun Way Investment Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200472"
   },
@@ -56829,6 +57248,7 @@
    "ann_id": "200649",
    "ann_date": "20261012",
    "ticker": "AST",
+   "title": "Taseco Air Services Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200649"
   },
@@ -56836,6 +57256,7 @@
    "ann_id": "200558",
    "ann_date": "20261012",
    "ticker": "BTP",
+   "title": "BaRia Thermal Power Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200558"
   },
@@ -56843,6 +57264,7 @@
    "ann_id": "200088",
    "ann_date": "20261012",
    "ticker": "BVDB15248",
+   "title": "Vietnam Development Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200088"
   },
@@ -56850,6 +57272,7 @@
    "ann_id": "199371",
    "ann_date": "20261012",
    "ticker": "MSN123014",
+   "title": "Masan Group Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/199371"
   },
@@ -56857,6 +57280,7 @@
    "ann_id": "200195",
    "ann_date": "20261012",
    "ticker": "VDS12603",
+   "title": "Viet Dragon Securities Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200195"
   },
@@ -56864,6 +57288,7 @@
    "ann_id": "199741",
    "ann_date": "20261012",
    "ticker": "BID12366",
+   "title": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/199741"
   },
@@ -56871,6 +57296,7 @@
    "ann_id": "200078",
    "ann_date": "20261012",
    "ticker": "BVBS18230",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200078"
   },
@@ -56878,6 +57304,7 @@
    "ann_id": "200744",
    "ann_date": "20261009",
    "ticker": "CII12403",
+   "title": "Ho Chi Minh City Infrastructure Investment Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200744"
   },
@@ -56885,6 +57312,7 @@
    "ann_id": "200861",
    "ann_date": "20261009",
    "ticker": "BSI",
+   "title": "BIDV Securities Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200861"
   },
@@ -56892,6 +57320,7 @@
    "ann_id": "200569",
    "ann_date": "20261009",
    "ticker": "CCS",
+   "title": "Brilliant Chip Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200569"
   },
@@ -56899,6 +57328,7 @@
    "ann_id": "200157",
    "ann_date": "20261009",
    "ticker": "TD1429095",
+   "title": "State Treasury - Ministry of Finance",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200157"
   },
@@ -56906,6 +57336,7 @@
    "ann_id": "200853",
    "ann_date": "20261009",
    "ticker": "TGI12302",
+   "title": "THANH THANH CONG INVESTMENT JOINT STOCK COMPANY",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200853"
   },
@@ -56913,6 +57344,7 @@
    "ann_id": "200892",
    "ann_date": "20261009",
    "ticker": "SHS",
+   "title": "SaiGon - Hanoi Securities Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200892"
   },
@@ -56920,6 +57352,7 @@
    "ann_id": "200159",
    "ann_date": "20261009",
    "ticker": "TD2050036",
+   "title": "State Treasury - Ministry of Finance",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200159"
   },
@@ -56927,6 +57360,7 @@
    "ann_id": "199928",
    "ann_date": "20261009",
    "ticker": "VJC12404",
+   "title": "VIETJET Aviation Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/199928"
   },
@@ -56934,6 +57368,7 @@
    "ann_id": "200309",
    "ann_date": "20261009",
    "ticker": "LHT12404",
+   "title": "Lac Hong Tourist Trading Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200309"
   },
@@ -56941,6 +57376,7 @@
    "ann_id": "200852",
    "ann_date": "20261009",
    "ticker": "TGI12301",
+   "title": "THANH THANH CONG INVESTMENT JOINT STOCK COMPANY",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200852"
   },
@@ -56948,6 +57384,7 @@
    "ann_id": "200434",
    "ann_date": "20261008",
    "ticker": "KDH",
+   "title": "Khang Dien House Trading And Investment Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200434"
   },
@@ -56955,6 +57392,7 @@
    "ann_id": "200488",
    "ann_date": "20261008",
    "ticker": "MWG",
+   "title": "Mobile World Investment Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200488"
   },
@@ -56962,6 +57400,7 @@
    "ann_id": "200797",
    "ann_date": "20261008",
    "ticker": "GMD",
+   "title": "Gemadept Group Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200797"
   },
@@ -56969,6 +57408,7 @@
    "ann_id": "199661",
    "ann_date": "20261008",
    "ticker": "BIC",
+   "title": "BIDV Insurance Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/199661"
   },
@@ -56976,6 +57416,7 @@
    "ann_id": "200414",
    "ann_date": "20261008",
    "ticker": "MST",
+   "title": "MST Investment Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200414"
   },
@@ -56983,6 +57424,7 @@
    "ann_id": "200223",
    "ann_date": "20261008",
    "ticker": "WTC",
+   "title": "Vinacomin-Waterway Transport Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200223"
   },
@@ -56990,6 +57432,7 @@
    "ann_id": "200489",
    "ann_date": "20261008",
    "ticker": "PIA",
+   "title": "Petrolimex Information Technology and Telecommunication Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200489"
   },
@@ -56997,6 +57440,7 @@
    "ann_id": "200559",
    "ann_date": "20261008",
    "ticker": "TTE12101",
+   "title": "Truong Thinh Energy Investment Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200559"
   },
@@ -57004,6 +57448,7 @@
    "ann_id": "200644",
    "ann_date": "20261008",
    "ticker": "TV1",
+   "title": "Power Engineering Consulting Joint Stock Company 1",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200644"
   },
@@ -57011,6 +57456,7 @@
    "ann_id": "200655",
    "ann_date": "20261008",
    "ticker": "EVF12504",
+   "title": "EVF General Finance Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200655"
   },
@@ -57018,6 +57464,7 @@
    "ann_id": "200156",
    "ann_date": "20261007",
    "ticker": "TD2237125",
+   "title": "State Treasury - Ministry of Finance",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200156"
   },
@@ -57025,6 +57472,7 @@
    "ann_id": "199751",
    "ann_date": "20261007",
    "ticker": "BID12549",
+   "title": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/199751"
   },
@@ -57032,6 +57480,7 @@
    "ann_id": "200672",
    "ann_date": "20261007",
    "ticker": "PGB",
+   "title": "Prosperity and Growth Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200672"
   },
@@ -57039,6 +57488,7 @@
    "ann_id": "200300",
    "ann_date": "20261007",
    "ticker": "INC",
+   "title": "Idico Investment Consultancy Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200300"
   },
@@ -57046,6 +57496,7 @@
    "ann_id": "200155",
    "ann_date": "20261007",
    "ticker": "TD1646503",
+   "title": "State Treasury - Ministry of Finance",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200155"
   },
@@ -57053,6 +57504,7 @@
    "ann_id": "200593",
    "ann_date": "20261007",
    "ticker": "TCB12521",
+   "title": "Vietnam Technological and Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200593"
   },
@@ -57060,6 +57512,7 @@
    "ann_id": "200411",
    "ann_date": "20261007",
    "ticker": "MBB12620",
+   "title": "Military Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200411"
   },
@@ -57067,6 +57520,7 @@
    "ann_id": "200648",
    "ann_date": "20261007",
    "ticker": "HNH12401",
+   "title": "Ha Noi Highway Construction and Investment Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200648"
   },
@@ -57074,6 +57528,7 @@
    "ann_id": "199755",
    "ann_date": "20261007",
    "ticker": "BID12550",
+   "title": "Joint Stock Commercial Bank for Investment and Development of Vietnam",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/199755"
   },
@@ -57081,6 +57536,7 @@
    "ann_id": "200505",
    "ann_date": "20261006",
    "ticker": "DHT",
+   "title": "Ha Tay Pharmaceutical JSC",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200505"
   },
@@ -57088,6 +57544,7 @@
    "ann_id": "200568",
    "ann_date": "20261006",
    "ticker": "PSE",
+   "title": "South-East PetroVietnam Fertilizer and Chemicals Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200568"
   },
@@ -57095,6 +57552,7 @@
    "ann_id": "200540",
    "ann_date": "20261006",
    "ticker": "SMV",
+   "title": "SEOUL METAL VIETNAM JOINT STOCK COMPANY",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200540"
   },
@@ -57102,6 +57560,7 @@
    "ann_id": "200077",
    "ann_date": "20261006",
    "ticker": "BVBS16408",
+   "title": "Vietnam Bank for Social Policies",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200077"
   },
@@ -57109,6 +57568,7 @@
    "ann_id": "200087",
    "ann_date": "20261006",
    "ticker": "BVDB15247",
+   "title": "Vietnam Development Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200087"
   },
@@ -57116,6 +57576,7 @@
    "ann_id": "200439",
    "ann_date": "20261006",
    "ticker": "SHL12502",
+   "title": "Ha Long Sun Limited Liability Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200439"
   },
@@ -57123,6 +57584,7 @@
    "ann_id": "200445",
    "ann_date": "20261006",
    "ticker": "TPB12540",
+   "title": "Tien Phong Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200445"
   },
@@ -57130,6 +57592,7 @@
    "ann_id": "200322",
    "ann_date": "20261006",
    "ticker": "TBD",
+   "title": "Dong Anh Electrical Equipment Manufacturing Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200322"
   },
@@ -57137,6 +57600,7 @@
    "ann_id": "200438",
    "ann_date": "20261006",
    "ticker": "SHL12503",
+   "title": "Ha Long Sun Limited Liability Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200438"
   },
@@ -57144,6 +57608,7 @@
    "ann_id": "200440",
    "ann_date": "20261006",
    "ticker": "SHL12501",
+   "title": "Ha Long Sun Limited Liability Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200440"
   },
@@ -57151,6 +57616,7 @@
    "ann_id": "200312",
    "ann_date": "20261005",
    "ticker": "UDC",
+   "title": "UDCons Construction Investment Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200312"
   },
@@ -57158,6 +57624,7 @@
    "ann_id": "200495",
    "ann_date": "20261005",
    "ticker": "VHF",
+   "title": "Vinh Ha Food Processing and Construction Joint Stock company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200495"
   },
@@ -57165,6 +57632,7 @@
    "ann_id": "200510",
    "ann_date": "20261005",
    "ticker": "TPP",
+   "title": "Tan Phu Viet Nam Joint stock company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200510"
   },
@@ -57172,6 +57640,7 @@
    "ann_id": "200645",
    "ann_date": "20261005",
    "ticker": "HND",
+   "title": "Hai Phong Thermal Power Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200645"
   },
@@ -57179,6 +57648,7 @@
    "ann_id": "200191",
    "ann_date": "20261005",
    "ticker": "DHB",
+   "title": "Ha Bac Nitrogenous Fertilizer & Chemicals Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200191"
   },
@@ -57186,6 +57656,7 @@
    "ann_id": "200296",
    "ann_date": "20261005",
    "ticker": "CTG125013",
+   "title": "Vietnam Joint Stock Commercial Bank for Industry and Trade",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200296"
   },
@@ -57193,6 +57664,7 @@
    "ann_id": "200297",
    "ann_date": "20261005",
    "ticker": "CTG125014",
+   "title": "Vietnam Joint Stock Commercial Bank for Industry and Trade",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200297"
   },
@@ -57200,6 +57672,7 @@
    "ann_id": "200468",
    "ann_date": "20261005",
    "ticker": "UDJ",
+   "title": "Becamex Urban Development Joint - Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200468"
   },
@@ -57207,6 +57680,7 @@
    "ann_id": "200183",
    "ann_date": "20261005",
    "ticker": "VAB125029",
+   "title": "VietNam - Asia Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200183"
   },
@@ -57214,6 +57688,7 @@
    "ann_id": "200289",
    "ann_date": "20261005",
    "ticker": "PAC",
+   "title": "Dry Cell and Storage Battery Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200289"
   },
@@ -57221,6 +57696,7 @@
    "ann_id": "199339",
    "ann_date": "20261002",
    "ticker": "VKT12101",
+   "title": "VKT - Hoa An Solar Plant Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/199339"
   },
@@ -57228,6 +57704,7 @@
    "ann_id": "200311",
    "ann_date": "20261002",
    "ticker": "ADP",
+   "title": "A Dong Paint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200311"
   },
@@ -57235,6 +57712,7 @@
    "ann_id": "200481",
    "ann_date": "20261002",
    "ticker": "PNP",
+   "title": "Phu Huu – Newport Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200481"
   },
@@ -57242,6 +57720,7 @@
    "ann_id": "200506",
    "ann_date": "20261002",
    "ticker": "CKV",
+   "title": "COKYVINA JOINT STOCK COMPANY",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200506"
   },
@@ -57249,6 +57728,7 @@
    "ann_id": "200514",
    "ann_date": "20261002",
    "ticker": "TD6",
+   "title": "Deo Nai – Coc Sau – TKV Coal Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200514"
   },
@@ -57256,6 +57736,7 @@
    "ann_id": "200401",
    "ann_date": "20261002",
    "ticker": "NST",
+   "title": "Ngan Son Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200401"
   },
@@ -57263,6 +57744,7 @@
    "ann_id": "200246",
    "ann_date": "20261002",
    "ticker": "AMP",
+   "title": "Armephaco Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200246"
   },
@@ -57270,6 +57752,7 @@
    "ann_id": "200457",
    "ann_date": "20261002",
    "ticker": "LAS",
+   "title": "Lam Thao Fertilizers & Chemicals Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200457"
   },
@@ -57277,6 +57760,7 @@
    "ann_id": "200185",
    "ann_date": "20261002",
    "ticker": "VIF12402",
+   "title": "Vinfast Trading and Production Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200185"
   },
@@ -57284,6 +57768,7 @@
    "ann_id": "200378",
    "ann_date": "20261002",
    "ticker": "VOS",
+   "title": "Viet Nam Ocean Shipping Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200378"
   },
@@ -57291,6 +57776,7 @@
    "ann_id": "197773",
    "ann_date": "20261001",
    "ticker": "F88126002",
+   "title": "F88 Business Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/197773"
   },
@@ -57298,6 +57784,7 @@
    "ann_id": "200436",
    "ann_date": "20261001",
    "ticker": "TDS",
+   "title": "Thu Duc Steel Joint Stock Company - VNSTEEL",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200436"
   },
@@ -57305,6 +57792,7 @@
    "ann_id": "200515",
    "ann_date": "20261001",
    "ticker": "L12",
+   "title": "Licogi 12 Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200515"
   },
@@ -57312,6 +57800,7 @@
    "ann_id": "200380",
    "ann_date": "20261001",
    "ticker": "TCB12520",
+   "title": "Vietnam Technological and Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200380"
   },
@@ -57319,6 +57808,7 @@
    "ann_id": "200385",
    "ann_date": "20261001",
    "ticker": "GLT",
+   "title": "Global Electrical Technologies Corporation",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200385"
   },
@@ -57326,6 +57816,7 @@
    "ann_id": "200498",
    "ann_date": "20261001",
    "ticker": "TDRL12603",
+   "title": "Tandoland Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200498"
   },
@@ -57333,6 +57824,7 @@
    "ann_id": "200241",
    "ann_date": "20261001",
    "ticker": "HPI",
+   "title": "Hiep Phuoc Industrial Park Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200241"
   },
@@ -57340,6 +57832,7 @@
    "ann_id": "200415",
    "ann_date": "20261001",
    "ticker": "MBB12602",
+   "title": "Military Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200415"
   },
@@ -57347,6 +57840,7 @@
    "ann_id": "200420",
    "ann_date": "20261001",
    "ticker": "VIB12505",
+   "title": "Vietnam International Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200420"
   },
@@ -57354,6 +57848,7 @@
    "ann_id": "200324",
    "ann_date": "20261001",
    "ticker": "VDS12602",
+   "title": "Viet Dragon Securities Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200324"
   },
@@ -57361,6 +57856,7 @@
    "ann_id": "199151",
    "ann_date": "20260930",
    "ticker": "CMBB2606",
+   "title": "VPBank Securities Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/199151"
   },
@@ -57368,6 +57864,7 @@
    "ann_id": "199162",
    "ann_date": "20260930",
    "ticker": "CFPT2606",
+   "title": "VPBank Securities Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/199162"
   },
@@ -57375,6 +57872,7 @@
    "ann_id": "200114",
    "ann_date": "20260930",
    "ticker": "AVC",
+   "title": "A Vuong Hydropower Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200114"
   },
@@ -57382,6 +57880,7 @@
    "ann_id": "200115",
    "ann_date": "20260930",
    "ticker": "NFC",
+   "title": "Ninh Binh Phosphate Fertilizer Joint Stock Company",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200115"
   },
@@ -57389,6 +57888,7 @@
    "ann_id": "200431",
    "ann_date": "20260930",
    "ticker": "ABB12515",
+   "title": "An Binh Commercial Joint Stock Bank",
    "kind": "VSDC notice",
    "source_page": "https://vsdc.vn/ad/200431"
   }
