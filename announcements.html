@@ -14,7 +14,7 @@
   a.brand{text-decoration:none;color:inherit}
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.5 "Segoe UI",system-ui,sans-serif}
-  .wrap{max-width:1150px;margin:0 auto;padding:16px}
+  .wrap{max-width:none;margin:0;padding:12px 16px}
   header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
   .brand{display:flex;gap:10px;align-items:baseline}.brand h1{font-size:19px;margin:0}.jp{color:var(--dim);font-size:13px}
   nav a{color:var(--dim);text-decoration:none;margin-left:14px;font-size:13px}
@@ -142,7 +142,14 @@ function tagCols(){
   const hs=[...document.querySelectorAll("table.list thead th")].map(t=>t.textContent.trim());
   document.querySelectorAll("#tb tr").forEach(tr=>[...tr.children].forEach((td,i)=>{if(!td.dataset.col)td.dataset.col=hs[i]||"";}));
 }
-const MARKET=(new URLSearchParams(location.search).get('m')||'au').toLowerCase();
+const MARKET=(()=>{let m=(new URLSearchParams(location.search).get('m')||'').toLowerCase();
+  if(m!=='au'&&m!=='nz'&&m!=='hk'&&m!=='vn'&&m!=='cn'){try{m=(localStorage.getItem('mn-mkt')||'').toLowerCase()}catch(e){}}
+  return(m==='nz'||m==='hk'||m==='vn'||m==='cn')?m:'au';})();
+try{localStorage.setItem('mn-mkt',MARKET)}catch(e){}
+document.querySelectorAll(".switch a").forEach(a=>{const h=a.getAttribute("href");
+  if(h==="index.html")a.href="index.html?m="+MARKET;
+  else if(h==="index.html?view=meet")a.href="index.html?view=meet&m="+MARKET;});
+{const l=document.getElementById("logoHome");if(l)l.href="index.html?m="+MARKET;}
 const MKT_NAME={au:'Australia (ASX)',nz:'New Zealand (NZX)',hk:'Hong Kong (HKEX)',vn:'Vietnam (VSDC)',cn:'China (cninfo)'}[MARKET]||'Australia (ASX)';
 let SIMPLE=null;   // NZ/HK/VN/CN: announcements ride inside data/<m>/events.json
 if(MARKET==='nz'||MARKET==='hk'||MARKET==='vn'||MARKET==='cn'){

@@ -266,11 +266,16 @@ const EV=()=>DATA.events.filter(e=>{const meet=e.event_kind==="meeting"||e.event
 const ASX_CO="https://www.asx.com.au/markets/company/";
 const NZX_CO="https://www.nzx.com/companies/";   // owner: ISIN + company name live on the NZX individual security page
 const HK_CO="https://www.hkex.com.hk/Market-Data/Securities-Prices/Equities/Equities-Quote?sc_lang=en&sym=";
-let MARKET=(()=>{const m=new URLSearchParams(location.search).get("m");return(m==="nz"||m==="hk"||m==="vn"||m==="cn")?m:"au";})();
+let MARKET=(()=>{let m=(new URLSearchParams(location.search).get("m")||"").toLowerCase();
+  if(m!=="au"&&m!=="nz"&&m!=="hk"&&m!=="vn"&&m!=="cn"){try{m=(localStorage.getItem("mn-mkt")||"").toLowerCase()}catch(e){}}
+  return(m==="nz"||m==="hk"||m==="vn"||m==="cn")?m:"au";})();
+try{localStorage.setItem("mn-mkt",MARKET)}catch(e){}
 const DP=()=>MARKET==="nz"?"data/nz/":MARKET==="hk"?"data/hk/":MARKET==="vn"?"data/vn/":MARKET==="cn"?"data/cn/":"data/";
 const SEC_URL=()=>MARKET==="nz"?NZX_CO:MARKET==="hk"?HK_CO:MARKET==="vn"?"":ASX_CO;
 const TK=(e)=>(MARKET==="vn"||MARKET==="cn")?`<td class="tk">${e.ticker}</td>`:`<td class="tk"><a href="${SEC_URL()}${encodeURIComponent(e.ticker)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${e.ticker}</a></td>`;
-function setMarket(m){location.href="index.html"+(m==="au"?"":"?m="+m);}
+function setMarket(m){try{localStorage.setItem("mn-mkt",m)}catch(e){}location.href="index.html"+(m==="au"?"":"?m="+m);}
+document.querySelectorAll(".switch a").forEach(a=>{if(a.getAttribute("href")==="announcements.html")a.href="announcements.html?m="+MARKET;});
+{const l=document.getElementById("logoHome");if(l)l.href="index.html"+(MARKET==="au"?"":"?m="+MARKET);}
 const MEET_HEAD=`<tr>
       <th onclick="sortCol('announced_date')">Announced <i class="sarrow"></i></th>
       <th onclick="sortCol('ticker')">Ticker <i class="sarrow"></i></th>
