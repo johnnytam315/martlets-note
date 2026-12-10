@@ -1,8 +1,51 @@
 {
- "generated_at": "2026-12-10T08:39:09",
+ "generated_at": "2026-12-10T14:38:54",
  "market": "ASX",
  "note": "Academic experiment. Verify against the exchange original — used at your own risk.",
  "events": [
+  {
+   "ann_id": "03177463",
+   "ticker": "ARG",
+   "isin": "AU000000ARG4",
+   "security_desc": "ORDINARY FULLY PAID",
+   "entity_name": "ARGO INVESTMENTS LIMITED",
+   "caev_code": "DRIP",
+   "display_name": "Cash Dividend",
+   "asx_name": "ARGO INVESTMENTS LIMITED",
+   "event_kind": "ordinary",
+   "estimated": 0,
+   "amount_per_security": "3",
+   "currency": "AUD",
+   "franked_pct": "100.0000",
+   "tax_rate": "30.0000",
+   "drp": 1,
+   "bsp": 1,
+   "election_date": "20270112",
+   "ex_date": "20270108",
+   "record_date": "20270111",
+   "pay_date": "20270129",
+   "announced_date": "20261210",
+   "status": "verified",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177463",
+   "security_name": "ARGO INVESTMENTS LIMITED",
+   "declared_type": "Ordinary",
+   "declared_period": "one quarter",
+   "divi_freq": "REGR",
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "For personal use only",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03177463_ARG.txt"
+  },
   {
    "ann_id": "03177195",
    "ticker": "NFN",
@@ -88,6 +131,92 @@
    "wht_pct": null,
    "event_group": "Meeting",
    "mtfile": "03177156_NUF.txt"
+  },
+  {
+   "ann_id": "03177479",
+   "ticker": "PCX",
+   "isin": "AU0000331795",
+   "security_desc": "ORDINARY UNITS FULLY PAID",
+   "entity_name": "PENGANA GLOBAL PRIVATE CREDIT TRUST",
+   "caev_code": "DVOP",
+   "display_name": "Cash Dividend (update)",
+   "asx_name": "PENGANA GLOBAL PRIVATE CREDIT TRUST",
+   "event_kind": "ordinary",
+   "estimated": 0,
+   "amount_per_security": "0.01300000",
+   "currency": "AUD",
+   "franked_pct": "0.0000",
+   "tax_rate": null,
+   "drp": 1,
+   "bsp": 0,
+   "election_date": "20261203",
+   "ex_date": "20261201",
+   "record_date": "20261202",
+   "pay_date": "20261216",
+   "announced_date": "20261210",
+   "status": "verified",
+   "update_of": "03169030",
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177479",
+   "security_name": "PENGANA GLOBAL PRIVATE CREDIT TRUST",
+   "declared_type": "Ordinary",
+   "declared_period": "one month",
+   "divi_freq": "REGR",
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "For personal use only",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03177479_PCX.txt"
+  },
+  {
+   "ann_id": "03177514",
+   "ticker": "WPR",
+   "isin": "AU0000088064",
+   "security_desc": null,
+   "entity_name": "WAYPOINT REIT",
+   "caev_code": "DVCA",
+   "display_name": "Cash Dividend",
+   "asx_name": "WAYPOINT REIT",
+   "event_kind": "ordinary",
+   "estimated": 1,
+   "amount_per_security": "0.04320000",
+   "currency": "AUD",
+   "franked_pct": "0.0000",
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": "20261230",
+   "record_date": "20261231",
+   "pay_date": "20270310",
+   "announced_date": "20261210",
+   "status": "verified",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177514",
+   "security_name": "WAYPOINT REIT",
+   "declared_type": "Ordinary",
+   "declared_period": "one quarter",
+   "divi_freq": "REGR",
+   "pending_reason": "estimated amount (form)",
+   "reviewed_at": null,
+   "summary_note": "For personal use only",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03177514_WPR.txt"
   },
   {
    "ann_id": "03176809",
@@ -8324,7 +8453,7 @@
    "record_date": "20261202",
    "pay_date": "20261216",
    "announced_date": "20261123",
-   "status": "verified",
+   "status": "superseded",
    "update_of": null,
    "supp_amount": null,
    "supp_currency": null,
@@ -323109,7 +323238,7 @@
    "isin": "AU000000ARG4",
    "name": "ARGO INVESTMENTS LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-06T11:33:28"
+   "as_of": "2026-12-10T14:07:55"
   },
   {
    "ticker": "ASG",
@@ -323354,7 +323483,7 @@
    "isin": "AU000000BWF4",
    "name": null,
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-10T08:10:31"
+   "as_of": "2026-12-10T14:11:45"
   },
   {
    "ticker": "BWN",
@@ -324201,7 +324330,7 @@
    "isin": "AU0000440166",
    "name": "L1 GLOBAL LONG SHORT FUND LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-10T08:14:41"
+   "as_of": "2026-12-10T14:16:01"
   },
   {
    "ticker": "GMD",
@@ -324313,7 +324442,7 @@
    "isin": "AU000000HAV4",
    "name": null,
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-10T08:15:20"
+   "as_of": "2026-12-10T14:16:41"
   },
   {
    "ticker": "HC1HA",
@@ -324607,7 +324736,7 @@
    "isin": "AU0000457392",
    "name": "KAPSTREAM INVESTMENT TRUST",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-10T08:12:20"
+   "as_of": "2026-12-10T14:13:38"
   },
   {
    "ticker": "KKC",
@@ -324649,7 +324778,7 @@
    "isin": "AU0000423501",
    "name": "L1 GROUP LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-10T08:14:09"
+   "as_of": "2026-12-10T14:15:26"
   },
   {
    "ticker": "LAU",
@@ -324684,7 +324813,7 @@
    "isin": "AU0000398133",
    "name": "LA TROBE PRIVATE CREDIT FUND",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-10T08:14:57"
+   "as_of": "2026-12-10T14:16:19"
   },
   {
    "ticker": "LFG",
@@ -325440,7 +325569,7 @@
    "isin": "AU0000331795",
    "name": "PENGANA GLOBAL PRIVATE CREDIT TRUST",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-06T12:28:35"
+   "as_of": "2026-12-10T14:07:45"
   },
   {
    "ticker": "PE1",
@@ -325713,7 +325842,7 @@
    "isin": "AU0000414286",
    "name": "REVOLUTION PRIVATE CREDIT INCOME TRUST",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-10T08:12:06"
+   "as_of": "2026-12-10T14:13:22"
   },
   {
    "ticker": "RF1",
@@ -325734,7 +325863,7 @@
    "isin": "AU0000434920",
    "name": "REGAL PARTNERS GLOBAL INVESTMENTS LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-10T08:14:23"
+   "as_of": "2026-12-10T14:15:42"
   },
   {
    "ticker": "RG8",
@@ -326651,7 +326780,7 @@
    "isin": "AU0000088064",
    "name": "WAYPOINT REIT",
    "share_desc": "Fully Paid Ordinary/units Stapled Securities",
-   "as_of": "2026-12-06T11:45:03"
+   "as_of": "2026-12-10T14:07:27"
   },
   {
    "ticker": "WQG",
@@ -326697,6 +326826,102 @@
   }
  ],
  "announcements": [
+  {
+   "ann_id": "03177514",
+   "ann_date": "20261210",
+   "ticker": "WPR",
+   "title": "Dividend/Distribution - WPR PDF --> 4 pages 11.7KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177514"
+  },
+  {
+   "ann_id": "03177512",
+   "ann_date": "20261210",
+   "ticker": "SBM",
+   "title": "Update - Notification of buy-back - SBM PDF --> 6 pages 14.3KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177512"
+  },
+  {
+   "ann_id": "03177506",
+   "ann_date": "20261210",
+   "ticker": "TLS",
+   "title": "Update - Notification of buy-back - TLS PDF --> 6 pages 14.5KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177506"
+  },
+  {
+   "ann_id": "03177479",
+   "ann_date": "20261210",
+   "ticker": "PCX",
+   "title": "Update - Dividend/Distribution - PCX PDF --> 6 pages 17.3KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177479"
+  },
+  {
+   "ann_id": "03177463",
+   "ann_date": "20261210",
+   "ticker": "ARG",
+   "title": "Dividend/Distribution - ARG PDF --> 6 pages 18.7KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177463"
+  },
+  {
+   "ann_id": "03177444",
+   "ann_date": "20261210",
+   "ticker": "EIG",
+   "title": "EIGA Final Distribution November 2026 PDF --> 2 pages 123.1KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177444"
+  },
+  {
+   "ann_id": "03177428",
+   "ann_date": "20261210",
+   "ticker": "VMI",
+   "title": "Special Distribution & Termination Proceeds Announcement PDF --> 2 pages 184.4KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177428"
+  },
+  {
+   "ann_id": "03177385",
+   "ann_date": "20261210",
+   "ticker": "AF6",
+   "title": "AFG 2025-1 Trust - Monthly Interest Payment PDF --> 1 page 415.2KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177385"
+  },
+  {
+   "ann_id": "03177383",
+   "ann_date": "20261210",
+   "ticker": "AF5",
+   "title": "AFG 2025-1NC Trust - Monthly Interest Payment PDF --> 1 page 416.2KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177383"
+  },
+  {
+   "ann_id": "03177382",
+   "ann_date": "20261210",
+   "ticker": "AF4",
+   "title": "AFG 2024-1 Trust - Monthly Interest Payment PDF --> 1 page 413.4KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177382"
+  },
+  {
+   "ann_id": "03177374",
+   "ann_date": "20261210",
+   "ticker": "AFT",
+   "title": "AFG 2023-1 Trust - Monthly Interest Payment PDF --> 1 page 413.7KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177374"
+  },
+  {
+   "ann_id": "03177363",
+   "ann_date": "20261210",
+   "ticker": "OMG",
+   "title": "Completion of Consolidation of Capital PDF --> 1 page 299.4KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03177363"
+  },
   {
    "ann_id": "03177295",
    "ann_date": "20261210",
@@ -330600,105 +330825,18 @@
    "title": "Entitlement Offer Cleansing Notice PDF --> 2 pages 159.7KB",
    "kind": "free_text",
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170855"
-  },
-  {
-   "ann_id": "03170851",
-   "ann_date": "20261126",
-   "ticker": "CAY",
-   "title": "RENOUNCEABLE ENTITLEMENT OFFER BOOKLET PDF --> 67 pages 1.6MB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170851"
-  },
-  {
-   "ann_id": "03170850",
-   "ann_date": "20261126",
-   "ticker": "CAY",
-   "title": "Minim Martap Update and Entitlement Offer to Raise $70m PDF --> 14 pages 1.4MB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170850"
-  },
-  {
-   "ann_id": "03170847",
-   "ann_date": "20261126",
-   "ticker": "EHL",
-   "title": "Update - Notification of buy-back - EHL PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170847"
-  },
-  {
-   "ann_id": "03170826",
-   "ann_date": "20261126",
-   "ticker": "JHX",
-   "title": "Update - Notification of buy-back - JHX PDF --> 6 pages 14.6KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170826"
-  },
-  {
-   "ann_id": "03170808",
-   "ann_date": "20261126",
-   "ticker": "PRU",
-   "title": "Update - Notification of buy-back - PRU PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170808"
-  },
-  {
-   "ann_id": "03170807",
-   "ann_date": "20261126",
-   "ticker": "SUN",
-   "title": "Update - Notification of buy-back - SUN PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170807"
-  },
-  {
-   "ann_id": "03170806",
-   "ann_date": "20261126",
-   "ticker": "TWR",
-   "title": "Dividend/Distribution - TWR PDF --> 5 pages 15.3KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170806"
-  },
-  {
-   "ann_id": "03170803",
-   "ann_date": "20261126",
-   "ticker": "HMY",
-   "title": "Update - Notification of buy-back - HMY PDF --> 6 pages 14.4KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170803"
-  },
-  {
-   "ann_id": "03170796",
-   "ann_date": "20261126",
-   "ticker": "TWR",
-   "title": "Tower reports strong full year earnings, 10c final dividend PDF --> 218 pages 14.5MB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170796"
-  },
-  {
-   "ann_id": "03170778",
-   "ann_date": "20261125",
-   "ticker": "SBM",
-   "title": "Update - Notification of buy-back - SBM PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170778"
-  },
-  {
-   "ann_id": "03170698",
-   "ann_date": "20261125",
-   "ticker": "SFI",
-   "title": "Estimated Distribution Announcement PDF --> 2 pages 129.9KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170698"
-  },
-  {
-   "ann_id": "03170684",
-   "ann_date": "20261125",
-   "ticker": "QYL",
-   "title": "Estimated Distribution Announcement - November 2026 PDF --> 2 pages 236.6KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03170684"
   }
  ],
  "scrape_runs": [
+  {
+   "id": 17,
+   "started_at": "2026-12-10T14:07:13",
+   "finished_at": "2026-12-10T14:11:12",
+   "trigger": "schedule",
+   "rows_total": 404,
+   "rows_ca": 49,
+   "pdfs_ok": 49
+  },
   {
    "id": 16,
    "started_at": "2026-12-10T08:07:17",
@@ -330734,15 +330872,6 @@
    "rows_total": 476,
    "rows_ca": 69,
    "pdfs_ok": 55
-  },
-  {
-   "id": 12,
-   "started_at": "2026-12-08T08:07:13",
-   "finished_at": "2026-12-08T08:10:55",
-   "trigger": "schedule",
-   "rows_total": 256,
-   "rows_ca": 48,
-   "pdfs_ok": 48
   }
  ]
 }

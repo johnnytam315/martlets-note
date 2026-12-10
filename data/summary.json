@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-10T08:39:09",
+ "generated_at": "2026-12-10T14:38:54",
  "market": "ASX",
- "total_events": 7504,
+ "total_events": 7507,
  "securities": 574,
  "first_ann": "2021-07-09",
  "last_ann": "2026-12-10",
- "link_rows": 123706,
+ "link_rows": 123871,
  "link_days": 240,
  "families": [
   {
@@ -17,16 +17,16 @@
   },
   {
    "name": "Cash Dividend",
-   "events": 1061,
+   "events": 1062,
    "first": "2026-01-02",
-   "last": "2026-12-09",
+   "last": "2026-12-10",
    "code": "DVCA"
   },
   {
    "name": "Cash Dividend (update)",
-   "events": 823,
+   "events": 824,
    "first": "2026-01-05",
-   "last": "2026-12-09",
+   "last": "2026-12-10",
    "code": "DVOP"
   },
   {
@@ -72,10 +72,10 @@
    "code": "RHTS"
   },
   {
-   "name": "Cash Dividend (update)",
-   "events": 176,
+   "name": "Cash Dividend",
+   "events": 177,
    "first": "2026-01-02",
-   "last": "2026-12-02",
+   "last": "2026-12-10",
    "code": "DRIP"
   },
   {
