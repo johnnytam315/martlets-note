@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-09T14:37:29",
+ "generated_at": "2026-12-10T08:39:09",
  "market": "ASX",
- "total_events": 7501,
+ "total_events": 7504,
  "securities": 574,
  "first_ann": "2021-07-09",
- "last_ann": "2026-12-09",
- "link_rows": 123477,
- "link_days": 239,
+ "last_ann": "2026-12-10",
+ "link_rows": 123706,
+ "link_days": 240,
  "families": [
   {
    "name": "Annual general meeting",
-   "events": 3023,
+   "events": 3024,
    "first": "2026-01-05",
-   "last": "2026-12-02",
+   "last": "2026-12-10",
    "code": "MEET"
   },
   {
@@ -31,9 +31,9 @@
   },
   {
    "name": "General meeting",
-   "events": 754,
+   "events": 755,
    "first": "2026-01-02",
-   "last": "2026-12-09",
+   "last": "2026-12-10",
    "code": "OMET"
   },
   {
@@ -45,7 +45,7 @@
   },
   {
    "name": "Buy-back - On-Market",
-   "events": 394,
+   "events": 395,
    "first": "2021-07-09",
    "last": "2026-12-09",
    "code": "BIDS"

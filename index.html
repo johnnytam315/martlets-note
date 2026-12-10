@@ -112,6 +112,7 @@ document.addEventListener('DOMContentLoaded',themeInit);
     <select id="stSel" class="statcol" onchange="applyView()" title="filter by check status">
       <option value="ALL" selected>All statuses</option>
       <option value="PEND">Pending — needs a human</option>
+      <option value="PROP">Proposed — awaiting vote</option>
       <option value="SUPER">Superseded (kept)</option>
       <option value="OK">Machine-verified</option>
       <option value="REV">Reviewed ✓</option>
@@ -250,6 +251,10 @@ const reinv=e=>{const p=[];if(e.drp)p.push("DRP");if(e.bsp)p.push("BSP");if(e.el
 const FREQ={FINL:"Final",INTE:"Interim",REGR:"Regular",SPEC:"Special"};
 // check workflow: machine-verified by default; Pending = deterministic flags needing a human (review.py --ok clears)
 const stOf=e=>e.status==="superseded"?["st-sup","superseded","superseded — both rows kept per owner rule; see MT564 drill-down"]
+              :e.status==="proposed"?["st-rev","proposed ⚠","board proposal awaiting shareholder approval; dates are set only in the implementation notice"]
+              :e.status==="approved"?["st-pub","approved ✓","approved at shareholders' meeting; implementation notice to follow"]
+              :e.status==="implemented"?["st-pub","implemented ✓","proposal implemented — see the linked implementation row in the drill-down"]
+              :e.status==="rejected"?["st-sup","rejected","shareholders voted the proposal down"]
               :e.pending_reason?["st-rev","Pending ⚠",e.pending_reason]
               :e.reviewed_at?["st-pub","reviewed ✓","reviewed "+e.reviewed_at]
               :["st-pub","verified","dual-path verified, no flags"];
@@ -339,6 +344,7 @@ function applyView(){
   let v=BASEV;
   const s=document.getElementById("stSel").value;
   if(s==="PEND") v=v.filter(e=>e.pending_reason);
+  else if(s==="PROP") v=v.filter(e=>["proposed","approved","implemented","rejected"].includes(e.status));
   else if(s==="SUPER") v=v.filter(e=>e.status==="superseded");
   else if(s==="OK") v=v.filter(e=>!e.pending_reason&&!e.reviewed_at&&e.status!=="superseded");
   else if(s==="REV") v=v.filter(e=>e.reviewed_at&&!e.pending_reason&&e.status!=="superseded");
