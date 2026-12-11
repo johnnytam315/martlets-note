@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-10T18:09:59",
+ "generated_at": "2026-12-11T15:23:54",
  "markets": {
   "au": "online",
-  "nz": "online",
+  "nz": "down",
   "hk": "online",
   "vn": "online",
   "cn": "online"
