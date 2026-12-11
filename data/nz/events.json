@@ -1,8 +1,94 @@
 {
- "generated_at": "2026-12-10T13:14:41",
+ "generated_at": "2026-12-11T15:33:04",
  "market": "NZX",
  "note": "Academic experiment. Verify against the exchange original — used at your own risk. NZ showcase: Jun-Dec 2026 (coverage incomplete: six issuers' announcement lists are blocked by the exchange for automated fetching; their events may be missing). ISIN and company name for any NZX security are published by the exchange on its individual security page, e.g. https://www.nzx.com/companies/SML.",
  "events": [
+  {
+   "ann_id": 485372,
+   "ticker": "GNZ",
+   "isin": "NZCPTE0001S9",
+   "security_desc": null,
+   "entity_name": "Goodman New Zealand Limited and Goodman Property Services (NZ)",
+   "caev_code": "DECR",
+   "display_name": "Repurchase / redemption",
+   "event_kind": "decr",
+   "estimated": 0,
+   "amount_per_security": null,
+   "currency": null,
+   "franked_pct": null,
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": null,
+   "record_date": null,
+   "pay_date": null,
+   "announced_date": "20261210",
+   "status": "parsed",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.nzx.com/announcements/485372",
+   "asx_name": "Goodman NZ Ltd & Goodman Property Services Ltd (NS)",
+   "security_name": "Goodman NZ Ltd & Goodman Property Services Ltd (NS) Stapled Security",
+   "declared_type": null,
+   "declared_period": null,
+   "divi_freq": null,
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "and specific authority for On-market buyback announced on 27 July 2026. issue/acquisition/redemption/ (the reason for change must be identified here)",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ485372_GNZ.txt"
+  },
+  {
+   "ann_id": 485369,
+   "ticker": "PCT",
+   "isin": "NZAPTE0001S3",
+   "security_desc": null,
+   "entity_name": "Precinct Properties Group",
+   "caev_code": "DECR",
+   "display_name": "Repurchase / redemption",
+   "event_kind": "decr",
+   "estimated": 0,
+   "amount_per_security": null,
+   "currency": null,
+   "franked_pct": null,
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": null,
+   "record_date": null,
+   "pay_date": null,
+   "announced_date": "20261210",
+   "status": "parsed",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.nzx.com/announcements/485369",
+   "asx_name": "Precinct Properties NZ & Precinct Properties Investments Ltd",
+   "security_name": "PCT 09/05/2028 5.25% Precinct Properties New Zealand Limited Bonds",
+   "declared_type": null,
+   "declared_period": null,
+   "divi_freq": null,
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": null,
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ485369_PCT.txt"
+  },
   {
    "ann_id": 485290,
    "ticker": "GNZ",
@@ -24371,6 +24457,38 @@
  ],
  "announcements": [
   {
+   "ann_id": 485437,
+   "ann_date": "20261211",
+   "ticker": "BGP",
+   "title": "Capital Change Notice",
+   "kind": "SECISSUE",
+   "source_page": "https://www.nzx.com/announcements/485437"
+  },
+  {
+   "ann_id": 485438,
+   "ann_date": "20261211",
+   "ticker": "MHJ",
+   "title": "Final Director's Interest Notice",
+   "kind": "ADMIN",
+   "source_page": "https://www.nzx.com/announcements/485438"
+  },
+  {
+   "ann_id": 485441,
+   "ann_date": "20261211",
+   "ticker": "PLP",
+   "title": "PLP – Updated Disclosure Documents",
+   "kind": "OFFER",
+   "source_page": "https://www.nzx.com/announcements/485441"
+  },
+  {
+   "ann_id": 485443,
+   "ann_date": "20261211",
+   "ticker": "PLP",
+   "title": "PLP – Updated Disclosure Documents",
+   "kind": "OFFER",
+   "source_page": "https://www.nzx.com/announcements/485443"
+  },
+  {
    "ann_id": 485344,
    "ann_date": "20261210",
    "ticker": "NTL",
@@ -24401,6 +24519,46 @@
    "title": "PGW Executive Leadership Update",
    "kind": "ADMIN",
    "source_page": "https://www.nzx.com/announcements/485354"
+  },
+  {
+   "ann_id": 485369,
+   "ann_date": "20261210",
+   "ticker": "PCT",
+   "title": "Capital Change Notice - Stapled Shares Buyback",
+   "kind": "SECISSUE",
+   "source_page": "https://www.nzx.com/announcements/485369"
+  },
+  {
+   "ann_id": 485372,
+   "ann_date": "20261210",
+   "ticker": "GNZ",
+   "title": "Capital Change Notice - Stapled Shares buyback",
+   "kind": "SECISSUE",
+   "source_page": "https://www.nzx.com/announcements/485372"
+  },
+  {
+   "ann_id": 485430,
+   "ann_date": "20261210",
+   "ticker": "KFL",
+   "title": "DIVIDEND REINVESTMENT PLAN PRICE DETERMINED",
+   "kind": "CORPACT",
+   "source_page": "https://www.nzx.com/announcements/485430"
+  },
+  {
+   "ann_id": 485431,
+   "ann_date": "20261210",
+   "ticker": "BRM",
+   "title": "DIVIDEND REINVESTMENT PLAN PRICE DETERMINED",
+   "kind": "CORPACT",
+   "source_page": "https://www.nzx.com/announcements/485431"
+  },
+  {
+   "ann_id": 485432,
+   "ann_date": "20261210",
+   "ticker": "MLN",
+   "title": "DIVIDEND REINVESTMENT PLAN PRICE DETERMINED",
+   "kind": "CORPACT",
+   "source_page": "https://www.nzx.com/announcements/485432"
   },
   {
    "ann_id": 485271,
@@ -28297,78 +28455,6 @@
    "title": "Notice of Meeting & Proxy/Voting Form",
    "kind": "MEETING",
    "source_page": "https://www.nzx.com/announcements/480447"
-  },
-  {
-   "ann_id": 480495,
-   "ann_date": "20260923",
-   "ticker": "SDL",
-   "title": "Notice of Annual Shareholder Meeting",
-   "kind": "MEETING",
-   "source_page": "https://www.nzx.com/announcements/480495"
-  },
-  {
-   "ann_id": 480496,
-   "ann_date": "20260923",
-   "ticker": "WIA",
-   "title": "WIA080 – Interest Rate Reset for Bonds",
-   "kind": "ADMIN",
-   "source_page": "https://www.nzx.com/announcements/480496"
-  },
-  {
-   "ann_id": 480497,
-   "ann_date": "20260923",
-   "ticker": "BRW",
-   "title": "Board Changes",
-   "kind": "ADMIN",
-   "source_page": "https://www.nzx.com/announcements/480497"
-  },
-  {
-   "ann_id": 480303,
-   "ann_date": "20260922",
-   "ticker": "WCO",
-   "title": "Results of WasteCo Group Limited Annual Shareholder Meeting",
-   "kind": "MEETING",
-   "source_page": "https://www.nzx.com/announcements/480303"
-  },
-  {
-   "ann_id": 480308,
-   "ann_date": "20260922",
-   "ticker": "MHJ",
-   "title": "Notice of Annual General Meeting/Proxy Form",
-   "kind": "MEETING",
-   "source_page": "https://www.nzx.com/announcements/480308"
-  },
-  {
-   "ann_id": 480312,
-   "ann_date": "20260922",
-   "ticker": "BRW",
-   "title": "Annual Meeting and Nomination of Directors",
-   "kind": "MEETING",
-   "source_page": "https://www.nzx.com/announcements/480312"
-  },
-  {
-   "ann_id": 480315,
-   "ann_date": "20260922",
-   "ticker": "MPG",
-   "title": "2026 Annual Shareholders' Meeting Presentation",
-   "kind": "MEETING",
-   "source_page": "https://www.nzx.com/announcements/480315"
-  },
-  {
-   "ann_id": 480317,
-   "ann_date": "20260922",
-   "ticker": "RUA",
-   "title": "Rua Bioscience Notice of Annual Shareholders Meeting",
-   "kind": "MEETING",
-   "source_page": "https://www.nzx.com/announcements/480317"
-  },
-  {
-   "ann_id": 480318,
-   "ann_date": "20260922",
-   "ticker": "RUA",
-   "title": "Rua announces detail of rights offer",
-   "kind": "OFFER",
-   "source_page": "https://www.nzx.com/announcements/480318"
   }
  ],
  "scrape_runs": []
