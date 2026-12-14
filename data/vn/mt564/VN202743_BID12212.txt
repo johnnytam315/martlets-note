@@ -1,0 +1,24 @@
+:20C::CORP//VN202743
+:20C::SEME//VN20274301
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN0BID122126
+:98A::RDTE//20261214
+:98A::PAYD//20261228
+:16S:USECU
+:16R:CAOPTN
+:13A::CAON//001
+:22F::CAOP//CASH
+:17B::DFLT//Y
+:92F::INTR//VND85000000
+:16S:CAOPTN
+:16R:ADDINFO
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: 4th Payment of Bond Interest (from 27/12/2025 inclusive to 27/12/2026 exclusive)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
+
+SOURCE: VSDC announcement 202743 - see source page for original.
