@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-13T17:09:25",
+ "generated_at": "2026-12-14T10:09:29",
  "market": "HKEX",
- "total_events": 7828,
+ "total_events": 7831,
  "securities": 17067,
  "first_ann": "2026-06-01",
- "last_ann": "2026-12-11",
- "link_rows": 12430,
+ "last_ann": "2026-12-13",
+ "link_rows": 12438,
  "link_days": null,
  "families": [
   {
    "name": "Notice of Meeting",
-   "events": 3544,
+   "events": 3547,
    "first": "2026-06-01",
-   "last": "2026-12-11",
+   "last": "2026-12-13",
    "code": "MEET"
   },
   {
