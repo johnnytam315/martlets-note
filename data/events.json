@@ -1,8 +1,137 @@
 {
- "generated_at": "2026-12-15T08:50:09",
+ "generated_at": "2026-12-15T14:47:54",
  "market": "ASX",
  "note": "Academic experiment. Verify against the exchange original — used at your own risk.",
  "events": [
+  {
+   "ann_id": "03179046",
+   "ticker": "ASL",
+   "isin": null,
+   "security_desc": "Andean Silver Limited",
+   "entity_name": "ASL",
+   "caev_code": "OMET",
+   "display_name": "General meeting",
+   "asx_name": "ANDEAN SILVER LIMITED",
+   "event_kind": "meeting",
+   "estimated": 0,
+   "amount_per_security": null,
+   "currency": null,
+   "franked_pct": null,
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": null,
+   "record_date": "20270127",
+   "pay_date": null,
+   "announced_date": "20261215",
+   "status": "verified",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179046",
+   "security_name": null,
+   "declared_type": null,
+   "declared_period": null,
+   "divi_freq": null,
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "ASL General meeting 2027-01-29 9:00am (AWST); the offices of the Company at Level 2, 8 Richardson Street, West Perth WA 6005 a; resolutions: 2; voting record date 2027-01-27",
+   "meeting_date": "20270129",
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Meeting",
+   "mtfile": "03179046_ASL.txt"
+  },
+  {
+   "ann_id": "03178983",
+   "ticker": "BEN",
+   "isin": "AU000000BEN6",
+   "security_desc": null,
+   "entity_name": "BENDIGO AND ADELAIDE BANK LIMITED",
+   "caev_code": "DVCA",
+   "display_name": "Cash Dividend",
+   "asx_name": "BENDIGO AND ADELAIDE BANK LIMITED",
+   "event_kind": "ordinary",
+   "estimated": 0,
+   "amount_per_security": "1.42080000",
+   "currency": "AUD",
+   "franked_pct": "100.0000",
+   "tax_rate": "30.0000",
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": "20270301",
+   "record_date": "20270302",
+   "pay_date": "20270315",
+   "announced_date": "20261215",
+   "status": "verified",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178983",
+   "security_name": "BENDIGO AND ADELAIDE BANK LIMITED",
+   "declared_type": "Ordinary",
+   "declared_period": "one quarter",
+   "divi_freq": "REGR",
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "https://www.bendigoadelaide.com.au/investor-centre/prospectus/ For personal use only",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03178983_BEN.txt"
+  },
+  {
+   "ann_id": "03178925",
+   "ticker": "CQE",
+   "isin": "AU0000030645",
+   "security_desc": "ORDINARY UNITS FULLY PAID",
+   "entity_name": "CHARTER HALL SOCIAL INFRASTRUCTURE REIT",
+   "caev_code": "DVCA",
+   "display_name": "Cash Dividend",
+   "asx_name": "CQE",
+   "event_kind": "ordinary",
+   "estimated": 0,
+   "amount_per_security": "0.04500000",
+   "currency": "AUD",
+   "franked_pct": "0.0000",
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": "20261230",
+   "record_date": "20261231",
+   "pay_date": "20270121",
+   "announced_date": "20261215",
+   "status": "verified",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178925",
+   "security_name": "CHARTER HALL SOCIAL INFRASTRUCTURE REIT",
+   "declared_type": "Ordinary",
+   "declared_period": "one quarter",
+   "divi_freq": "REGR",
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "For personal use only",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03178925_CQE.txt"
+  },
   {
    "ann_id": "03178738",
    "ticker": "DGT",
@@ -45,6 +174,92 @@
    "wht_pct": null,
    "event_group": "Cash payment to holders",
    "mtfile": "03178738_DGT.txt"
+  },
+  {
+   "ann_id": "03179004",
+   "ticker": "MQG",
+   "isin": "AU000000MQG1",
+   "security_desc": null,
+   "entity_name": "MACQUARIE GROUP LIMITED",
+   "caev_code": "DVCA",
+   "display_name": "Cash Dividend",
+   "asx_name": "MACQUARIE GROUP LIMITED",
+   "event_kind": "ordinary",
+   "estimated": 0,
+   "amount_per_security": "1.81160000",
+   "currency": "AUD",
+   "franked_pct": "35.0000",
+   "tax_rate": "30.0000",
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": "20270224",
+   "record_date": "20270225",
+   "pay_date": "20270312",
+   "announced_date": "20261215",
+   "status": "verified",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179004",
+   "security_name": "MACQUARIE GROUP LIMITED",
+   "declared_type": "Ordinary",
+   "declared_period": "one quarter",
+   "divi_freq": "REGR",
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "For personal use only",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03179004_MQG.txt"
+  },
+  {
+   "ann_id": "03179038",
+   "ticker": "RGN",
+   "isin": "AU0000253502",
+   "security_desc": "FULLY PAID UNITS STAPLED SECURITIES",
+   "entity_name": "REGION GROUP",
+   "caev_code": "DVCA",
+   "display_name": "Cash Dividend",
+   "asx_name": "REGION GROUP",
+   "event_kind": "ordinary",
+   "estimated": 0,
+   "amount_per_security": "0.07200000",
+   "currency": "AUD",
+   "franked_pct": "0.0000",
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": "20261230",
+   "record_date": "20261231",
+   "pay_date": "20270129",
+   "announced_date": "20261215",
+   "status": "verified",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179038",
+   "security_name": "REGION GROUP",
+   "declared_type": "Ordinary",
+   "declared_period": "six months",
+   "divi_freq": null,
+   "pending_reason": "dividend frequency not stated on form",
+   "reviewed_at": null,
+   "summary_note": "For personal use only",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03179038_RGN.txt"
   },
   {
    "ann_id": "03178669",
@@ -174,6 +389,49 @@
    "wht_pct": null,
    "event_group": "Cash payment to holders",
    "mtfile": "03178858_WMX.txt"
+  },
+  {
+   "ann_id": "03179044",
+   "ticker": "XRA",
+   "isin": null,
+   "security_desc": "Xenora Minerals Ltd",
+   "entity_name": "XRA",
+   "caev_code": "OMET",
+   "display_name": "General meeting",
+   "asx_name": "XENORA MINERALS LTD",
+   "event_kind": "meeting",
+   "estimated": 0,
+   "amount_per_security": null,
+   "currency": null,
+   "franked_pct": null,
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": null,
+   "record_date": "20270127",
+   "pay_date": null,
+   "announced_date": "20261215",
+   "status": "verified",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179044",
+   "security_name": null,
+   "declared_type": null,
+   "declared_period": null,
+   "divi_freq": null,
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "XRA General meeting 2027-01-29 3:30pm; The offices of the Company at Level 2, 8 Richardson Street, West Perth WA 6005 T; resolutions: 5; voting record date 2027-01-27",
+   "meeting_date": "20270129",
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Meeting",
+   "mtfile": "03179044_XRA.txt"
   },
   {
    "ann_id": "03178284",
@@ -324733,7 +324991,7 @@
    "isin": "AU000000BEN6",
    "name": "BENDIGO AND ADELAIDE BANK LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-06T11:46:01"
+   "as_of": "2026-12-15T14:08:00"
   },
   {
    "ticker": "BFG",
@@ -324859,7 +325117,7 @@
    "isin": "AU000000BWF4",
    "name": null,
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-15T08:12:33"
+   "as_of": "2026-12-15T14:13:00"
   },
   {
    "ticker": "BWN",
@@ -325188,7 +325446,7 @@
    "isin": "AU0000030645",
    "name": "CHARTER HALL SOCIAL INFRASTRUCTURE REIT",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-06T11:40:41"
+   "as_of": "2026-12-15T14:08:09"
   },
   {
    "ticker": "CQR",
@@ -325706,7 +325964,7 @@
    "isin": "AU0000440166",
    "name": "L1 GLOBAL LONG SHORT FUND LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-15T08:19:15"
+   "as_of": "2026-12-15T14:19:42"
   },
   {
    "ticker": "GMD",
@@ -325818,7 +326076,7 @@
    "isin": "AU000000HAV4",
    "name": null,
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-15T08:20:21"
+   "as_of": "2026-12-15T14:20:49"
   },
   {
    "ticker": "HC1HA",
@@ -326112,7 +326370,7 @@
    "isin": "AU0000457392",
    "name": "KAPSTREAM INVESTMENT TRUST",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-15T08:15:30"
+   "as_of": "2026-12-15T14:15:56"
   },
   {
    "ticker": "KKC",
@@ -326154,7 +326412,7 @@
    "isin": "AU0000423501",
    "name": "L1 GROUP LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-15T08:18:18"
+   "as_of": "2026-12-15T14:18:45"
   },
   {
    "ticker": "LAU",
@@ -326189,7 +326447,7 @@
    "isin": "AU0000398133",
    "name": "LA TROBE PRIVATE CREDIT FUND",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-15T08:19:47"
+   "as_of": "2026-12-15T14:20:14"
   },
   {
    "ticker": "LFG",
@@ -326490,7 +326748,7 @@
    "isin": "AU000000MQG1",
    "name": "MACQUARIE GROUP LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-14T14:07:23"
+   "as_of": "2026-12-15T14:07:39"
   },
   {
    "ticker": "MRE",
@@ -327218,7 +327476,7 @@
    "isin": "AU0000414286",
    "name": "REVOLUTION PRIVATE CREDIT INCOME TRUST",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-15T08:15:02"
+   "as_of": "2026-12-15T14:15:31"
   },
   {
    "ticker": "RF1",
@@ -327239,7 +327497,7 @@
    "isin": "AU0000434920",
    "name": "REGAL PARTNERS GLOBAL INVESTMENTS LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-15T08:18:44"
+   "as_of": "2026-12-15T14:19:11"
   },
   {
    "ticker": "RG8",
@@ -327260,7 +327518,7 @@
    "isin": "AU0000253502",
    "name": "REGION GROUP",
    "share_desc": "Fully Paid Units Stapled Securities",
-   "as_of": "2026-12-06T09:42:11"
+   "as_of": "2026-12-15T14:07:23"
   },
   {
    "ticker": "RGOS",
@@ -328203,6 +328461,102 @@
  ],
  "announcements": [
   {
+   "ann_id": "03178858",
+   "ann_date": "20261215",
+   "ticker": "WMX",
+   "title": "Dividend/Distribution - WMX PDF --> 5 pages 14.4KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178858"
+  },
+  {
+   "ann_id": "03178738",
+   "ann_date": "20261215",
+   "ticker": "DGT",
+   "title": "Dividend/Distribution - DGT PDF --> 4 pages 11.7KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178738"
+  },
+  {
+   "ann_id": "03178669",
+   "ann_date": "20261215",
+   "ticker": "TWR",
+   "title": "Update - Dividend/Distribution - TWR PDF --> 6 pages 16.8KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178669"
+  },
+  {
+   "ann_id": "03179056",
+   "ann_date": "20261215",
+   "ticker": "TLS",
+   "title": "Update - Notification of buy-back - TLS PDF --> 6 pages 14.5KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179056"
+  },
+  {
+   "ann_id": "03179038",
+   "ann_date": "20261215",
+   "ticker": "RGN",
+   "title": "Dividend/Distribution - RGN PDF --> 5 pages 14.0KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179038"
+  },
+  {
+   "ann_id": "03179033",
+   "ann_date": "20261215",
+   "ticker": "RGN",
+   "title": "RGN Half Year FY27 Distribution PDF --> 2 pages 34.9KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179033"
+  },
+  {
+   "ann_id": "03179004",
+   "ann_date": "20261215",
+   "ticker": "MQG",
+   "title": "Dividend/Distribution - MQGPF PDF --> 5 pages 14.9KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179004"
+  },
+  {
+   "ann_id": "03178998",
+   "ann_date": "20261215",
+   "ticker": "DUB",
+   "title": "Completion of Share Consolidation PDF --> 2 pages 187.5KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178998"
+  },
+  {
+   "ann_id": "03178996",
+   "ann_date": "20261215",
+   "ticker": "DUB",
+   "title": "Update - Consolidation/Split - DUB PDF --> 6 pages 18.3KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178996"
+  },
+  {
+   "ann_id": "03178983",
+   "ann_date": "20261215",
+   "ticker": "BEN",
+   "title": "Dividend/Distribution - BENPI PDF --> 5 pages 15.5KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178983"
+  },
+  {
+   "ann_id": "03178925",
+   "ann_date": "20261215",
+   "ticker": "CQE",
+   "title": "Dividend/Distribution - CQE PDF --> 4 pages 11.6KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178925"
+  },
+  {
+   "ann_id": "03178918",
+   "ann_date": "20261215",
+   "ticker": "IFT",
+   "title": "IFTHC Infrastructure Bonds Annual Coupon Rate Reset PDF --> 1 page 150.8KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178918"
+  },
+  {
    "ann_id": "03178908",
    "ann_date": "20261215",
    "ticker": "CTW",
@@ -328251,17 +328605,9 @@
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178861"
   },
   {
-   "ann_id": "03178858",
-   "ann_date": "20261215",
-   "ticker": "WMX",
-   "title": "Dividend/Distribution - WMX PDF --> 5 pages 14.4KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178858"
-  },
-  {
    "ann_id": "03178857",
    "ann_date": "20261215",
-   "ticker": "JEP",
+   "ticker": "JHG",
    "title": "Distribution Notice PDF --> 2 pages 287.3KB",
    "kind": "free_text",
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178857"
@@ -328475,14 +328821,6 @@
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178743"
   },
   {
-   "ann_id": "03178738",
-   "ann_date": "20261215",
-   "ticker": "DGT",
-   "title": "Dividend/Distribution - DGT PDF --> 4 pages 11.7KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178738"
-  },
-  {
    "ann_id": "03178737",
    "ann_date": "20261215",
    "ticker": "KGN",
@@ -328641,14 +328979,6 @@
    "title": "Update - Notification of buy-back - DOW PDF --> 6 pages 14.3KB",
    "kind": "free_text",
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178670"
-  },
-  {
-   "ann_id": "03178669",
-   "ann_date": "20261215",
-   "ticker": "TWR",
-   "title": "Update - Dividend/Distribution - TWR PDF --> 6 pages 16.8KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03178669"
   },
   {
    "ann_id": "03178415",
@@ -332129,81 +332459,18 @@
    "title": "Dividend/Distribution - COF PDF --> 4 pages 11.5KB",
    "kind": "3A.1",
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173251"
-  },
-  {
-   "ann_id": "03173250",
-   "ann_date": "20261201",
-   "ticker": "ABB",
-   "title": "Update - Notification of buy-back - ABB PDF --> 6 pages 14.4KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173250"
-  },
-  {
-   "ann_id": "03173248",
-   "ann_date": "20261201",
-   "ticker": "COF",
-   "title": "December 2026 Distribution Declaration PDF --> 1 page 246.8KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173248"
-  },
-  {
-   "ann_id": "03173245",
-   "ann_date": "20261201",
-   "ticker": "DXI",
-   "title": "Update - Notification of buy-back - DXI PDF --> 6 pages 14.4KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173245"
-  },
-  {
-   "ann_id": "03173241",
-   "ann_date": "20261201",
-   "ticker": "KYP",
-   "title": "Update - Notification of buy-back - KYP PDF --> 6 pages 14.5KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173241"
-  },
-  {
-   "ann_id": "03173240",
-   "ann_date": "20261201",
-   "ticker": "EZL",
-   "title": "Dividend/Distribution - EZL PDF --> 4 pages 11.3KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173240"
-  },
-  {
-   "ann_id": "03173237",
-   "ann_date": "20261201",
-   "ticker": "DXC",
-   "title": "Update - Notification of buy-back - DXC PDF --> 6 pages 14.4KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173237"
-  },
-  {
-   "ann_id": "03173232",
-   "ann_date": "20261201",
-   "ticker": "ORA",
-   "title": "Update - Notification of buy-back - ORA PDF --> 6 pages 14.5KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173232"
-  },
-  {
-   "ann_id": "03173225",
-   "ann_date": "20261201",
-   "ticker": "MA1",
-   "title": "Update - Notification of buy-back - MA1 PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173225"
-  },
-  {
-   "ann_id": "03173223",
-   "ann_date": "20261201",
-   "ticker": "EZL",
-   "title": "Special Dividend and Capital Return PDF --> 3 pages 291.8KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03173223"
   }
  ],
  "scrape_runs": [
+  {
+   "id": 26,
+   "started_at": "2026-12-15T14:07:05",
+   "finished_at": "2026-12-15T14:12:13",
+   "trigger": "schedule",
+   "rows_total": 408,
+   "rows_ca": 70,
+   "pdfs_ok": 62
+  },
   {
    "id": 25,
    "started_at": "2026-12-15T08:07:07",
@@ -332235,15 +332502,6 @@
    "id": 22,
    "started_at": "2026-12-13T14:07:08",
    "finished_at": "2026-12-13T14:07:10",
-   "trigger": "schedule",
-   "rows_total": 0,
-   "rows_ca": 0,
-   "pdfs_ok": 0
-  },
-  {
-   "id": 21,
-   "started_at": "2026-12-13T08:07:06",
-   "finished_at": "2026-12-13T08:07:08",
    "trigger": "schedule",
    "rows_total": 0,
    "rows_ca": 0,

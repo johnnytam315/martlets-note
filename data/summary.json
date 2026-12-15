@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T08:50:09",
+ "generated_at": "2026-12-15T14:47:54",
  "market": "ASX",
- "total_events": 7539,
+ "total_events": 7545,
  "securities": 574,
  "first_ann": "2021-07-09",
  "last_ann": "2026-12-15",
- "link_rows": 125017,
+ "link_rows": 125169,
  "link_days": 243,
  "families": [
   {
@@ -17,7 +17,7 @@
   },
   {
    "name": "Cash Dividend",
-   "events": 1074,
+   "events": 1078,
    "first": "2026-01-02",
    "last": "2026-12-15",
    "code": "DVCA"
@@ -31,9 +31,9 @@
   },
   {
    "name": "General meeting",
-   "events": 760,
+   "events": 762,
    "first": "2026-01-02",
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "code": "OMET"
   },
   {
