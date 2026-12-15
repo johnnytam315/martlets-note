@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-14T14:48:08",
+ "generated_at": "2026-12-15T08:50:09",
  "market": "ASX",
- "total_events": 7535,
+ "total_events": 7539,
  "securities": 574,
  "first_ann": "2021-07-09",
- "last_ann": "2026-12-14",
- "link_rows": 124774,
- "link_days": 242,
+ "last_ann": "2026-12-15",
+ "link_rows": 125017,
+ "link_days": 243,
  "families": [
   {
    "name": "Annual general meeting",
@@ -17,16 +17,16 @@
   },
   {
    "name": "Cash Dividend",
-   "events": 1071,
+   "events": 1074,
    "first": "2026-01-02",
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "code": "DVCA"
   },
   {
-   "name": "Cash Dividend (update)",
-   "events": 831,
+   "name": "Cash Dividend",
+   "events": 832,
    "first": "2026-01-05",
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "code": "DVOP"
   },
   {
