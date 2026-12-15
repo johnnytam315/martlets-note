@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T09:07:49",
+ "generated_at": "2026-12-15T13:23:16",
  "market": "NZX",
  "total_events": 520,
  "securities": 324,
  "first_ann": "2026-06-01",
  "last_ann": "2026-12-14",
- "link_rows": 1181,
+ "link_rows": 1183,
  "link_days": null,
  "families": [
   {
