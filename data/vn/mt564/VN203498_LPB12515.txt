@@ -1,0 +1,23 @@
+:20C::CORP//VN203498
+:20C::SEME//VN20349801
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN0LPB125153
+:98A::RDTE//20261215
+:16S:USECU
+:16R:CAOPTN
+:13A::CAON//001
+:22F::CAOP//CASH
+:17B::DFLT//Y
+:92F::INTR//VND1075000000
+:16S:CAOPTN
+:16R:ADDINFO
+:70E::ADTX//TRADED ON Private placement bonds; VSDC NOTICE: Bond redemption before maturity at the request of issuer
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
+
+SOURCE: VSDC announcement 203498 - see source page for original.

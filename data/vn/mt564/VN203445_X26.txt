@@ -1,0 +1,18 @@
+:20C::CORP//VN203445
+:20C::SEME//VN20344501
+:23G:NEWM
+:22F::CAEV//DVCA
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN000000X263
+:98A::RDTE//20261215
+:98A::PAYD//20261222
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//RATIO: 10% per share (01 share entitles to 1.000 VND); TRADED ON UpCOM; VSDC NOTICE: Payment of 2025 cash dividend
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
+
+SOURCE: VSDC announcement 203445 - see source page for original.
