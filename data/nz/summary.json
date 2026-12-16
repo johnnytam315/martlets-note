@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-16T09:22:29",
+ "generated_at": "2026-12-16T13:24:15",
  "market": "NZX",
- "total_events": 525,
+ "total_events": 527,
  "securities": 325,
  "first_ann": "2026-06-01",
  "last_ann": "2026-12-16",
- "link_rows": 1193,
+ "link_rows": 1196,
  "link_days": null,
  "families": [
   {
    "name": "Annual meeting",
-   "events": 357,
+   "events": 359,
    "first": "2026-06-01",
    "last": "2026-12-16",
    "code": "MEET"
