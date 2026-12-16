@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-15T17:13:42",
+ "generated_at": "2026-12-16T10:14:43",
  "market": "VSDC",
- "total_events": 1308,
+ "total_events": 1318,
  "securities": 0,
  "first_ann": "2026-04-08",
  "last_ann": "2026-12-04",
- "link_rows": 1348,
+ "link_rows": 1358,
  "link_days": null,
  "families": [
   {
    "name": "Bond Interest Payment",
-   "events": 630,
+   "events": 632,
    "first": "2026-04-08",
    "last": "2026-12-04",
    "code": "INTR"
@@ -31,7 +31,7 @@
   },
   {
    "name": "Warrant Expiry",
-   "events": 101,
+   "events": 109,
    "first": "2026-05-12",
    "last": "2026-11-13",
    "code": "EXWA"
