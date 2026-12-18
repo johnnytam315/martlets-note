@@ -1,30 +1,30 @@
 {
- "generated_at": "2026-12-17T17:14:50",
+ "generated_at": "2026-12-18T10:14:34",
  "market": "VSDC",
- "total_events": 1328,
+ "total_events": 1338,
  "securities": 0,
  "first_ann": "2026-04-08",
- "last_ann": "2026-12-09",
- "link_rows": 1368,
+ "last_ann": "2026-12-10",
+ "link_rows": 1378,
  "link_days": null,
  "families": [
   {
    "name": "Bond Interest Payment",
-   "events": 639,
+   "events": 644,
    "first": "2026-04-08",
-   "last": "2026-12-09",
+   "last": "2026-12-10",
    "code": "INTR"
   },
   {
    "name": "Cash Dividend",
-   "events": 263,
+   "events": 267,
    "first": "2026-04-09",
    "last": "2026-12-07",
    "code": "DVCA"
   },
   {
    "name": "Written Consultation",
-   "events": 242,
+   "events": 243,
    "first": "2026-04-22",
    "last": "2026-12-02",
    "code": "MEET"

@@ -1,0 +1,24 @@
+:20C::CORP//VN203514
+:20C::SEME//VN20351401
+:23G:NEWM
+:22F::CAEV//DVCA
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN000000CX86
+:98A::RDTE//20261218
+:98A::PAYD//20270122
+:16S:USECU
+:16R:CAOPTN
+:13A::CAON//001
+:22F::CAOP//CASH
+:17B::DFLT//Y
+:92F::GRSS//VND100
+:16S:CAOPTN
+:16R:ADDINFO
+:70E::ADTX//RATIO: 1% per share (1 share get receive 100 VND); TRADED ON HNX; VSDC NOTICE: Payment of 2025 cash dividend
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
+
+SOURCE: VSDC announcement 203514 - see source page for original.
