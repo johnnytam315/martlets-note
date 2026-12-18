@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T09:18:02",
+ "generated_at": "2026-12-18T13:24:39",
  "market": "NZX",
  "note": "Academic experiment. Verify against the exchange original — used at your own risk. NZ showcase: Jun-Dec 2026 (coverage incomplete: six issuers' announcement lists are blocked by the exchange for automated fetching; their events may be missing). ISIN and company name for any NZX security are published by the exchange on its individual security page, e.g. https://www.nzx.com/companies/SML.",
  "events": [
@@ -25159,6 +25159,14 @@
  ],
  "announcements": [
   {
+   "ann_id": 485914,
+   "ann_date": "20261218",
+   "ticker": "NPH",
+   "title": "Capital Change Notice",
+   "kind": "SECISSUE",
+   "source_page": "https://www.nzx.com/announcements/485914"
+  },
+  {
    "ann_id": 485814,
    "ann_date": "20261217",
    "ticker": "ANZ",
@@ -29149,14 +29157,6 @@
    "title": "Paul Reid joins Chorus Board",
    "kind": "ADMIN",
    "source_page": "https://www.nzx.com/announcements/480617"
-  },
-  {
-   "ann_id": 480632,
-   "ann_date": "20260927",
-   "ticker": "BRM",
-   "title": "BRM Notice of Annual Meeting of Shareholders - 30 Oct 2026",
-   "kind": "MEETING",
-   "source_page": "https://www.nzx.com/announcements/480632"
   }
  ],
  "scrape_runs": []
