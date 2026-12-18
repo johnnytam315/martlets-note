@@ -1,32 +1,32 @@
 {
- "generated_at": "2026-12-18T10:10:00",
+ "generated_at": "2026-12-18T17:09:41",
  "market": "HKEX",
- "total_events": 8002,
+ "total_events": 8014,
  "securities": 17650,
  "first_ann": "2026-06-01",
- "last_ann": "2026-12-17",
- "link_rows": 12768,
+ "last_ann": "2026-12-18",
+ "link_rows": 12784,
  "link_days": null,
  "families": [
   {
    "name": "Notice of Meeting",
-   "events": 3641,
+   "events": 3646,
    "first": "2026-06-01",
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "code": "MEET"
   },
   {
    "name": "Poll Results of Meeting",
-   "events": 2657,
+   "events": 2662,
    "first": "2026-06-01",
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "code": "OMET"
   },
   {
-   "name": "Cash Dividend (currency option)",
-   "events": 1360,
+   "name": "Cash Dividend",
+   "events": 1361,
    "first": "2026-06-01",
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "code": "DVCA"
   },
   {
@@ -38,9 +38,9 @@
   },
   {
    "name": "Cash Dividend with scrip option",
-   "events": 55,
+   "events": 56,
    "first": "2026-06-08",
-   "last": "2026-12-14",
+   "last": "2026-12-18",
    "code": "DVOP"
   },
   {
