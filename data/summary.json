@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-17T14:54:30",
+ "generated_at": "2026-12-18T09:00:40",
  "market": "ASX",
- "total_events": 7574,
+ "total_events": 7583,
  "securities": 575,
  "first_ann": "2021-07-09",
- "last_ann": "2026-12-17",
- "link_rows": 126086,
- "link_days": 245,
+ "last_ann": "2026-12-18",
+ "link_rows": 126365,
+ "link_days": 246,
  "families": [
   {
    "name": "Annual general meeting",
-   "events": 3028,
+   "events": 3029,
    "first": "2026-01-05",
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "code": "MEET"
   },
   {
-   "name": "Cash Dividend",
-   "events": 1091,
+   "name": "Cash Dividend (update)",
+   "events": 1095,
    "first": "2026-01-02",
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "code": "DVCA"
   },
   {
@@ -31,9 +31,9 @@
   },
   {
    "name": "General meeting",
-   "events": 767,
+   "events": 770,
    "first": "2026-01-02",
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "code": "OMET"
   },
   {
@@ -59,9 +59,9 @@
   },
   {
    "name": "Extraordinary general meeting",
-   "events": 214,
+   "events": 215,
    "first": "2026-01-02",
-   "last": "2026-12-16",
+   "last": "2026-12-18",
    "code": "XMET"
   },
   {
