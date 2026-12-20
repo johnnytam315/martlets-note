@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T08:49:17",
+ "generated_at": "2026-12-20T14:43:12",
  "market": "ASX",
  "note": "Academic experiment. Verify against the exchange original — used at your own risk.",
  "events": [
@@ -327353,7 +327353,7 @@
    "isin": "AU000000BWF4",
    "name": null,
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-20T08:07:49"
+   "as_of": "2026-12-20T14:08:14"
   },
   {
    "ticker": "BWN",
@@ -328207,7 +328207,7 @@
    "isin": "AU0000440166",
    "name": "L1 GLOBAL LONG SHORT FUND LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-20T08:14:39"
+   "as_of": "2026-12-20T14:14:54"
   },
   {
    "ticker": "GMD",
@@ -328319,7 +328319,7 @@
    "isin": "AU000000HAV4",
    "name": null,
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-20T08:15:46"
+   "as_of": "2026-12-20T14:16:03"
   },
   {
    "ticker": "HC1HA",
@@ -328613,7 +328613,7 @@
    "isin": "AU0000457392",
    "name": "KAPSTREAM INVESTMENT TRUST",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-20T08:10:54"
+   "as_of": "2026-12-20T14:11:12"
   },
   {
    "ticker": "KKC",
@@ -328655,7 +328655,7 @@
    "isin": "AU0000423501",
    "name": "L1 GROUP LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-20T08:13:43"
+   "as_of": "2026-12-20T14:13:58"
   },
   {
    "ticker": "LAU",
@@ -328690,7 +328690,7 @@
    "isin": "AU0000398133",
    "name": "LA TROBE PRIVATE CREDIT FUND",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-20T08:15:11"
+   "as_of": "2026-12-20T14:15:26"
   },
   {
    "ticker": "LFG",
@@ -329726,7 +329726,7 @@
    "isin": "AU0000414286",
    "name": "REVOLUTION PRIVATE CREDIT INCOME TRUST",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-20T08:10:28"
+   "as_of": "2026-12-20T14:10:45"
   },
   {
    "ticker": "RF1",
@@ -329747,7 +329747,7 @@
    "isin": "AU0000434920",
    "name": "REGAL PARTNERS GLOBAL INVESTMENTS LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-20T08:14:08"
+   "as_of": "2026-12-20T14:14:24"
   },
   {
    "ticker": "RG8",
@@ -334713,6 +334713,15 @@
  ],
  "scrape_runs": [
   {
+   "id": 36,
+   "started_at": "2026-12-20T14:07:06",
+   "finished_at": "2026-12-20T14:07:09",
+   "trigger": "schedule",
+   "rows_total": 0,
+   "rows_ca": 0,
+   "pdfs_ok": 0
+  },
+  {
    "id": 35,
    "started_at": "2026-12-20T08:07:05",
    "finished_at": "2026-12-20T08:07:08",
@@ -334747,15 +334756,6 @@
    "rows_total": 458,
    "rows_ca": 63,
    "pdfs_ok": 59
-  },
-  {
-   "id": 31,
-   "started_at": "2026-12-18T08:07:05",
-   "finished_at": "2026-12-18T08:11:09",
-   "trigger": "schedule",
-   "rows_total": 283,
-   "rows_ca": 50,
-   "pdfs_ok": 50
   }
  ]
 }
