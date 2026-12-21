@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T17:09:38",
+ "generated_at": "2026-12-21T10:09:30",
  "market": "HKEX",
  "total_events": 8046,
  "securities": 17650,
  "first_ann": "2026-06-01",
  "last_ann": "2026-12-18",
- "link_rows": 12838,
+ "link_rows": 12842,
  "link_days": null,
  "families": [
   {
