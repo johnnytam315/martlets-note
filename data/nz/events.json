@@ -1,8 +1,51 @@
 {
- "generated_at": "2026-12-21T09:13:28",
+ "generated_at": "2026-12-21T13:25:49",
  "market": "NZX",
  "note": "Academic experiment. Verify against the exchange original — used at your own risk. NZ showcase: Jun-Dec 2026 (coverage incomplete: six issuers' announcement lists are blocked by the exchange for automated fetching; their events may be missing). ISIN and company name for any NZX security are published by the exchange on its individual security page, e.g. https://www.nzx.com/companies/SML.",
  "events": [
+  {
+   "ann_id": 485989,
+   "ticker": "LGF060",
+   "isin": null,
+   "security_desc": null,
+   "entity_name": "New Zealand Local Government",
+   "caev_code": "DECR",
+   "display_name": "Repurchase / redemption",
+   "event_kind": "decr",
+   "estimated": 0,
+   "amount_per_security": null,
+   "currency": "NZD",
+   "franked_pct": null,
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": null,
+   "record_date": null,
+   "pay_date": "20261221",
+   "announced_date": "20261221",
+   "status": "parsed",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.nzx.com/announcements/485989",
+   "asx_name": null,
+   "security_name": null,
+   "declared_type": null,
+   "declared_period": null,
+   "divi_freq": null,
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "and specific authority for Off-market acquisition under issue/acquisition/redemption/ (the reason for change must be LGFA's Bond Repurchase identified here) Programme.",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Repurchase / redemption",
+   "mtfile": "NZ485989_LGF060.txt"
+  },
   {
    "ann_id": 485929,
    "ticker": "GNZ",
@@ -23052,16 +23095,16 @@
   },
   {
    "ticker": "AKC",
-   "isin": "NZAKCDT547C9",
+   "isin": "NZAKCDT595C8",
    "name": "Auckland Council",
-   "share_desc": "AKC 20/10/2027 2.411% Auckland Council Bonds",
+   "share_desc": "AKC 27/09/2028 5.734% Auckland Council Bonds",
    "as_of": "2026-12-21"
   },
   {
    "ticker": "AKC",
-   "isin": "NZAKCDT595C8",
+   "isin": "NZAKCDT547C9",
    "name": "Auckland Council",
-   "share_desc": "AKC 27/09/2028 5.734% Auckland Council Bonds",
+   "share_desc": "AKC 20/10/2027 2.411% Auckland Council Bonds",
    "as_of": "2026-12-21"
   },
   {
@@ -23409,16 +23452,16 @@
   },
   {
    "ticker": "CHC",
-   "isin": "NZCHCDT005C1",
+   "isin": "NZCHCDT006C9",
    "name": "Christchurch International Airport Limited (CIAL)",
-   "share_desc": "CHC 19/05/2028 5.18% Christchurch International Airport Limited Bonds",
+   "share_desc": "CHC 15/04/2031 5.44% Christchurch International Airport Limited Bonds",
    "as_of": "2026-12-21"
   },
   {
    "ticker": "CHC",
-   "isin": "NZCHCDT006C9",
+   "isin": "NZCHCDT005C1",
    "name": "Christchurch International Airport Limited (CIAL)",
-   "share_desc": "CHC 15/04/2031 5.44% Christchurch International Airport Limited Bonds",
+   "share_desc": "CHC 19/05/2028 5.18% Christchurch International Airport Limited Bonds",
    "as_of": "2026-12-21"
   },
   {
@@ -25201,6 +25244,14 @@
   }
  ],
  "announcements": [
+  {
+   "ann_id": 485989,
+   "ann_date": "20261221",
+   "ticker": "LGF",
+   "title": "LGFA Capital Change Notices - Repurchase Tender 66",
+   "kind": "SECISSUE",
+   "source_page": "https://www.nzx.com/announcements/485989"
+  },
   {
    "ann_id": 485916,
    "ann_date": "20261220",
@@ -29192,14 +29243,6 @@
    "title": "Savor 2026 Annual Meeting materials",
    "kind": "MEETING",
    "source_page": "https://www.nzx.com/announcements/480724"
-  },
-  {
-   "ann_id": 480777,
-   "ann_date": "20260928",
-   "ticker": "SVR",
-   "title": "Savor 2026 Annual Meeting results",
-   "kind": "MEETING",
-   "source_page": "https://www.nzx.com/announcements/480777"
   }
  ],
  "scrape_runs": []
