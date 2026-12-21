@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-20T14:43:12",
+ "generated_at": "2026-12-21T08:56:43",
  "market": "ASX",
- "total_events": 7597,
+ "total_events": 7603,
  "securities": 576,
  "first_ann": "2021-07-09",
- "last_ann": "2026-12-18",
- "link_rows": 126541,
- "link_days": 246,
+ "last_ann": "2026-12-21",
+ "link_rows": 126875,
+ "link_days": 247,
  "families": [
   {
    "name": "Annual general meeting",
-   "events": 3030,
+   "events": 3031,
    "first": "2026-01-05",
-   "last": "2026-12-18",
+   "last": "2026-12-21",
    "code": "MEET"
   },
   {
-   "name": "Cash Dividend (update)",
-   "events": 1097,
+   "name": "Cash Dividend",
+   "events": 1099,
    "first": "2026-01-02",
-   "last": "2026-12-18",
+   "last": "2026-12-21",
    "code": "DVCA"
   },
   {
@@ -31,9 +31,9 @@
   },
   {
    "name": "General meeting",
-   "events": 777,
+   "events": 778,
    "first": "2026-01-02",
-   "last": "2026-12-18",
+   "last": "2026-12-21",
    "code": "OMET"
   },
   {
@@ -44,10 +44,10 @@
    "code": "SPLR"
   },
   {
-   "name": "Buy-back - Employee/Selective",
-   "events": 403,
+   "name": "Buy-back - On-Market",
+   "events": 404,
    "first": "2021-07-09",
-   "last": "2026-12-11",
+   "last": "2026-12-21",
    "code": "BIDS"
   },
   {
@@ -73,9 +73,9 @@
   },
   {
    "name": "Cash Dividend (update)",
-   "events": 179,
+   "events": 180,
    "first": "2026-01-02",
-   "last": "2026-12-16",
+   "last": "2026-12-21",
    "code": "DRIP"
   },
   {
