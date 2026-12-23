@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T09:13:45",
+ "generated_at": "2026-12-23T13:23:44",
  "market": "NZX",
  "note": "Academic experiment. Verify against the exchange original — used at your own risk. NZ showcase: Jun-Dec 2026 (coverage incomplete: six issuers' announcement lists are blocked by the exchange for automated fetching; their events may be missing). ISIN and company name for any NZX security are published by the exchange on its individual security page, e.g. https://www.nzx.com/companies/SML.",
  "events": [
@@ -25331,6 +25331,14 @@
  ],
  "announcements": [
   {
+   "ann_id": 486168,
+   "ann_date": "20261223",
+   "ticker": "FWL",
+   "title": "FWL Change in Senior Management – Chief Financial Officer",
+   "kind": "ADMIN",
+   "source_page": "https://www.nzx.com/announcements/486168"
+  },
+  {
    "ann_id": 486074,
    "ann_date": "20261222",
    "ticker": "MPG",
@@ -29321,14 +29329,6 @@
    "title": "Heartland 2026 Special Shareholder Meeting",
    "kind": "MEETING",
    "source_page": "https://www.nzx.com/announcements/480870"
-  },
-  {
-   "ann_id": 480695,
-   "ann_date": "20260928",
-   "ticker": "POT",
-   "title": "POT Notice of Annual Meeting 29 October 2026",
-   "kind": "MEETING",
-   "source_page": "https://www.nzx.com/announcements/480695"
   }
  ],
  "scrape_runs": []
