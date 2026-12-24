@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-23T13:23:44",
+ "generated_at": "2026-12-24T09:12:23",
  "market": "NZX",
- "total_events": 536,
+ "total_events": 540,
  "securities": 325,
  "first_ann": "2026-06-01",
- "last_ann": "2026-12-22",
- "link_rows": 1218,
+ "last_ann": "2026-12-23",
+ "link_rows": 1223,
  "link_days": null,
  "families": [
   {
@@ -38,9 +38,9 @@
   },
   {
    "name": "Capital note distribution (interest)",
-   "events": 8,
+   "events": 12,
    "first": "2026-06-25",
-   "last": "2026-09-28",
+   "last": "2026-12-23",
    "code": "INTR"
   },
   {
