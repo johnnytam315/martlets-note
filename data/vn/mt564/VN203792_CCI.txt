@@ -1,0 +1,24 @@
+:20C::CORP//VN203792
+:20C::SEME//VN20379201
+:23G:NEWM
+:22F::CAEV//DVCA
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VN000000CCI9
+:98A::RDTE//20261224
+:98A::PAYD//20270125
+:16S:USECU
+:16R:CAOPTN
+:13A::CAON//001
+:22F::CAOP//CASH
+:17B::DFLT//Y
+:92F::GRSS//VND600
+:16S:CAOPTN
+:16R:ADDINFO
+:70E::ADTX//RATIO: 6% per share (01 share entitles to 600 VND); TRADED ON HOSE; VSDC NOTICE: 1st advance Payment of 2026 cash dividend
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
+
+SOURCE: VSDC announcement 203792 - see source page for original.

@@ -1,32 +1,32 @@
 {
- "generated_at": "2026-12-23T17:13:27",
+ "generated_at": "2026-12-24T10:14:40",
  "market": "VSDC",
- "total_events": 1367,
+ "total_events": 1376,
  "securities": 0,
  "first_ann": "2026-04-08",
- "last_ann": "2026-12-14",
- "link_rows": 1407,
+ "last_ann": "2026-12-15",
+ "link_rows": 1417,
  "link_days": null,
  "families": [
   {
    "name": "Bond Interest Payment",
-   "events": 661,
+   "events": 667,
    "first": "2026-04-08",
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "code": "INTR"
   },
   {
    "name": "Cash Dividend",
-   "events": 269,
+   "events": 271,
    "first": "2026-04-09",
    "last": "2026-12-14",
    "code": "DVCA"
   },
   {
    "name": "Shareholder Meeting",
-   "events": 245,
+   "events": 246,
    "first": "2026-04-22",
-   "last": "2026-12-04",
+   "last": "2026-12-11",
    "code": "MEET"
   },
   {
