@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-23T14:56:02",
+ "generated_at": "2026-12-24T08:52:29",
  "market": "ASX",
- "total_events": 7658,
+ "total_events": 7672,
  "securities": 578,
  "first_ann": "2021-07-09",
- "last_ann": "2026-12-23",
- "link_rows": 127937,
- "link_days": 249,
+ "last_ann": "2026-12-24",
+ "link_rows": 128120,
+ "link_days": 250,
  "families": [
   {
    "name": "Annual general meeting",
-   "events": 3032,
+   "events": 3036,
    "first": "2026-01-05",
    "last": "2026-12-23",
    "code": "MEET"
@@ -24,16 +24,16 @@
   },
   {
    "name": "Cash Dividend",
-   "events": 846,
+   "events": 850,
    "first": "2026-01-05",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "code": "DVOP"
   },
   {
    "name": "General meeting",
-   "events": 786,
+   "events": 789,
    "first": "2026-01-02",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "code": "OMET"
   },
   {
@@ -45,7 +45,7 @@
   },
   {
    "name": "Buy-back - On-Market",
-   "events": 412,
+   "events": 414,
    "first": "2021-07-09",
    "last": "2026-12-23",
    "code": "BIDS"
@@ -59,9 +59,9 @@
   },
   {
    "name": "Extraordinary general meeting",
-   "events": 221,
+   "events": 222,
    "first": "2026-01-02",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "code": "XMET"
   },
   {
