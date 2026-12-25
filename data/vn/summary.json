@@ -1,30 +1,30 @@
 {
- "generated_at": "2026-12-24T17:15:05",
+ "generated_at": "2026-12-25T10:14:33",
  "market": "VSDC",
- "total_events": 1376,
+ "total_events": 1387,
  "securities": 0,
  "first_ann": "2026-04-08",
- "last_ann": "2026-12-15",
- "link_rows": 1417,
+ "last_ann": "2026-12-16",
+ "link_rows": 1427,
  "link_days": null,
  "families": [
   {
    "name": "Bond Interest Payment",
-   "events": 667,
+   "events": 672,
    "first": "2026-04-08",
    "last": "2026-12-15",
    "code": "INTR"
   },
   {
    "name": "Cash Dividend",
-   "events": 271,
+   "events": 275,
    "first": "2026-04-09",
-   "last": "2026-12-14",
+   "last": "2026-12-16",
    "code": "DVCA"
   },
   {
    "name": "Shareholder Meeting",
-   "events": 246,
+   "events": 247,
    "first": "2026-04-22",
    "last": "2026-12-11",
    "code": "MEET"
@@ -37,10 +37,10 @@
    "code": "EXWA"
   },
   {
-   "name": "Dividend in Shares",
-   "events": 67,
+   "name": "Bonus Issue",
+   "events": 68,
    "first": "2026-05-20",
-   "last": "2026-12-01",
+   "last": "2026-12-16",
    "code": "BONU"
   },
   {
