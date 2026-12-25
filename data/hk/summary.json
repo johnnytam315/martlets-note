@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-24T17:11:04",
+ "generated_at": "2026-12-25T10:09:51",
  "market": "HKEX",
- "total_events": 8155,
- "securities": 18089,
+ "total_events": 8170,
+ "securities": 18172,
  "first_ann": "2026-06-01",
  "last_ann": "2026-12-24",
- "link_rows": 13041,
+ "link_rows": 13069,
  "link_days": null,
  "families": [
   {
    "name": "Notice of Meeting",
-   "events": 3710,
+   "events": 3718,
    "first": "2026-06-01",
    "last": "2026-12-24",
    "code": "MEET"
   },
   {
    "name": "Poll Results of Meeting",
-   "events": 2726,
+   "events": 2733,
    "first": "2026-06-01",
    "last": "2026-12-24",
    "code": "OMET"
