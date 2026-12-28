@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-27T17:13:21",
+ "generated_at": "2026-12-28T10:14:27",
  "market": "VSDC",
- "total_events": 1387,
+ "total_events": 1397,
  "securities": 0,
  "first_ann": "2026-04-08",
  "last_ann": "2026-12-16",
- "link_rows": 1427,
+ "link_rows": 1437,
  "link_days": null,
  "families": [
   {
@@ -31,7 +31,7 @@
   },
   {
    "name": "Warrant Expiry",
-   "events": 116,
+   "events": 126,
    "first": "2026-05-12",
    "last": "2026-11-19",
    "code": "EXWA"
