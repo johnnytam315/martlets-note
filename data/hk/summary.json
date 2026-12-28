@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-28T10:09:39",
+ "generated_at": "2026-12-28T17:09:45",
  "market": "HKEX",
- "total_events": 8176,
+ "total_events": 8182,
  "securities": 18172,
  "first_ann": "2026-06-01",
  "last_ann": "2026-12-28",
- "link_rows": 13081,
+ "link_rows": 13093,
  "link_days": null,
  "families": [
   {
    "name": "Notice of Meeting",
-   "events": 3724,
+   "events": 3729,
    "first": "2026-06-01",
    "last": "2026-12-28",
    "code": "MEET"
@@ -31,9 +31,9 @@
   },
   {
    "name": "Rights Issue — timetable/stage update",
-   "events": 281,
+   "events": 282,
    "first": "2026-06-02",
-   "last": "2026-12-24",
+   "last": "2026-12-28",
    "code": "RHTS"
   },
   {
