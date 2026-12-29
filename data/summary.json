@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-28T14:45:56",
+ "generated_at": "2026-12-29T08:48:10",
  "market": "ASX",
- "total_events": 7674,
+ "total_events": 7676,
  "securities": 578,
  "first_ann": "2021-07-09",
- "last_ann": "2026-12-24",
- "link_rows": 128272,
- "link_days": 250,
+ "last_ann": "2026-12-29",
+ "link_rows": 128439,
+ "link_days": 251,
  "families": [
   {
    "name": "Annual general meeting",
@@ -24,16 +24,16 @@
   },
   {
    "name": "Cash Dividend",
-   "events": 851,
+   "events": 852,
    "first": "2026-01-05",
-   "last": "2026-12-24",
+   "last": "2026-12-29",
    "code": "DVOP"
   },
   {
    "name": "General meeting",
-   "events": 789,
+   "events": 790,
    "first": "2026-01-02",
-   "last": "2026-12-24",
+   "last": "2026-12-29",
    "code": "OMET"
   },
   {
