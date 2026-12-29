@@ -1,23 +1,23 @@
 {
- "generated_at": "2026-12-28T17:13:52",
+ "generated_at": "2026-12-29T10:14:29",
  "market": "VSDC",
- "total_events": 1397,
+ "total_events": 1407,
  "securities": 0,
  "first_ann": "2026-04-08",
  "last_ann": "2026-12-16",
- "link_rows": 1437,
+ "link_rows": 1447,
  "link_days": null,
  "families": [
   {
    "name": "Bond Interest Payment",
-   "events": 672,
+   "events": 674,
    "first": "2026-04-08",
    "last": "2026-12-15",
    "code": "INTR"
   },
   {
    "name": "Cash Dividend",
-   "events": 275,
+   "events": 277,
    "first": "2026-04-09",
    "last": "2026-12-16",
    "code": "DVCA"
@@ -31,7 +31,7 @@
   },
   {
    "name": "Warrant Expiry",
-   "events": 126,
+   "events": 132,
    "first": "2026-05-12",
    "last": "2026-11-19",
    "code": "EXWA"

@@ -1,0 +1,24 @@
+:20C::CORP//VN203873
+:20C::SEME//VN20387301
+:23G:NEWM
+:22F::CAEV//INTR
+:22F::CAMV//MAND
+:25D::PROC//COMP
+:16R:USECU
+:35B:ISIN VNTD23331166
+:98A::RDTE//20261229
+:98A::PAYD//20270105
+:16S:USECU
+:16R:CAOPTN
+:13A::CAON//001
+:22F::CAOP//CASH
+:17B::DFLT//Y
+:92F::INTR//VND4500
+:16S:CAOPTN
+:16R:ADDINFO
+:70E::ADTX//TRADED ON Specialised bonds; VSDC NOTICE: Payment of 2027 bond interest
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
+
+SOURCE: VSDC announcement 203873 - see source page for original.
