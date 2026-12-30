@@ -1,8 +1,137 @@
 {
- "generated_at": "2026-12-29T14:55:14",
+ "generated_at": "2026-12-30T08:50:31",
  "market": "ASX",
  "note": "Academic experiment. Verify against the exchange original — used at your own risk.",
  "events": [
+  {
+   "ann_id": "03183398",
+   "ticker": "SFY",
+   "isin": "AU000000SFY4",
+   "security_desc": null,
+   "entity_name": null,
+   "caev_code": "DVOP",
+   "display_name": "Cash Dividend (update)",
+   "asx_name": "SFY",
+   "event_kind": "ordinary",
+   "estimated": 0,
+   "amount_per_security": "0.60401700",
+   "currency": "AUD",
+   "franked_pct": "64.9986",
+   "tax_rate": "32.0834",
+   "drp": 1,
+   "bsp": 0,
+   "election_date": "20261231",
+   "ex_date": "20261230",
+   "record_date": "20261231",
+   "pay_date": "20270114",
+   "announced_date": "20261230",
+   "status": "verified",
+   "update_of": "03181649",
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183398",
+   "security_name": null,
+   "declared_type": "Ordinary",
+   "declared_period": "one quarter",
+   "divi_freq": "REGR",
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "The primary market for application or redemption will be closed on 30 December 2026 and will be reopened from 31 December 2026 For personal use only",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03183398_SFY.txt"
+  },
+  {
+   "ann_id": "03183399",
+   "ticker": "SLF",
+   "isin": "AU000000SLF1",
+   "security_desc": null,
+   "entity_name": null,
+   "caev_code": "DVCA",
+   "display_name": "Cash Dividend (update)",
+   "asx_name": "SLF",
+   "event_kind": "ordinary",
+   "estimated": 0,
+   "amount_per_security": "0.01584400",
+   "currency": "AUD",
+   "franked_pct": "0.0000",
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": "20261230",
+   "record_date": "20261231",
+   "pay_date": "20270301",
+   "announced_date": "20261230",
+   "status": "verified",
+   "update_of": "03181645",
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183399",
+   "security_name": null,
+   "declared_type": "Ordinary",
+   "declared_period": "one quarter",
+   "divi_freq": "REGR",
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "The primary market for application or redemption will be closed on 30 December 2026 and will be reopened from 31 December 2026 For personal use only",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03183399_SLF.txt"
+  },
+  {
+   "ann_id": "03183401",
+   "ticker": "STW",
+   "isin": "AU000000STW9",
+   "security_desc": null,
+   "entity_name": null,
+   "caev_code": "DVOP",
+   "display_name": "Cash Dividend (update)",
+   "asx_name": "STW",
+   "event_kind": "ordinary",
+   "estimated": 0,
+   "amount_per_security": "0.60722700",
+   "currency": "AUD",
+   "franked_pct": "63.7716",
+   "tax_rate": "31.5239",
+   "drp": 1,
+   "bsp": 0,
+   "election_date": "20261231",
+   "ex_date": "20261230",
+   "record_date": "20261231",
+   "pay_date": "20270114",
+   "announced_date": "20261230",
+   "status": "verified",
+   "update_of": "03181641",
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183401",
+   "security_name": null,
+   "declared_type": "Ordinary",
+   "declared_period": "one quarter",
+   "divi_freq": "REGR",
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "The primary market for application or redemption will be closed on 30 December 2026 and will be reopened from 31 December 2026 For personal use only",
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03183401_STW.txt"
+  },
   {
    "ann_id": "03183209",
    "ticker": "AEV",
@@ -2046,7 +2175,7 @@
    "record_date": "20261231",
    "pay_date": "20270114",
    "announced_date": "20261222",
-   "status": "verified",
+   "status": "superseded",
    "update_of": null,
    "supp_amount": null,
    "supp_currency": null,
@@ -2055,7 +2184,7 @@
    "declared_type": "Ordinary",
    "declared_period": "one quarter",
    "divi_freq": "REGR",
-   "pending_reason": "estimated amount (form)",
+   "pending_reason": null,
    "reviewed_at": null,
    "summary_note": "The primary market for application or redemption will be closed on 30 December 2026 and will be reopened from 31 December 2026 For personal use only",
    "meeting_date": null,
@@ -2175,7 +2304,7 @@
    "record_date": "20261231",
    "pay_date": "20270301",
    "announced_date": "20261222",
-   "status": "verified",
+   "status": "superseded",
    "update_of": null,
    "supp_amount": null,
    "supp_currency": null,
@@ -2184,7 +2313,7 @@
    "declared_type": "Ordinary",
    "declared_period": "one quarter",
    "divi_freq": "REGR",
-   "pending_reason": "estimated amount (form)",
+   "pending_reason": null,
    "reviewed_at": null,
    "summary_note": "The primary market for application or redemption will be closed on 30 December 2026 and will be reopened from 31 December 2026 For personal use only",
    "meeting_date": null,
@@ -2218,7 +2347,7 @@
    "record_date": "20261231",
    "pay_date": "20270114",
    "announced_date": "20261222",
-   "status": "verified",
+   "status": "superseded",
    "update_of": null,
    "supp_amount": null,
    "supp_currency": null,
@@ -2227,7 +2356,7 @@
    "declared_type": "Ordinary",
    "declared_period": "one quarter",
    "divi_freq": "REGR",
-   "pending_reason": "estimated amount (form)",
+   "pending_reason": null,
    "reviewed_at": null,
    "summary_note": "The primary market for application or redemption will be closed on 30 December 2026 and will be reopened from 31 December 2026 For personal use only",
    "meeting_date": null,
@@ -307355,7 +307484,7 @@
    "declared_type": null,
    "declared_period": null,
    "divi_freq": null,
-   "pending_reason": null,
+   "pending_reason": "1 daily t(a)llies fail arithmetic gate - check",
    "reviewed_at": null,
    "summary_note": "On market buy-back; max 39,253,035 of 392,530,357 shares; window 2026-03-02 to 2027-03-02",
    "meeting_date": null,
@@ -330879,7 +331008,7 @@
    "isin": "AU000000BWF4",
    "name": null,
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-29T14:11:37"
+   "as_of": "2026-12-30T08:11:16"
   },
   {
    "ticker": "BWN",
@@ -331740,7 +331869,7 @@
    "isin": "AU0000440166",
    "name": "L1 GLOBAL LONG SHORT FUND LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-29T14:18:25"
+   "as_of": "2026-12-30T08:17:55"
   },
   {
    "ticker": "GMD",
@@ -331852,7 +331981,7 @@
    "isin": "AU000000HAV4",
    "name": null,
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-29T14:19:31"
+   "as_of": "2026-12-30T08:19:03"
   },
   {
    "ticker": "HC1HA",
@@ -332146,7 +332275,7 @@
    "isin": "AU0000457392",
    "name": "KAPSTREAM INVESTMENT TRUST",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-29T14:14:36"
+   "as_of": "2026-12-30T08:14:08"
   },
   {
    "ticker": "KKC",
@@ -332195,7 +332324,7 @@
    "isin": "AU0000423501",
    "name": "L1 GROUP LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-29T14:17:27"
+   "as_of": "2026-12-30T08:16:58"
   },
   {
    "ticker": "LAU",
@@ -332230,7 +332359,7 @@
    "isin": "AU0000398133",
    "name": "LA TROBE PRIVATE CREDIT FUND",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-29T14:18:56"
+   "as_of": "2026-12-30T08:18:27"
   },
   {
    "ticker": "LFG",
@@ -333266,7 +333395,7 @@
    "isin": "AU0000414286",
    "name": "REVOLUTION PRIVATE CREDIT INCOME TRUST",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-29T14:14:09"
+   "as_of": "2026-12-30T08:13:43"
   },
   {
    "ticker": "RF1",
@@ -333287,7 +333416,7 @@
    "isin": "AU0000434920",
    "name": "REGAL PARTNERS GLOBAL INVESTMENTS LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-29T14:17:54"
+   "as_of": "2026-12-30T08:17:24"
   },
   {
    "ticker": "RG8",
@@ -333518,7 +333647,7 @@
    "isin": "AU000000SFY4",
    "name": null,
    "share_desc": "Spdr S&p/asx 50 Etf",
-   "as_of": "2026-12-22T08:08:55"
+   "as_of": "2026-12-30T08:08:37"
   },
   {
    "ticker": "SGH",
@@ -333637,7 +333766,7 @@
    "isin": "AU000000SLF1",
    "name": null,
    "share_desc": "Spdr S&p/asx 200 Listed Property Etf",
-   "as_of": "2026-12-22T08:09:15"
+   "as_of": "2026-12-30T08:08:25"
   },
   {
    "ticker": "SMR",
@@ -333777,7 +333906,7 @@
    "isin": "AU000000STW9",
    "name": null,
    "share_desc": "Spdr S&p/asx 200 Etf",
-   "as_of": "2026-12-22T08:09:25"
+   "as_of": "2026-12-30T08:08:14"
   },
   {
    "ticker": "SUL",
@@ -334250,6 +334379,318 @@
   }
  ],
  "announcements": [
+  {
+   "ann_id": "03183415",
+   "ann_date": "20261230",
+   "ticker": "BON",
+   "title": "Distribution Announcement December 2026 PDF --> 4 pages 136.5KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183415"
+  },
+  {
+   "ann_id": "03183412",
+   "ann_date": "20261230",
+   "ticker": "DJR",
+   "title": "Distribution Announcement December 2026 PDF --> 4 pages 136.4KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183412"
+  },
+  {
+   "ann_id": "03183413",
+   "ann_date": "20261230",
+   "ticker": "QMI",
+   "title": "Distribution Announcement December 2026 PDF --> 4 pages 136.3KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183413"
+  },
+  {
+   "ann_id": "03183410",
+   "ann_date": "20261230",
+   "ticker": "GOV",
+   "title": "Distribution Announcement December 2026 PDF --> 4 pages 136.6KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183410"
+  },
+  {
+   "ann_id": "03183409",
+   "ann_date": "20261230",
+   "ticker": "RQA",
+   "title": "Distribution Announcement PDF --> 2 pages 269.0KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183409"
+  },
+  {
+   "ann_id": "03183408",
+   "ann_date": "20261230",
+   "ticker": "PWE",
+   "title": "Distribution Announcement PDF --> 2 pages 269.0KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183408"
+  },
+  {
+   "ann_id": "03183407",
+   "ann_date": "20261230",
+   "ticker": "E20",
+   "title": "Distribution Announcement December 2026 PDF --> 4 pages 136.5KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183407"
+  },
+  {
+   "ann_id": "03183405",
+   "ann_date": "20261230",
+   "ticker": "XX2",
+   "title": "Distribution Announcement PDF --> 2 pages 269.0KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183405"
+  },
+  {
+   "ann_id": "03183404",
+   "ann_date": "20261230",
+   "ticker": "WDI",
+   "title": "Distribution Announcement December 2026 PDF --> 4 pages 136.3KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183404"
+  },
+  {
+   "ann_id": "03183402",
+   "ann_date": "20261230",
+   "ticker": "FSC",
+   "title": "Distribution Announcement PDF --> 2 pages 269.0KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183402"
+  },
+  {
+   "ann_id": "03183403",
+   "ann_date": "20261230",
+   "ticker": "LEV",
+   "title": "Distribution Announcement PDF --> 2 pages 269.0KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183403"
+  },
+  {
+   "ann_id": "03183401",
+   "ann_date": "20261230",
+   "ticker": "STW",
+   "title": "Update - Dividend/Distribution - STW PDF --> 6 pages 17.2KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183401"
+  },
+  {
+   "ann_id": "03183399",
+   "ann_date": "20261230",
+   "ticker": "SLF",
+   "title": "Update - Dividend/Distribution - SLF PDF --> 5 pages 14.1KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183399"
+  },
+  {
+   "ann_id": "03183398",
+   "ann_date": "20261230",
+   "ticker": "SFY",
+   "title": "Update - Dividend/Distribution - SFY PDF --> 6 pages 17.2KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183398"
+  },
+  {
+   "ann_id": "03183397",
+   "ann_date": "20261230",
+   "ticker": "SSO",
+   "title": "Distribution Announcement December 2026 PDF --> 4 pages 136.5KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183397"
+  },
+  {
+   "ann_id": "03183396",
+   "ann_date": "20261230",
+   "ticker": "OZR",
+   "title": "Distribution Announcement December 2026 PDF --> 4 pages 136.5KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183396"
+  },
+  {
+   "ann_id": "03183395",
+   "ann_date": "20261230",
+   "ticker": "STW",
+   "title": "Distribution Announcement December 2026 PDF --> 4 pages 136.5KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183395"
+  },
+  {
+   "ann_id": "03183394",
+   "ann_date": "20261230",
+   "ticker": "OZF",
+   "title": "Distribution Announcement December 2026 PDF --> 4 pages 136.6KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183394"
+  },
+  {
+   "ann_id": "03183393",
+   "ann_date": "20261230",
+   "ticker": "SYI",
+   "title": "Distribution Announcement December 2026 PDF --> 4 pages 136.2KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183393"
+  },
+  {
+   "ann_id": "03183391",
+   "ann_date": "20261230",
+   "ticker": "SLF",
+   "title": "Distribution Announcement December 2026 PDF --> 4 pages 135.9KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183391"
+  },
+  {
+   "ann_id": "03183389",
+   "ann_date": "20261230",
+   "ticker": "SFY",
+   "title": "Distribution Announcement December 2026 PDF --> 4 pages 136.8KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183389"
+  },
+  {
+   "ann_id": "03183383",
+   "ann_date": "20261230",
+   "ticker": "HEG",
+   "title": "Nil Distribution Announcement - December 2026 PDF --> 1 page 219.7KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183383"
+  },
+  {
+   "ann_id": "03183382",
+   "ann_date": "20261230",
+   "ticker": "MEC",
+   "title": "Update - Notification of buy-back - MEC PDF --> 6 pages 14.5KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183382"
+  },
+  {
+   "ann_id": "03183379",
+   "ann_date": "20261230",
+   "ticker": "DIF",
+   "title": "Estimated Distribution Announcement - December 2026 PDF --> 2 pages 240.7KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183379"
+  },
+  {
+   "ann_id": "03183378",
+   "ann_date": "20261230",
+   "ticker": "GLO",
+   "title": "Estimated Distribution Announcement - December 2026 PDF --> 2 pages 242.0KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183378"
+  },
+  {
+   "ann_id": "03183374",
+   "ann_date": "20261230",
+   "ticker": "FSU",
+   "title": "Final Dividend/Distribution for period ending 30 Dec 2026 PDF --> 2 pages 164.0KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183374"
+  },
+  {
+   "ann_id": "03183371",
+   "ann_date": "20261230",
+   "ticker": "WHF",
+   "title": "Update - Notification of buy-back - WHF PDF --> 6 pages 14.3KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183371"
+  },
+  {
+   "ann_id": "03183367",
+   "ann_date": "20261230",
+   "ticker": "IFN",
+   "title": "Update - Notification of buy-back - IFN PDF --> 6 pages 14.4KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183367"
+  },
+  {
+   "ann_id": "03183364",
+   "ann_date": "20261230",
+   "ticker": "DCC",
+   "title": "Update - Notification of buy-back - DCC PDF --> 6 pages 14.5KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183364"
+  },
+  {
+   "ann_id": "03183362",
+   "ann_date": "20261230",
+   "ticker": "OEQ",
+   "title": "Daily Share Buy-Back Notice - 6,501 Shares PDF --> 2 pages 199.2KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183362"
+  },
+  {
+   "ann_id": "03183359",
+   "ann_date": "20261230",
+   "ticker": "KGN",
+   "title": "Update - Notification of buy-back - KGN PDF --> 6 pages 14.7KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183359"
+  },
+  {
+   "ann_id": "03183358",
+   "ann_date": "20261230",
+   "ticker": "KIT",
+   "title": "Update - Notification of buy-back - KIT PDF --> 6 pages 14.4KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183358"
+  },
+  {
+   "ann_id": "03183351",
+   "ann_date": "20261230",
+   "ticker": "BOL",
+   "title": "Update - Notification of buy-back - BOL PDF --> 6 pages 14.3KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183351"
+  },
+  {
+   "ann_id": "03183347",
+   "ann_date": "20261230",
+   "ticker": "RDY",
+   "title": "Update - Notification of buy-back - RDY PDF --> 6 pages 14.3KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183347"
+  },
+  {
+   "ann_id": "03183344",
+   "ann_date": "20261230",
+   "ticker": "PGC",
+   "title": "Update - Notification of buy-back - PGC PDF --> 6 pages 14.2KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183344"
+  },
+  {
+   "ann_id": "03183346",
+   "ann_date": "20261230",
+   "ticker": "EDU",
+   "title": "Update - Notification of buy-back - EDU PDF --> 6 pages 14.7KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183346"
+  },
+  {
+   "ann_id": "03183340",
+   "ann_date": "20261230",
+   "ticker": "WJL",
+   "title": "Update - Notification of buy-back - WJL PDF --> 6 pages 14.3KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183340"
+  },
+  {
+   "ann_id": "03183327",
+   "ann_date": "20261230",
+   "ticker": "KYP",
+   "title": "Update - Notification of buy-back - KYP PDF --> 6 pages 14.5KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183327"
+  },
+  {
+   "ann_id": "03183324",
+   "ann_date": "20261230",
+   "ticker": "VLS",
+   "title": "Update - Notification of buy-back - VLS PDF --> 6 pages 14.3KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183324"
+  },
   {
    "ann_id": "03183093",
    "ann_date": "20261229",
@@ -337937,321 +338378,18 @@
    "title": "IISV - Estimated Distribution - December 2026 PDF --> 1 page 205.5KB",
    "kind": "free_text",
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179398"
-  },
-  {
-   "ann_id": "03179396",
-   "ann_date": "20261216",
-   "ticker": "INE",
-   "title": "INES - Estimated Distribution - December 2026 PDF --> 1 page 204.7KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179396"
-  },
-  {
-   "ann_id": "03179394",
-   "ann_date": "20261216",
-   "ticker": "IIG",
-   "title": "IIGF - Estimated Distribution - December 2026 PDF --> 1 page 206.8KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179394"
-  },
-  {
-   "ann_id": "03179392",
-   "ann_date": "20261216",
-   "ticker": "INI",
-   "title": "INIF - Estimated Distribution - December 2026 PDF --> 1 page 213.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179392"
-  },
-  {
-   "ann_id": "03179382",
-   "ann_date": "20261216",
-   "ticker": "EAR",
-   "title": "PIMCO ETF December Distribution Timetable PDF --> 2 pages 125.7KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179382"
-  },
-  {
-   "ann_id": "03179381",
-   "ann_date": "20261216",
-   "ticker": "AM3",
-   "title": "Entitlement Issue Prospectus PDF --> 37 pages 564.5KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179381"
-  },
-  {
-   "ann_id": "03179380",
-   "ann_date": "20261216",
-   "ticker": "RMS",
-   "title": "Update - Notification of buy-back - RMS PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179380"
-  },
-  {
-   "ann_id": "03179370",
-   "ann_date": "20261216",
-   "ticker": "UNT",
-   "title": "Consolidation/Split - UNT PDF --> 5 pages 15.8KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179370"
-  },
-  {
-   "ann_id": "03179359",
-   "ann_date": "20261216",
-   "ticker": "ORI",
-   "title": "External Audit Tender PDF --> 1 page 110.5KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179359"
-  },
-  {
-   "ann_id": "03179347",
-   "ann_date": "20261216",
-   "ticker": "NHE",
-   "title": "Entitlement Issue Prospectus PDF --> 53 pages 789.2KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179347"
-  },
-  {
-   "ann_id": "03179330",
-   "ann_date": "20261216",
-   "ticker": "NAC",
-   "title": "Update - Notification of buy-back - NACGA PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179330"
-  },
-  {
-   "ann_id": "03179328",
-   "ann_date": "20261216",
-   "ticker": "WWG",
-   "title": "Update - Notification of buy-back - WWG PDF --> 6 pages 14.5KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179328"
-  },
-  {
-   "ann_id": "03179324",
-   "ann_date": "20261216",
-   "ticker": "NCC",
-   "title": "Update - Notification of buy-back - NCCGA PDF --> 6 pages 14.4KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179324"
-  },
-  {
-   "ann_id": "03179319",
-   "ann_date": "20261216",
-   "ticker": "COB",
-   "title": "Entitlement Issue Offer Document PDF --> 73 pages 2.4MB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179319"
-  },
-  {
-   "ann_id": "03179316",
-   "ann_date": "20261216",
-   "ticker": "TYR",
-   "title": "Update - Notification of buy-back - TYR PDF --> 6 pages 14.4KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179316"
-  },
-  {
-   "ann_id": "03179307",
-   "ann_date": "20261216",
-   "ticker": "RIV",
-   "title": "Update - Notification of buy-back - RIV PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179307"
-  },
-  {
-   "ann_id": "03179306",
-   "ann_date": "20261216",
-   "ticker": "COB",
-   "title": "Dispatch of Entitlement Issue to Eligible Shareholders PDF --> 9 pages 697.0KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179306"
-  },
-  {
-   "ann_id": "03179303",
-   "ann_date": "20261216",
-   "ticker": "TCF",
-   "title": "Update - Notification of buy-back - TCF PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179303"
-  },
-  {
-   "ann_id": "03179294",
-   "ann_date": "20261216",
-   "ticker": "SB2",
-   "title": "Update - Notification of buy-back - SB2 PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179294"
-  },
-  {
-   "ann_id": "03179283",
-   "ann_date": "20261216",
-   "ticker": "AMH",
-   "title": "Update - Notification of buy-back - AMH PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179283"
-  },
-  {
-   "ann_id": "03179280",
-   "ann_date": "20261216",
-   "ticker": "MXI",
-   "title": "Update - Notification of buy-back - MXI PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179280"
-  },
-  {
-   "ann_id": "03179279",
-   "ann_date": "20261216",
-   "ticker": "OEQ",
-   "title": "Daily Share Buy-Back Notice - 41,660 Shares PDF --> 2 pages 216.8KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179279"
-  },
-  {
-   "ann_id": "03179276",
-   "ann_date": "20261216",
-   "ticker": "AFI",
-   "title": "Update - Notification of buy-back - AFI PDF --> 6 pages 14.4KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179276"
-  },
-  {
-   "ann_id": "03179274",
-   "ann_date": "20261216",
-   "ticker": "MEC",
-   "title": "Update - Notification of buy-back - MEC PDF --> 6 pages 14.5KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179274"
-  },
-  {
-   "ann_id": "03179272",
-   "ann_date": "20261216",
-   "ticker": "WHC",
-   "title": "Update - Notification of buy-back - WHC PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179272"
-  },
-  {
-   "ann_id": "03179270",
-   "ann_date": "20261216",
-   "ticker": "ATA",
-   "title": "Update - Notification of buy-back - ATA PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179270"
-  },
-  {
-   "ann_id": "03179257",
-   "ann_date": "20261216",
-   "ticker": "ABB",
-   "title": "Update - Notification of buy-back - ABB PDF --> 6 pages 14.4KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179257"
-  },
-  {
-   "ann_id": "03179253",
-   "ann_date": "20261216",
-   "ticker": "KYP",
-   "title": "Update - Notification of buy-back - KYP PDF --> 6 pages 14.5KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179253"
-  },
-  {
-   "ann_id": "03179250",
-   "ann_date": "20261216",
-   "ticker": "MA1",
-   "title": "Update - Notification of buy-back - MA1 PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179250"
-  },
-  {
-   "ann_id": "03179243",
-   "ann_date": "20261216",
-   "ticker": "KIT",
-   "title": "Update - Notification of buy-back - KIT PDF --> 6 pages 14.4KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179243"
-  },
-  {
-   "ann_id": "03179241",
-   "ann_date": "20261216",
-   "ticker": "SIQ",
-   "title": "Update - Notification of buy-back - SIQ PDF --> 6 pages 14.5KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179241"
-  },
-  {
-   "ann_id": "03179239",
-   "ann_date": "20261216",
-   "ticker": "BOL",
-   "title": "Update - Notification of buy-back - BOL PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179239"
-  },
-  {
-   "ann_id": "03179236",
-   "ann_date": "20261216",
-   "ticker": "AIM",
-   "title": "Update - Notification of buy-back - AIM PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179236"
-  },
-  {
-   "ann_id": "03179234",
-   "ann_date": "20261216",
-   "ticker": "AUI",
-   "title": "Update - Notification of buy-back - AUI PDF --> 6 pages 14.4KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179234"
-  },
-  {
-   "ann_id": "03179232",
-   "ann_date": "20261216",
-   "ticker": "PGC",
-   "title": "Update - Notification of buy-back - PGC PDF --> 6 pages 14.2KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179232"
-  },
-  {
-   "ann_id": "03179226",
-   "ann_date": "20261216",
-   "ticker": "AMA",
-   "title": "Update - Notification of buy-back - AMA PDF --> 6 pages 14.2KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179226"
-  },
-  {
-   "ann_id": "03179221",
-   "ann_date": "20261216",
-   "ticker": "AZJ",
-   "title": "Update - Notification of buy-back - AZJ PDF --> 6 pages 14.4KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179221"
-  },
-  {
-   "ann_id": "03179219",
-   "ann_date": "20261216",
-   "ticker": "XRO",
-   "title": "Update - Notification of buy-back - XRO PDF --> 6 pages 14.4KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179219"
-  },
-  {
-   "ann_id": "03179210",
-   "ann_date": "20261216",
-   "ticker": "INV",
-   "title": "Update - Notification of buy-back - INV PDF --> 6 pages 14.4KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179210"
-  },
-  {
-   "ann_id": "03179209",
-   "ann_date": "20261216",
-   "ticker": "KGN",
-   "title": "Update - Notification of buy-back - KGN PDF --> 6 pages 14.7KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179209"
   }
  ],
  "scrape_runs": [
+  {
+   "id": 55,
+   "started_at": "2026-12-30T08:07:05",
+   "finished_at": "2026-12-30T08:10:31",
+   "trigger": "schedule",
+   "rows_total": 119,
+   "rows_ca": 43,
+   "pdfs_ok": 39
+  },
   {
    "id": 54,
    "started_at": "2026-12-29T14:07:05",
@@ -338283,15 +338421,6 @@
    "id": 51,
    "started_at": "2026-12-28T08:07:04",
    "finished_at": "2026-12-28T08:07:06",
-   "trigger": "schedule",
-   "rows_total": 0,
-   "rows_ca": 0,
-   "pdfs_ok": 0
-  },
-  {
-   "id": 50,
-   "started_at": "2026-12-27T14:07:06",
-   "finished_at": "2026-12-27T14:07:09",
    "trigger": "schedule",
    "rows_total": 0,
    "rows_ca": 0,
