@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-30T08:50:31",
+ "generated_at": "2026-12-30T14:56:43",
  "market": "ASX",
- "total_events": 7682,
+ "total_events": 7685,
  "securities": 578,
  "first_ann": "2021-07-09",
  "last_ann": "2026-12-30",
- "link_rows": 128647,
+ "link_rows": 128746,
  "link_days": 252,
  "families": [
   {
@@ -31,9 +31,9 @@
   },
   {
    "name": "General meeting",
-   "events": 792,
+   "events": 795,
    "first": "2026-01-02",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "code": "OMET"
   },
   {

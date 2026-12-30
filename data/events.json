@@ -1,8 +1,94 @@
 {
- "generated_at": "2026-12-30T08:50:31",
+ "generated_at": "2026-12-30T14:56:43",
  "market": "ASX",
  "note": "Academic experiment. Verify against the exchange original — used at your own risk.",
  "events": [
+  {
+   "ann_id": "03183475",
+   "ticker": "BRY",
+   "isin": null,
+   "security_desc": "30 December 2026",
+   "entity_name": "BRY",
+   "caev_code": "OMET",
+   "display_name": "General meeting",
+   "asx_name": "BARYS RESOURCES LIMITED",
+   "event_kind": "meeting",
+   "estimated": 0,
+   "amount_per_security": null,
+   "currency": null,
+   "franked_pct": null,
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": null,
+   "record_date": "20270207",
+   "pay_date": null,
+   "announced_date": "20261230",
+   "status": "review",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183475",
+   "security_name": null,
+   "declared_type": null,
+   "declared_period": null,
+   "divi_freq": null,
+   "pending_reason": "meeting place not stated/parsed - check; extraction validation errors",
+   "reviewed_at": null,
+   "summary_note": "BRY General meeting 2027-02-09; place not stated; resolutions: 9; voting record date 2027-02-07",
+   "meeting_date": "20270209",
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Meeting",
+   "mtfile": "03183475_BRY.txt"
+  },
+  {
+   "ann_id": "03183492",
+   "ticker": "CTM",
+   "isin": null,
+   "security_desc": "30 December 2026",
+   "entity_name": "CTM",
+   "caev_code": "OMET",
+   "display_name": "General meeting",
+   "asx_name": "CENTAURUS METALS LIMITED",
+   "event_kind": "meeting",
+   "estimated": 0,
+   "amount_per_security": null,
+   "currency": null,
+   "franked_pct": null,
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": null,
+   "record_date": "20270126",
+   "pay_date": null,
+   "announced_date": "20261230",
+   "status": "verified",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183492",
+   "security_name": null,
+   "declared_type": null,
+   "declared_period": null,
+   "divi_freq": null,
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "CTM General meeting 2027-01-28 10.00 a.m. (WST); the Park Business Centre, 45 Ventnor Avenue, West Perth, Western Australia; resolutions: 2; voting record date 2027-01-26",
+   "meeting_date": "20270128",
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Meeting",
+   "mtfile": "03183492_CTM.txt"
+  },
   {
    "ann_id": "03183398",
    "ticker": "SFY",
@@ -131,6 +217,49 @@
    "wht_pct": null,
    "event_group": "Cash payment to holders",
    "mtfile": "03183401_STW.txt"
+  },
+  {
+   "ann_id": "03183499",
+   "ticker": "WMC",
+   "isin": null,
+   "security_desc": "ASX Announcement",
+   "entity_name": "WMC",
+   "caev_code": "OMET",
+   "display_name": "General meeting",
+   "asx_name": "WMC",
+   "event_kind": "meeting",
+   "estimated": 0,
+   "amount_per_security": null,
+   "currency": null,
+   "franked_pct": null,
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": null,
+   "record_date": "20270127",
+   "pay_date": null,
+   "announced_date": "20261230",
+   "status": "verified",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183499",
+   "security_name": null,
+   "declared_type": null,
+   "declared_period": null,
+   "divi_freq": null,
+   "pending_reason": null,
+   "reviewed_at": null,
+   "summary_note": "WMC General meeting 2027-01-29 9.00am (ASWT); BDO Australia,; resolutions: 3; voting record date 2027-01-27",
+   "meeting_date": "20270129",
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Meeting",
+   "mtfile": "03183499_WMC.txt"
   },
   {
    "ann_id": "03183209",
@@ -331008,7 +331137,7 @@
    "isin": "AU000000BWF4",
    "name": null,
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-30T08:11:16"
+   "as_of": "2026-12-30T14:11:16"
   },
   {
    "ticker": "BWN",
@@ -331869,7 +331998,7 @@
    "isin": "AU0000440166",
    "name": "L1 GLOBAL LONG SHORT FUND LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-30T08:17:55"
+   "as_of": "2026-12-30T14:18:06"
   },
   {
    "ticker": "GMD",
@@ -331981,7 +332110,7 @@
    "isin": "AU000000HAV4",
    "name": null,
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-30T08:19:03"
+   "as_of": "2026-12-30T14:19:12"
   },
   {
    "ticker": "HC1HA",
@@ -332275,7 +332404,7 @@
    "isin": "AU0000457392",
    "name": "KAPSTREAM INVESTMENT TRUST",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-30T08:14:08"
+   "as_of": "2026-12-30T14:14:14"
   },
   {
    "ticker": "KKC",
@@ -332324,7 +332453,7 @@
    "isin": "AU0000423501",
    "name": "L1 GROUP LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-30T08:16:58"
+   "as_of": "2026-12-30T14:17:09"
   },
   {
    "ticker": "LAU",
@@ -332359,7 +332488,7 @@
    "isin": "AU0000398133",
    "name": "LA TROBE PRIVATE CREDIT FUND",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-30T08:18:27"
+   "as_of": "2026-12-30T14:18:36"
   },
   {
    "ticker": "LFG",
@@ -333395,7 +333524,7 @@
    "isin": "AU0000414286",
    "name": "REVOLUTION PRIVATE CREDIT INCOME TRUST",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-30T08:13:43"
+   "as_of": "2026-12-30T14:13:48"
   },
   {
    "ticker": "RF1",
@@ -333416,7 +333545,7 @@
    "isin": "AU0000434920",
    "name": "REGAL PARTNERS GLOBAL INVESTMENTS LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-30T08:17:24"
+   "as_of": "2026-12-30T14:17:35"
   },
   {
    "ticker": "RG8",
@@ -334380,6 +334509,86 @@
  ],
  "announcements": [
   {
+   "ann_id": "03183401",
+   "ann_date": "20261230",
+   "ticker": "STW",
+   "title": "Update - Dividend/Distribution - STW PDF --> 6 pages 17.2KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183401"
+  },
+  {
+   "ann_id": "03183399",
+   "ann_date": "20261230",
+   "ticker": "SLF",
+   "title": "Update - Dividend/Distribution - SLF PDF --> 5 pages 14.1KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183399"
+  },
+  {
+   "ann_id": "03183398",
+   "ann_date": "20261230",
+   "ticker": "SFY",
+   "title": "Update - Dividend/Distribution - SFY PDF --> 6 pages 17.2KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183398"
+  },
+  {
+   "ann_id": "03183496",
+   "ann_date": "20261230",
+   "ticker": "SP3",
+   "title": "Dispatch of Entitlement Offer Documents PDF --> 8 pages 782.0KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183496"
+  },
+  {
+   "ann_id": "03183478",
+   "ann_date": "20261230",
+   "ticker": "CTW",
+   "title": "CitiFirst VHY Instalment MINI Distribution Estimated Amount PDF --> 1 page 24.3KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183478"
+  },
+  {
+   "ann_id": "03183477",
+   "ann_date": "20261230",
+   "ticker": "CTW",
+   "title": "CitiFirst VGE Instalment MINI Distribution Estimated Amount PDF --> 1 page 24.1KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183477"
+  },
+  {
+   "ann_id": "03183476",
+   "ann_date": "20261230",
+   "ticker": "CTW",
+   "title": "CitiFirst VAS Instalment MINI Distribution Estimated Amount PDF --> 1 page 24.1KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183476"
+  },
+  {
+   "ann_id": "03183465",
+   "ann_date": "20261230",
+   "ticker": "SP3",
+   "title": "Entitlement Offer Document PDF --> 40 pages 638.7KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183465"
+  },
+  {
+   "ann_id": "03183451",
+   "ann_date": "20261230",
+   "ticker": "OPH",
+   "title": "Update - Notification of buy-back - OPH PDF --> 6 pages 14.6KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183451"
+  },
+  {
+   "ann_id": "03183427",
+   "ann_date": "20261230",
+   "ticker": "TCA",
+   "title": "TCAP - Estimated Distribution - December 2026 PDF --> 1 page 123.4KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183427"
+  },
+  {
    "ann_id": "03183415",
    "ann_date": "20261230",
    "ticker": "BON",
@@ -334466,30 +334675,6 @@
    "title": "Distribution Announcement PDF --> 2 pages 269.0KB",
    "kind": "free_text",
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183403"
-  },
-  {
-   "ann_id": "03183401",
-   "ann_date": "20261230",
-   "ticker": "STW",
-   "title": "Update - Dividend/Distribution - STW PDF --> 6 pages 17.2KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183401"
-  },
-  {
-   "ann_id": "03183399",
-   "ann_date": "20261230",
-   "ticker": "SLF",
-   "title": "Update - Dividend/Distribution - SLF PDF --> 5 pages 14.1KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183399"
-  },
-  {
-   "ann_id": "03183398",
-   "ann_date": "20261230",
-   "ticker": "SFY",
-   "title": "Update - Dividend/Distribution - SFY PDF --> 6 pages 17.2KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183398"
   },
   {
    "ann_id": "03183397",
@@ -338322,65 +338507,18 @@
    "title": "Dividend/Distribution - ARF PDF --> 5 pages 14.5KB",
    "kind": "3A.1",
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179489"
-  },
-  {
-   "ann_id": "03179488",
-   "ann_date": "20261216",
-   "ticker": "ARF",
-   "title": "Quarterly distribution PDF --> 1 page 233.1KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179488"
-  },
-  {
-   "ann_id": "03179469",
-   "ann_date": "20261216",
-   "ticker": "CDV",
-   "title": "Distribution Reinvestment Plan PDF --> 7 pages 180.1KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179469"
-  },
-  {
-   "ann_id": "03179435",
-   "ann_date": "20261216",
-   "ticker": "BEN",
-   "title": "Dividend/Distribution - BENPH PDF --> 5 pages 15.5KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179435"
-  },
-  {
-   "ann_id": "03179427",
-   "ann_date": "20261216",
-   "ticker": "PCX",
-   "title": "Update - Notification of buy-back - PCX PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179427"
-  },
-  {
-   "ann_id": "03179413",
-   "ann_date": "20261216",
-   "ticker": "OCL",
-   "title": "Update - Notification of buy-back - OCL PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179413"
-  },
-  {
-   "ann_id": "03179405",
-   "ann_date": "20261216",
-   "ticker": "RGS",
-   "title": "Ramsay Sante launches a share buyback program PDF --> 1 page 290.8KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179405"
-  },
-  {
-   "ann_id": "03179398",
-   "ann_date": "20261216",
-   "ticker": "IIS",
-   "title": "IISV - Estimated Distribution - December 2026 PDF --> 1 page 205.5KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179398"
   }
  ],
  "scrape_runs": [
+  {
+   "id": 56,
+   "started_at": "2026-12-30T14:07:05",
+   "finished_at": "2026-12-30T14:10:30",
+   "trigger": "schedule",
+   "rows_total": 217,
+   "rows_ca": 50,
+   "pdfs_ok": 43
+  },
   {
    "id": 55,
    "started_at": "2026-12-30T08:07:05",
@@ -338412,15 +338550,6 @@
    "id": 52,
    "started_at": "2026-12-28T14:07:06",
    "finished_at": "2026-12-28T14:07:09",
-   "trigger": "schedule",
-   "rows_total": 0,
-   "rows_ca": 0,
-   "pdfs_ok": 0
-  },
-  {
-   "id": 51,
-   "started_at": "2026-12-28T08:07:04",
-   "finished_at": "2026-12-28T08:07:06",
    "trigger": "schedule",
    "rows_total": 0,
    "rows_ca": 0,
