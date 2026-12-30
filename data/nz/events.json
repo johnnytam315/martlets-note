@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T09:08:30",
+ "generated_at": "2026-12-30T13:22:55",
  "market": "NZX",
  "note": "Academic experiment. Verify against the exchange original — used at your own risk. NZ showcase: Jun-Dec 2026 (coverage incomplete: six issuers' announcement lists are blocked by the exchange for automated fetching; their events may be missing). ISIN and company name for any NZX security are published by the exchange on its individual security page, e.g. https://www.nzx.com/companies/SML.",
  "events": [
@@ -23346,9 +23346,9 @@
   },
   {
    "ticker": "AKC",
-   "isin": "NZAKCDT520C6",
+   "isin": "NZAKCDT595C8",
    "name": "Auckland Council",
-   "share_desc": "AKC 28/09/2050 2.95% Auckland Council Green Bonds",
+   "share_desc": "AKC 27/09/2028 5.734% Auckland Council Bonds",
    "as_of": "2026-12-30"
   },
   {
@@ -23360,9 +23360,9 @@
   },
   {
    "ticker": "AKC",
-   "isin": "NZAKCDT595C8",
+   "isin": "NZAKCDT520C6",
    "name": "Auckland Council",
-   "share_desc": "AKC 27/09/2028 5.734% Auckland Council Bonds",
+   "share_desc": "AKC 28/09/2050 2.95% Auckland Council Green Bonds",
    "as_of": "2026-12-30"
   },
   {
@@ -24949,9 +24949,16 @@
   },
   {
    "ticker": "SBS",
-   "isin": "NZSBBDT297C3",
+   "isin": "NZSBBDT424C3",
    "name": "Southland Building Society",
-   "share_desc": "SBS 18/03/2027 4.32% Southland Building Society Bonds",
+   "share_desc": "SBS 10/04/2030 4.98% Southland Building Society Bonds",
+   "as_of": "2026-12-30"
+  },
+  {
+   "ticker": "SBS",
+   "isin": "NZSBBDT390C6",
+   "name": "Southland Building Society",
+   "share_desc": "SBS 22/08/2034 7.62% Southland Building Society Bonds",
    "as_of": "2026-12-30"
   },
   {
@@ -24963,16 +24970,9 @@
   },
   {
    "ticker": "SBS",
-   "isin": "NZSBBDT424C3",
+   "isin": "NZSBBDT297C3",
    "name": "Southland Building Society",
-   "share_desc": "SBS 10/04/2030 4.98% Southland Building Society Bonds",
-   "as_of": "2026-12-30"
-  },
-  {
-   "ticker": "SBS",
-   "isin": "NZSBBDT390C6",
-   "name": "Southland Building Society",
-   "share_desc": "SBS 22/08/2034 7.62% Southland Building Society Bonds",
+   "share_desc": "SBS 18/03/2027 4.32% Southland Building Society Bonds",
    "as_of": "2026-12-30"
   },
   {
@@ -25439,13 +25439,6 @@
   },
   {
    "ticker": "WIA",
-   "isin": "NZWIAD0080L3",
-   "name": "Wellington International Airport Limited",
-   "share_desc": "WIA 24/09/2031 5.95% Wellington International Airport Limited Bonds",
-   "as_of": "2026-12-30"
-  },
-  {
-   "ticker": "WIA",
    "isin": "NZWIAD0090L2",
    "name": "Wellington International Airport Limited",
    "share_desc": "WIA 24/08/2028 5.78% Wellington International Airport Limited Bonds",
@@ -25453,16 +25446,23 @@
   },
   {
    "ticker": "WIA",
-   "isin": "NZWIAD0100L9",
+   "isin": "NZWIAD0110L8",
    "name": "Wellington International Airport Limited",
-   "share_desc": "WIA 04/09/2030 6.02% Wellington International Airport  Bonds",
+   "share_desc": "WIA 03/04/2031 5.09% Wellington International Airport Limited Bonds",
    "as_of": "2026-12-30"
   },
   {
    "ticker": "WIA",
-   "isin": "NZWIAD0110L8",
+   "isin": "NZWIAD0080L3",
    "name": "Wellington International Airport Limited",
-   "share_desc": "WIA 03/04/2031 5.09% Wellington International Airport Limited Bonds",
+   "share_desc": "WIA 24/09/2031 5.95% Wellington International Airport Limited Bonds",
+   "as_of": "2026-12-30"
+  },
+  {
+   "ticker": "WIA",
+   "isin": "NZWIAD0100L9",
+   "name": "Wellington International Airport Limited",
+   "share_desc": "WIA 04/09/2030 6.02% Wellington International Airport  Bonds",
    "as_of": "2026-12-30"
   },
   {
