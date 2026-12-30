@@ -1,0 +1,19 @@
+:20C::CORP//VN202644
+:20C::SEME//VN20264401
+:23G:NEWM
+:22F::CAEV//EXWA
+:22F::CAMV//VOLU
+:25D::PROC//COMP
+:22F::CAOP//EXER
+:22F::DFLT//NOAC
+:16R:USECU
+:35B:ISIN VN0CSHB26131
+:98A::RDTE//20261230
+:16S:USECU
+:16R:ADDINFO
+:70E::ADTX//VSDC NOTICE: Settlement of warrants upon expiry; REDEMPTION PRICE CALCULATED AND ANNOUNCED BY THE ISSUER (not stated on notice)
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
+
+SOURCE: VSDC announcement 202644 - see source page for original.
