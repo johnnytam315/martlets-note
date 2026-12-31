@@ -1,0 +1,21 @@
+:20C::CORP//VN204297
+:20C::SEME//VN20429701
+:23G:NEWM
+:22F::CAEV//RHTS
+:22F::CAMV//CHOS
+:25D::PROC//COMP
+:22F::CAOP//EXER
+:22F::CAOP//LAPS
+:16R:USECU
+:35B:ISIN VN000000DSH5
+:98A::RDTE//20261231
+:98A::EXPI//20270211
+:16S:USECU
+:92D::NEWO//1,7857,/2,
+:16R:ADDINFO
+:70E::ADTX//RATIO: 2:1,7857 (01 share get enjoy 01 right(s), 02 right(s) get purchase 1,7857 share new); SUBSCRIPTION 20270108 TO 20270211; RIGHTS TRANSFER 20270108 TO 20270129; TRADED ON HOSE; VSDC NOTICE: Right issue + Right code: MIRDSH261 + ISIN code: VNMIRDSH2611 (Effective date of code allocation:
+:16S:ADDINFO
+
+SOURCE: VSDC (Vietnam Depository and Clearing Corporation) announcement - see source page for original.
+
+SOURCE: VSDC announcement 204297 - see source page for original.
