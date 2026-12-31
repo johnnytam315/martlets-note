@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-31T10:10:04",
+ "generated_at": "2026-12-31T17:09:43",
  "market": "HKEX",
- "total_events": 8315,
+ "total_events": 8343,
  "securities": 18583,
  "first_ann": "2026-06-01",
  "last_ann": "2026-12-31",
- "link_rows": 13299,
+ "link_rows": 13344,
  "link_days": null,
  "families": [
   {
    "name": "Notice of Meeting",
-   "events": 3765,
+   "events": 3781,
    "first": "2026-06-01",
    "last": "2026-12-31",
    "code": "MEET"
   },
   {
    "name": "Poll Results of Meeting",
-   "events": 2820,
+   "events": 2831,
    "first": "2026-06-01",
-   "last": "2026-12-30",
+   "last": "2026-12-31",
    "code": "OMET"
   },
   {
@@ -31,9 +31,9 @@
   },
   {
    "name": "Rights Issue",
-   "events": 288,
+   "events": 289,
    "first": "2026-06-02",
-   "last": "2026-12-30",
+   "last": "2026-12-31",
    "code": "RHTS"
   },
   {
