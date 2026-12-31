@@ -1,8 +1,51 @@
 {
- "generated_at": "2026-12-31T08:52:12",
+ "generated_at": "2026-12-31T14:58:44",
  "market": "ASX",
  "note": "Academic experiment. Verify against the exchange original — used at your own risk.",
  "events": [
+  {
+   "ann_id": "03183710",
+   "ticker": "L1M",
+   "isin": null,
+   "security_desc": "Lightning Minerals Ltd",
+   "entity_name": "L1M",
+   "caev_code": "OMET",
+   "display_name": "General meeting",
+   "asx_name": "LIGHTNING MINERALS LTD",
+   "event_kind": "meeting",
+   "estimated": 0,
+   "amount_per_security": null,
+   "currency": null,
+   "franked_pct": null,
+   "tax_rate": null,
+   "drp": 0,
+   "bsp": 0,
+   "election_date": null,
+   "ex_date": null,
+   "record_date": "20270201",
+   "pay_date": null,
+   "announced_date": "20261231",
+   "status": "review",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183710",
+   "security_name": null,
+   "declared_type": null,
+   "declared_period": null,
+   "divi_freq": null,
+   "pending_reason": "meeting place not stated/parsed - check; extraction validation errors",
+   "reviewed_at": null,
+   "summary_note": "L1M General meeting 2027-02-03 9.00am (AWST); place not stated; resolutions: 7; voting record date 2027-02-01",
+   "meeting_date": "20270203",
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Meeting",
+   "mtfile": "03183710_L1M.txt"
+  },
   {
    "ann_id": "03183639",
    "ticker": "PGL",
@@ -45,6 +88,49 @@
    "wht_pct": null,
    "event_group": "Meeting",
    "mtfile": "03183639_PGL.txt"
+  },
+  {
+   "ann_id": "03183682",
+   "ticker": "QRI",
+   "isin": "AU0000027310",
+   "security_desc": "ORDINARY UNITS FULLY PAID",
+   "entity_name": "QUALITAS REAL ESTATE INCOME FUND",
+   "caev_code": "DVOP",
+   "display_name": "Cash Dividend",
+   "asx_name": "QUALITAS REAL ESTATE INCOME FUND",
+   "event_kind": "ordinary",
+   "estimated": 1,
+   "amount_per_security": "0.01169200",
+   "currency": "AUD",
+   "franked_pct": "100.0000",
+   "tax_rate": null,
+   "drp": 1,
+   "bsp": 0,
+   "election_date": "20270107",
+   "ex_date": "20270106",
+   "record_date": "20270107",
+   "pay_date": "20270115",
+   "announced_date": "20261231",
+   "status": "verified",
+   "update_of": null,
+   "supp_amount": null,
+   "supp_currency": null,
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183682",
+   "security_name": "QUALITAS REAL ESTATE INCOME FUND",
+   "declared_type": "Ordinary",
+   "declared_period": "one month",
+   "divi_freq": "REGR",
+   "pending_reason": "estimated amount (form)",
+   "reviewed_at": null,
+   "summary_note": null,
+   "meeting_date": null,
+   "ratio_new": null,
+   "ratio_old": null,
+   "sub_price": null,
+   "sub_ccy": null,
+   "wht_pct": null,
+   "event_group": "Cash payment to holders",
+   "mtfile": "03183682_QRI.txt"
   },
   {
    "ann_id": "03183475",
@@ -331223,7 +331309,7 @@
    "isin": "AU000000BWF4",
    "name": null,
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-31T08:10:36"
+   "as_of": "2026-12-31T14:13:34"
   },
   {
    "ticker": "BWN",
@@ -332084,7 +332170,7 @@
    "isin": "AU0000440166",
    "name": "L1 GLOBAL LONG SHORT FUND LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-31T08:17:27"
+   "as_of": "2026-12-31T14:20:21"
   },
   {
    "ticker": "GMD",
@@ -332196,7 +332282,7 @@
    "isin": "AU000000HAV4",
    "name": null,
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-31T08:18:32"
+   "as_of": "2026-12-31T14:21:29"
   },
   {
    "ticker": "HC1HA",
@@ -332490,7 +332576,7 @@
    "isin": "AU0000457392",
    "name": "KAPSTREAM INVESTMENT TRUST",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-31T08:13:42"
+   "as_of": "2026-12-31T14:16:30"
   },
   {
    "ticker": "KKC",
@@ -332539,7 +332625,7 @@
    "isin": "AU0000423501",
    "name": "L1 GROUP LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-31T08:16:32"
+   "as_of": "2026-12-31T14:19:24"
   },
   {
    "ticker": "LAU",
@@ -332574,7 +332660,7 @@
    "isin": "AU0000398133",
    "name": "LA TROBE PRIVATE CREDIT FUND",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-31T08:17:57"
+   "as_of": "2026-12-31T14:20:52"
   },
   {
    "ticker": "LFG",
@@ -333526,7 +333612,7 @@
    "isin": "AU0000027310",
    "name": "QUALITAS REAL ESTATE INCOME FUND",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-14T14:08:07"
+   "as_of": "2026-12-31T14:09:59"
   },
   {
    "ticker": "RAMH?",
@@ -333610,7 +333696,7 @@
    "isin": "AU0000414286",
    "name": "REVOLUTION PRIVATE CREDIT INCOME TRUST",
    "share_desc": "Ordinary Units Fully Paid",
-   "as_of": "2026-12-31T08:13:17"
+   "as_of": "2026-12-31T14:16:04"
   },
   {
    "ticker": "RF1",
@@ -333631,7 +333717,7 @@
    "isin": "AU0000434920",
    "name": "REGAL PARTNERS GLOBAL INVESTMENTS LIMITED",
    "share_desc": "Ordinary Fully Paid",
-   "as_of": "2026-12-31T08:16:57"
+   "as_of": "2026-12-31T14:19:51"
   },
   {
    "ticker": "RG8",
@@ -334595,6 +334681,310 @@
  ],
  "announcements": [
   {
+   "ann_id": "03183791",
+   "ann_date": "20261231",
+   "ticker": "KAT",
+   "title": "Update - Notification of buy-back - KAT PDF --> 6 pages 14.3KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183791"
+  },
+  {
+   "ann_id": "03183788",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst YMAX SFI MINIs Distribution Estimated Amount PDF --> 1 page 24.7KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183788"
+  },
+  {
+   "ann_id": "03183789",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst VHY SFI MINIs Distribution Estimated Amount PDF --> 1 page 24.4KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183789"
+  },
+  {
+   "ann_id": "03183787",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst VGE SFI MINIs Distribution Estimated Amount PDF --> 1 page 24.4KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183787"
+  },
+  {
+   "ann_id": "03183786",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst VAS SFI MINIs Distribution Estimated Amount PDF --> 1 page 24.6KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183786"
+  },
+  {
+   "ann_id": "03183785",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst QLTY SFI MINIs Distribution Estimated Amount PDF --> 1 page 24.6KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183785"
+  },
+  {
+   "ann_id": "03183784",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst MVW SFI MINIs Distribution PDF --> 1 page 24.3KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183784"
+  },
+  {
+   "ann_id": "03183782",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst HVST SFI MINIs Distribution Estimated Amount PDF --> 1 page 24.7KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183782"
+  },
+  {
+   "ann_id": "03183781",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst ETHI SFI MINIs Distribution Estimated Amount PDF --> 1 page 24.7KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183781"
+  },
+  {
+   "ann_id": "03183780",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst SFY Instalment MINIs Dividend Final Amount PDF --> 1 page 19.7KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183780"
+  },
+  {
+   "ann_id": "03183779",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst IZZ Instalment MINIs Dividend Final Amount PDF --> 1 page 24.0KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183779"
+  },
+  {
+   "ann_id": "03183778",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst IVV Instalment MINIs Dividend Final Amount PDF --> 1 page 24.1KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183778"
+  },
+  {
+   "ann_id": "03183777",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst IJR Instalment MINIs Dividend Final Amount PDF --> 1 page 24.1KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183777"
+  },
+  {
+   "ann_id": "03183776",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst IEU Instalment MINIs Dividend Final Amount PDF --> 1 page 24.1KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183776"
+  },
+  {
+   "ann_id": "03183775",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst IAA Instalment MINIs Dividend Final Amount PDF --> 1 page 24.1KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183775"
+  },
+  {
+   "ann_id": "03183772",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst QRE Instalment MINIs Dividend Estimated Amount PDF --> 1 page 19.2KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183772"
+  },
+  {
+   "ann_id": "03183771",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst QOZ Instalment MINIs Dividend Estimated Amount PDF --> 1 page 19.0KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183771"
+  },
+  {
+   "ann_id": "03183770",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst YMAX Instalment MINIs Dividend Estimated Amount PDF --> 1 page 24.3KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183770"
+  },
+  {
+   "ann_id": "03183769",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst QLTY Instalment MINIs Dividend Estimated Amount PDF --> 1 page 24.2KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183769"
+  },
+  {
+   "ann_id": "03183768",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst MVA Instalment MINIs Dividend Amount PDF --> 1 page 24.0KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183768"
+  },
+  {
+   "ann_id": "03183767",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst MVE Instalment MINIs Dividend Amount PDF --> 1 page 24.1KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183767"
+  },
+  {
+   "ann_id": "03183766",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst HVST Instalment MINIs Dividend Estimated Amount PDF --> 1 page 24.3KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183766"
+  },
+  {
+   "ann_id": "03183764",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst F100 Instalment MINIs Dividend Estimated Amount PDF --> 1 page 24.1KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183764"
+  },
+  {
+   "ann_id": "03183756",
+   "ann_date": "20261231",
+   "ticker": "UWC",
+   "title": "Update - Notification of buy-back - UWC PDF --> 6 pages 14.4KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183756"
+  },
+  {
+   "ann_id": "03183724",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst STW SFI Dividend Final Amount PDF --> 1 page 24.8KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183724"
+  },
+  {
+   "ann_id": "03183723",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst STW SFI MINIs Dividend Final Amount PDF --> 1 page 24.5KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183723"
+  },
+  {
+   "ann_id": "03183722",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst SFY SFI Dividend Final Amount PDF --> 1 page 24.4KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183722"
+  },
+  {
+   "ann_id": "03183721",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst SFY SFI MINIs Dividend Final Amount PDF --> 1 page 24.5KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183721"
+  },
+  {
+   "ann_id": "03183720",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst IVV SFI Dividend Final Amount PDF --> 2 pages 30.7KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183720"
+  },
+  {
+   "ann_id": "03183718",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst IVV SFI MINIs Dividend Final Amount PDF --> 1 page 24.5KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183718"
+  },
+  {
+   "ann_id": "03183717",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst IOO SFI Dividend Final Amount PDF --> 1 page 24.5KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183717"
+  },
+  {
+   "ann_id": "03183716",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst IOO SFI MINIs Dividend Final Amount PDF --> 1 page 24.5KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183716"
+  },
+  {
+   "ann_id": "03183715",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst IJR SFI MINIs Dividend Final Amount PDF --> 1 page 24.4KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183715"
+  },
+  {
+   "ann_id": "03183714",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst IEU SFI Dividend Final Amount PDF --> 1 page 25.5KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183714"
+  },
+  {
+   "ann_id": "03183713",
+   "ann_date": "20261231",
+   "ticker": "CTW",
+   "title": "CitiFirst IAA SFI Dividend Final Amount PDF --> 1 page 24.5KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183713"
+  },
+  {
+   "ann_id": "03183692",
+   "ann_date": "20261231",
+   "ticker": "EMN",
+   "title": "Consolidated financial statements for yr ended Sept 30 2026 PDF --> 35 pages 461.3KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183692"
+  },
+  {
+   "ann_id": "03183684",
+   "ann_date": "20261231",
+   "ticker": "QRI",
+   "title": "Distribution Announcement PDF --> 3 pages 89.2KB",
+   "kind": "free_text",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183684"
+  },
+  {
+   "ann_id": "03183682",
+   "ann_date": "20261231",
+   "ticker": "QRI",
+   "title": "Dividend/Distribution - QRI PDF --> 5 pages 14.5KB",
+   "kind": "3A.1",
+   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183682"
+  },
+  {
    "ann_id": "03183677",
    "ann_date": "20261231",
    "ticker": "GMV",
@@ -334669,7 +335059,7 @@
   {
    "ann_id": "03183650",
    "ann_date": "20261231",
-   "ticker": "FSU",
+   "ticker": "PLU",
    "title": "Dividend Reinvestment Plan Prices PDF --> 2 pages 170.0KB",
    "kind": "free_text",
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183650"
@@ -334677,7 +335067,7 @@
   {
    "ann_id": "03183649",
    "ann_date": "20261231",
-   "ticker": "VGR",
+   "ticker": "VBA",
    "title": "Final Dividend/Distribution for period ending 31 Dec 2026 PDF --> 2 pages 182.3KB",
    "kind": "free_text",
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183649"
@@ -334685,7 +335075,7 @@
   {
    "ann_id": "03183642",
    "ann_date": "20261231",
-   "ticker": "ASU",
+   "ticker": "GHI",
    "title": "Estimated distribution - December 2026 PDF --> 2 pages 175.1KB",
    "kind": "free_text",
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03183642"
@@ -338289,313 +338679,18 @@
    "title": "Dividend/Distribution - CBAPM PDF --> 5 pages 14.8KB",
    "kind": "3A.1",
    "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179884"
-  },
-  {
-   "ann_id": "03179877",
-   "ann_date": "20261217",
-   "ticker": "CBA",
-   "title": "Dividend/Distribution - CBAPL PDF --> 5 pages 14.8KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179877"
-  },
-  {
-   "ann_id": "03179869",
-   "ann_date": "20261217",
-   "ticker": "CBA",
-   "title": "Dividend/Distribution - CBAPK PDF --> 5 pages 14.8KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179869"
-  },
-  {
-   "ann_id": "03179860",
-   "ann_date": "20261217",
-   "ticker": "CBA",
-   "title": "Dividend/Distribution - CBAPI PDF --> 5 pages 14.8KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179860"
-  },
-  {
-   "ann_id": "03179803",
-   "ann_date": "20261217",
-   "ticker": "SDF",
-   "title": "Dividend/Distribution - SDF PDF --> 4 pages 12.8KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179803"
-  },
-  {
-   "ann_id": "03179801",
-   "ann_date": "20261217",
-   "ticker": "SDF",
-   "title": "Special Dividend Record and Payment Date PDF --> 3 pages 493.3KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179801"
-  },
-  {
-   "ann_id": "03179795",
-   "ann_date": "20261217",
-   "ticker": "SGL",
-   "title": "Dividend/Distribution - SGLLV PDF --> 5 pages 15.2KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179795"
-  },
-  {
-   "ann_id": "03179782",
-   "ann_date": "20261217",
-   "ticker": "MXO",
-   "title": "Dividend/Distribution - MXO PDF --> 4 pages 12.5KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179782"
-  },
-  {
-   "ann_id": "03180117",
-   "ann_date": "20261217",
-   "ticker": "CTW",
-   "title": "CitiFirst VEU SFI MINIs Distribution Estimated Amount PDF --> 1 page 24.5KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180117"
-  },
-  {
-   "ann_id": "03180109",
-   "ann_date": "20261217",
-   "ticker": "TLS",
-   "title": "Update - Notification of buy-back - TLS PDF --> 6 pages 14.5KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180109"
-  },
-  {
-   "ann_id": "03180082",
-   "ann_date": "20261217",
-   "ticker": "DXI",
-   "title": "Dividend/Distribution - DXI PDF --> 5 pages 14.8KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180082"
-  },
-  {
-   "ann_id": "03180076",
-   "ann_date": "20261217",
-   "ticker": "DXC",
-   "title": "Dividend/Distribution - DXC PDF --> 5 pages 14.7KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180076"
-  },
-  {
-   "ann_id": "03180074",
-   "ann_date": "20261217",
-   "ticker": "RAM",
-   "title": "Interest Payment - RAMHA PDF --> 4 pages 12.9KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03180074"
-  },
-  {
-   "ann_id": "03179985",
-   "ann_date": "20261217",
-   "ticker": "CTW",
-   "title": "CitiFirst VEU Instalment MINIs Distribution Estimated Amount PDF --> 1 page 20.0KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179985"
-  },
-  {
-   "ann_id": "03179981",
-   "ann_date": "20261217",
-   "ticker": "CTW",
-   "title": "CitiFirst VEU SFIs Distribution Estimated Amount PDF --> 2 pages 27.4KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179981"
-  },
-  {
-   "ann_id": "03179973",
-   "ann_date": "20261217",
-   "ticker": "PNI",
-   "title": "Notification of buy-back - PNI PDF --> 7 pages 460.9KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179973"
-  },
-  {
-   "ann_id": "03179971",
-   "ann_date": "20261217",
-   "ticker": "LF1",
-   "title": "Dividend/Distribution - LF1 PDF --> 6 pages 17.8KB",
-   "kind": "3A.1",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179971"
-  },
-  {
-   "ann_id": "03179960",
-   "ann_date": "20261217",
-   "ticker": "PNI",
-   "title": "Lapse of Options & Buy-back of Employee Loan Shares PDF --> 1 page 248.1KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179960"
-  },
-  {
-   "ann_id": "03179941",
-   "ann_date": "20261217",
-   "ticker": "NA1",
-   "title": "NRMBS 2026-1 (NA1) - Interest Payment Schedule PDF --> 41 pages 2.4MB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179941"
-  },
-  {
-   "ann_id": "03179892",
-   "ann_date": "20261217",
-   "ticker": "VEU",
-   "title": "Final Distribution Announcement PDF --> 2 pages 160.4KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179892"
-  },
-  {
-   "ann_id": "03179827",
-   "ann_date": "20261217",
-   "ticker": "RIV",
-   "title": "Update - Notification of buy-back - RIV PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179827"
-  },
-  {
-   "ann_id": "03179823",
-   "ann_date": "20261217",
-   "ticker": "CAM",
-   "title": "Update - Notification of buy-back - CAMG PDF --> 6 pages 14.9KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179823"
-  },
-  {
-   "ann_id": "03179818",
-   "ann_date": "20261217",
-   "ticker": "WHC",
-   "title": "Update - Notification of buy-back - WHC PDF --> 6 pages 13.9KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179818"
-  },
-  {
-   "ann_id": "03179809",
-   "ann_date": "20261217",
-   "ticker": "PCX",
-   "title": "Update - Notification of buy-back - PCX PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179809"
-  },
-  {
-   "ann_id": "03179807",
-   "ann_date": "20261217",
-   "ticker": "WWG",
-   "title": "Update - Notification of buy-back - WWG PDF --> 6 pages 14.5KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179807"
-  },
-  {
-   "ann_id": "03179805",
-   "ann_date": "20261217",
-   "ticker": "KYP",
-   "title": "Update - Notification of buy-back - KYP PDF --> 6 pages 14.5KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179805"
-  },
-  {
-   "ann_id": "03179802",
-   "ann_date": "20261217",
-   "ticker": "ZIP",
-   "title": "Update - Notification of buy-back - ZIP PDF --> 6 pages 45.8KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179802"
-  },
-  {
-   "ann_id": "03179799",
-   "ann_date": "20261217",
-   "ticker": "AAI",
-   "title": "Alcoa Announces Tender Offer Pricing PDF --> 7 pages 70.0KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179799"
-  },
-  {
-   "ann_id": "03179798",
-   "ann_date": "20261217",
-   "ticker": "MXI",
-   "title": "Update - Notification of buy-back - MXI PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179798"
-  },
-  {
-   "ann_id": "03179796",
-   "ann_date": "20261217",
-   "ticker": "MXO",
-   "title": "Motio Determines Permitted Dividend & Scheme Meeting Address PDF --> 55 pages 1.2MB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179796"
-  },
-  {
-   "ann_id": "03179791",
-   "ann_date": "20261217",
-   "ticker": "CIN",
-   "title": "Update - Notification of buy-back - CIN PDF --> 6 pages 14.4KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179791"
-  },
-  {
-   "ann_id": "03179789",
-   "ann_date": "20261217",
-   "ticker": "WHC",
-   "title": "Update - Notification of buy-back - WHC PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179789"
-  },
-  {
-   "ann_id": "03179780",
-   "ann_date": "20261217",
-   "ticker": "OEQ",
-   "title": "Daily Share Buy-Back Notice - 56,156 Shares PDF --> 2 pages 189.2KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179780"
-  },
-  {
-   "ann_id": "03179772",
-   "ann_date": "20261217",
-   "ticker": "ORA",
-   "title": "Update - Notification of buy-back - ORA PDF --> 6 pages 14.5KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179772"
-  },
-  {
-   "ann_id": "03179766",
-   "ann_date": "20261217",
-   "ticker": "MA1",
-   "title": "Update - Notification of buy-back - MA1 PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179766"
-  },
-  {
-   "ann_id": "03179764",
-   "ann_date": "20261217",
-   "ticker": "KIT",
-   "title": "Update - Notification of buy-back - KIT PDF --> 6 pages 14.4KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179764"
-  },
-  {
-   "ann_id": "03179761",
-   "ann_date": "20261217",
-   "ticker": "OCL",
-   "title": "Update - Notification of buy-back - OCL PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179761"
-  },
-  {
-   "ann_id": "03179760",
-   "ann_date": "20261217",
-   "ticker": "AMH",
-   "title": "Update - Notification of buy-back - AMH PDF --> 6 pages 14.3KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179760"
-  },
-  {
-   "ann_id": "03179757",
-   "ann_date": "20261217",
-   "ticker": "AFI",
-   "title": "Update - Notification of buy-back - AFI PDF --> 6 pages 14.4KB",
-   "kind": "free_text",
-   "source_page": "https://www.asx.com.au/asx/v2/statistics/displayAnnouncement.do?display=pdf&idsId=03179757"
   }
  ],
  "scrape_runs": [
+  {
+   "id": 58,
+   "started_at": "2026-12-31T14:07:04",
+   "finished_at": "2026-12-31T14:12:46",
+   "trigger": "schedule",
+   "rows_total": 308,
+   "rows_ca": 141,
+   "pdfs_ok": 74
+  },
   {
    "id": 57,
    "started_at": "2026-12-31T08:07:05",
@@ -338631,15 +338726,6 @@
    "rows_total": 381,
    "rows_ca": 137,
    "pdfs_ok": 50
-  },
-  {
-   "id": 53,
-   "started_at": "2026-12-29T08:07:06",
-   "finished_at": "2026-12-29T08:09:12",
-   "trigger": "schedule",
-   "rows_total": 260,
-   "rows_ca": 113,
-   "pdfs_ok": 27
   }
  ]
 }
