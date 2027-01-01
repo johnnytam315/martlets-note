@@ -1,0 +1,27 @@
+{1:F01SITEMXXXAXXX0000000000}
+{2:O564H101SYYMMDDHHMMNNNNNNNNNNN0000000000N}
+{4:
+:20C::CORP//US1AC9E8343F1F
+:20C::SEME//US1AC9E8343F1F01
+:23G:NEWM
+:22F::CAEV//RHTS
+:22F::CAMV//CHOS
+:25D::PROC//COMP
+:22F::CAOP//EXER
+:22F::CAOP//LAPS
+:90B::PRPP//ACTU/USD0,96
+:16R:ADDINFO
+:70E::ADTX//Rafael Holdings, Inc. (RFL); FORM 8
+:70E::ADTX//-K FILED 2026-12-30; ACCESSION 0001
+:70E::ADTX//21390026133830; DOC ea0316926-8k_ra
+:70E::ADTX//fael.htm; SUBSCRIPTION PRICE USD 0.
+:70E::ADTX//96 PER SHARE; VERBATIM: duct Rights
+:70E::ADTX// Offering of up to $12.0 Million of
+:70E::ADTX// Units Consisting of Class B Common
+:70E::ADTX// Stock and Warrants Expected subscr
+:70E::ADTX//iption price of $0.96 per unit, bas
+:70E::ADTX//ed on the average of the offi
+:16S:ADDINFO
+-}
+
+SOURCE: SEC EDGAR 8-K 000121390026133830 (filed 2026-12-30) - see source page for original.

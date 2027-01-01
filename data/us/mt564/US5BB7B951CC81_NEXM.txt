@@ -1,0 +1,28 @@
+{1:F01SITEMXXXAXXX0000000000}
+{2:O564H101SYYMMDDHHMMNNNNNNNNNNN0000000000N}
+{4:
+:20C::CORP//US5BB7B951CC81
+:20C::SEME//US5BB7B951CC8101
+:23G:NEWM
+:22F::CAEV//RHTS
+:22F::CAMV//CHOS
+:25D::PROC//COMP
+:22F::CAOP//EXER
+:22F::CAOP//LAPS
+:98A::EXPI//20301223
+:90B::PRPP//ACTU/USD0,9
+:16R:ADDINFO
+:70E::ADTX//NexMetals Mining Corp. (NEXM); FORM
+:70E::ADTX// 8-K FILED 2026-12-28; ACCESSION 00
+:70E::ADTX//0149315226058328; DOC ex10-2.htm; S
+:70E::ADTX//UBSCRIPTION PRICE USD 0.9 PER SHARE
+:70E::ADTX//; VERBATIM: to purchase from the Co
+:70E::ADTX//rporation that number of units (the
+:70E::ADTX// "Units") of the Corporation as set
+:70E::ADTX// out below, at a subscription price
+:70E::ADTX// of $0.90 per Unit, upon and subjec
+:70E::ADTX//t to the followin
+:16S:ADDINFO
+-}
+
+SOURCE: SEC EDGAR 8-K 000149315226058328 (filed 2026-12-28) - see source page for original.

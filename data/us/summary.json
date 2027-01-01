@@ -1,0 +1,54 @@
+{
+ "generated_at": "2027-01-02T02:04:32",
+ "market": "SEC EDGAR",
+ "total_events": 269,
+ "securities": 0,
+ "first_ann": "20261201",
+ "last_ann": "20261231",
+ "link_rows": 1530,
+ "link_days": null,
+ "families": [
+  {
+   "name": "Cash Dividend",
+   "events": 143,
+   "first": "20261201",
+   "last": "20261222",
+   "code": "DVCA"
+  },
+  {
+   "name": "Stock Consolidation",
+   "events": 61,
+   "first": "20261201",
+   "last": "20261231",
+   "code": "SPLR"
+  },
+  {
+   "name": "Special meeting",
+   "events": 26,
+   "first": "20261201",
+   "last": "20261231",
+   "code": "XMET"
+  },
+  {
+   "name": "Annual meeting",
+   "events": 22,
+   "first": "20261204",
+   "last": "20261228",
+   "code": "MEET"
+  },
+  {
+   "name": "Stock Split",
+   "events": 12,
+   "first": "20261203",
+   "last": "20261229",
+   "code": "SPLF"
+  },
+  {
+   "name": "Rights Issue",
+   "events": 5,
+   "first": "20261202",
+   "last": "20261230",
+   "code": "RHTS"
+  }
+ ]
+}

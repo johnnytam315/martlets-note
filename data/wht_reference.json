@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "title": "Dividend withholding tax — market reference (CN/VN/US)",
+    "source": "PwC Worldwide Tax Summaries — Withholding tax (WHT) rates quick charts",
+    "source_url": "https://taxsummaries.pwc.com/quick-charts/withholding-tax-wht-rates",
+    "retrieved": "2027-01-02",
+    "disclaimer": "Statutory rates for non-resident holders of the issuer's market; tax treaties may reduce or exempt. The actual rate depends on the holder's tax residence and custody chain. Reference information only — not tax advice.",
+    "note": "Curated by hand from the PwC page (phrases in our own words; no reproduction of PwC tables). AU/NZ/HK are intentionally absent: those markets display DB-derived wht_pct/franking fields from announcements instead."
+  },
+  "cn": {
+    "cell": "10 %",
+    "headline": "Mainland China withholds 10% on dividends to non-resident holders (statutory rate); differentiated rules by holder type and holding period can reduce or exempt — e.g. individual investors via the Northbound Stock Connect schemes",
+    "pwc_reviewed": "2026-12-23"
+  },
+  "vn": {
+    "cell": "0 %",
+    "headline": "Vietnam does not withhold tax on dividends remitted to foreign holders (the foreign-contractor-tax regime does not cover dividend outflows)",
+    "pwc_reviewed": "2026-09-23"
+  },
+  "us": {
+    "cell": "30 %",
+    "headline": "US-source dividends bear 30% withholding for non-resident holders unless a treaty reduces it (e.g. 10% for PRC treaty residents); no US withholding applies to US persons",
+    "roc_note": "The part of a distribution treated as return of capital (beyond earnings & profits) is not US-withheld — it reduces cost basis instead; REIT and real-property issuers have separate FIRPTA rules",
+    "pwc_reviewed": "2026-12-17"
+  }
+}

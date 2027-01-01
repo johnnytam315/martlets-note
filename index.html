@@ -87,6 +87,7 @@ document.addEventListener('DOMContentLoaded',themeInit);
         <div onclick="setMarket('hk')"><b>Hong Kong</b></div>
         <div onclick="setMarket('vn')"><b>Vietnam</b></div>
         <div onclick="setMarket('cn')"><b>China</b></div>
+        <div onclick="setMarket('us')"><b>United States</b></div>
         <div class="planned"><b>Singapore — SGX</b> <span class="mktag">planned</span></div>
         <div class="planned"><b>Japan — Tokyo Stock Exchange</b> <span class="mktag">planned</span></div>
         <div class="planned"><b>South Korea — KRX</b> <span class="mktag">planned</span></div>
@@ -155,6 +156,7 @@ document.addEventListener('DOMContentLoaded',themeInit);
     }
   </style>
   <div id="tapHint">Tap an event for full details</div>
+  <div id="exConvHint" style="color:var(--dim,#777);font-size:11px;margin:4px 2px 2px">Ex-date conventions &#8212; US: ex-date = record date (SEC T+1 rule since May 2024), or as declared in the filing &#183; AU: ex-date = 1 business day before the record date (ASX) &#183; Stock splits: the Ex column shows the filing&#8217;s effective date</div>
   <table id="evTable">
     <thead><tr>
       <th onclick="sortCol('announced_date')">Announced <i class="sarrow"></i></th>
@@ -208,12 +210,14 @@ document.addEventListener('DOMContentLoaded',themeInit);
 </div>
 
 <script>
-let DATA=null, VIEW=[], page=0;
+let DATA=null, VIEW=[], page=0, WHT_REF=null;
+const whtRef=()=>(MARKET==="cn"||MARKET==="vn"||MARKET==="us")?((WHT_REF&&WHT_REF[MARKET])||null):null;
+const isDiv=e=>["div_cash","div_shares"].includes(e.event_kind)||e.caev_code==="DVCA";
 const d8=s=>s?`${s.slice(6,8)}/${s.slice(4,6)}/${s.slice(0,4)}`:"—";
 // verbatim rule (Johnny 2026-12-02): show amount & franking exactly as the announcement states — no rounding, no tidy-up
 const money=e=>e.amount_per_security?`${e.currency||"AUD"} ${e.amount_per_security}`:"—";
 const frank=e=>e.franked_pct!=null?`${e.franked_pct} %`:"—";
-const wht=e=>e.wht_pct!=null?`${e.wht_pct} %`:"—";
+const wht=e=>{if(e.wht_pct!=null)return `${e.wht_pct} %`;const w=whtRef();if(w&&isDiv(e))return w.cell;return "—";};
 const noteOf=e=>{const p=[];
   if(e.summary_note)p.push(e.summary_note);
   if(e.pending_reason)p.push("\u26a0 "+e.pending_reason);
@@ -228,6 +232,7 @@ const noteOf=e=>{const p=[];
     if(e.wht_pct!=null)p.push(e.wht_pct===0?"Form states: no withholding applied":"Issuer-side withholding, single rate "+e.wht_pct+"% for all holder classes (form-stated)");
     p.push("Hong Kong imposes no domestic dividend withholding tax; any withholding shown is the issuer's home jurisdiction and is holder-specific");
   }
+  if(whtRef()&&isDiv(e)){const w=whtRef();p.push("Dividend WHT (non-resident holder): "+w.headline+(w.roc_note?" "+w.roc_note:"")+" — Source: PwC Worldwide Tax Summaries (reviewed "+w.pwc_reviewed+"); not tax advice");}
   return p.length?p.join(" \u00b7 "):"\u2014";};
 // owner 2026-12-04: table cell = ONE short line of the key facts; the full
 // note text lives in the row's detail drawer (noteOf above).
@@ -267,12 +272,12 @@ const ASX_CO="https://www.asx.com.au/markets/company/";
 const NZX_CO="https://www.nzx.com/companies/";   // owner: ISIN + company name live on the NZX individual security page
 const HK_CO="https://www.hkex.com.hk/Market-Data/Securities-Prices/Equities/Equities-Quote?sc_lang=en&sym=";
 let MARKET=(()=>{let m=(new URLSearchParams(location.search).get("m")||"").toLowerCase();
-  if(m!=="au"&&m!=="nz"&&m!=="hk"&&m!=="vn"&&m!=="cn"){try{m=(localStorage.getItem("mn-mkt")||"").toLowerCase()}catch(e){}}
-  return(m==="nz"||m==="hk"||m==="vn"||m==="cn")?m:"au";})();
+  if(m!=="au"&&m!=="nz"&&m!=="hk"&&m!=="vn"&&m!=="cn"&&m!=="us"){try{m=(localStorage.getItem("mn-mkt")||"").toLowerCase()}catch(e){}}
+  return(m==="nz"||m==="hk"||m==="vn"||m==="cn"||m==="us")?m:"au";})();
 try{localStorage.setItem("mn-mkt",MARKET)}catch(e){}
-const DP=()=>MARKET==="nz"?"data/nz/":MARKET==="hk"?"data/hk/":MARKET==="vn"?"data/vn/":MARKET==="cn"?"data/cn/":"data/";
-const SEC_URL=()=>MARKET==="nz"?NZX_CO:MARKET==="hk"?HK_CO:MARKET==="vn"?"":ASX_CO;
-const TK=(e)=>(MARKET==="vn"||MARKET==="cn")?`<td class="tk">${e.ticker}</td>`:`<td class="tk"><a href="${SEC_URL()}${encodeURIComponent(e.ticker)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${e.ticker}</a></td>`;
+const DP=()=>MARKET==="nz"?"data/nz/":MARKET==="hk"?"data/hk/":MARKET==="vn"?"data/vn/":MARKET==="cn"?"data/cn/":MARKET==="us"?"data/us/":"data/";
+const SEC_URL=()=>MARKET==="nz"?NZX_CO:MARKET==="hk"?HK_CO:MARKET==="vn"?"":MARKET==="us"?"":ASX_CO;
+const TK=(e)=>(MARKET==="vn"||MARKET==="cn"||MARKET==="us")?`<td class="tk">${e.ticker}</td>`:`<td class="tk"><a href="${SEC_URL()}${encodeURIComponent(e.ticker)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${e.ticker}</a></td>`;
 function setMarket(m){try{localStorage.setItem("mn-mkt",m)}catch(e){}location.href="index.html"+(m==="au"?"":"?m="+m);}
 document.querySelectorAll(".switch a").forEach(a=>{if(a.getAttribute("href")==="announcements.html")a.href="announcements.html?m="+MARKET;});
 {const l=document.getElementById("logoHome");if(l)l.href="index.html"+(MARKET==="au"?"":"?m="+MARKET);}
@@ -318,7 +323,7 @@ const KEYS={announced_date:e=>e.announced_date||"",ticker:e=>e.ticker||"",name:e
   ratio_new:e=>e.ratio_new!=null?parseFloat(String(e.ratio_new).replace(/,/g,"")):-1,
   ratio_old:e=>e.ratio_old!=null?parseFloat(String(e.ratio_old).replace(/,/g,"")):-1,
   sub_price:e=>e.sub_price?parseFloat(String(e.sub_price).replace(/,/g,".")):-1,
-  wht:e=>e.wht_pct!=null?parseFloat(e.wht_pct):-1,ex_date:e=>e.ex_date||"",record_date:e=>e.record_date||"",
+  wht:e=>{if(e.wht_pct!=null)return parseFloat(e.wht_pct);const w=whtRef();if(w&&isDiv(e)){const v=parseFloat(w.cell);return isNaN(v)?-1:v}return -1},ex_date:e=>e.ex_date||"",record_date:e=>e.record_date||"",
   pay_date:e=>e.pay_date||"",reinv:e=>(e.drp?2:0)+(e.bsp?1:0),
   freq:e=>FREQ[e.divi_freq]||"Not stated",
   stat:e=>e.pending_reason?0:e.reviewed_at?2:1};
@@ -380,12 +385,13 @@ function applyView(){
 async function boot(){
   try{
     DATA=await (await fetch(DP()+"events.json?ts="+Date.now())).json();
+    try{WHT_REF=await (await fetch("data/wht_reference.json?ts="+Date.now())).json();}catch(e){WHT_REF=null;}
   }catch(err){
     document.getElementById("strip").innerHTML=`This market's data is not published yet — please check back shortly.`;
     return;
   }
   const run=DATA.scrape_runs&&DATA.scrape_runs[0];
-  document.getElementById("mkBtn").textContent=(MARKET==="nz"?"New Zealand":MARKET==="hk"?"Hong Kong":MARKET==="vn"?"Vietnam":MARKET==="cn"?"China":"Australia")+" ▾";
+  document.getElementById("mkBtn").textContent=(MARKET==="nz"?"New Zealand":MARKET==="hk"?"Hong Kong":MARKET==="vn"?"Vietnam":MARKET==="us"?"United States":MARKET==="cn"?"China":"Australia")+" ▾";
   document.getElementById("strip").innerHTML=
     `Last Updated: <b>${(DATA.generated_at||"").replace("T"," ").slice(0,16)||"—"}</b>`;
   if(new URLSearchParams(location.search).get("view")==="meet") SCOPE="meet";
@@ -474,7 +480,7 @@ async function detail(tr,e){
   const row=document.createElement("tr"); row.className="detail";
   const cell=document.createElement("td"); cell.colSpan=document.querySelectorAll("#evTable thead tr:first-child th").length;
   const file=`${DP()}mt564/${e.mtfile||((MARKET==="nz"?"NZ":MARKET==="hk"?"HK":MARKET==="vn"?"VN":MARKET==="cn"?"CN":"")+e.ann_id+"_"+e.ticker+".txt")}`;
-  const ex=MARKET==="nz"?"NZX":MARKET==="hk"?"HKEXnews":MARKET==="vn"?"VSDC":MARKET==="cn"?"cninfo":"ASX";
+  const ex=MARKET==="nz"?"NZX":MARKET==="hk"?"HKEXnews":MARKET==="vn"?"VSDC":MARKET==="cn"?"cninfo":MARKET==="us"?"SEC EDGAR":"ASX";
   cell.innerHTML=`Source: ${ex} announcement ${e.ann_id} — <a href="${e.source_page}" target="_blank" rel="noopener">view at ${ex} ↗</a> &nbsp; <button class="btn" onclick="copyMsg(this)">⧉ Copy message</button>`+
     (SCOPE==="meet"
       ? (e.meeting_date?`<br>Meeting date: <b>${d8(e.meeting_date)}</b>`:"")+(e.summary_note?` — ${e.summary_note}`:"")
@@ -482,7 +488,7 @@ async function detail(tr,e){
         ? ""
         : `<br>Dividend character: <b>${e.divi_freq?FREQ[e.divi_freq]:"not stated in the announcement"}</b>`+
         (e.declared_period?` — declared on the form as relating to <i>${e.declared_period==="none_specific"?"no specific period within the financial year":e.declared_period}</i>`:""))+
-        (e.summary_note||e.pending_reason||e.franked_pct!=null||e.wht_pct!=null?`<br>Full note: ${noteOf(e)}`:""))+
+        (e.summary_note||e.pending_reason||e.franked_pct!=null||e.wht_pct!=null||(whtRef()&&isDiv(e))?`<br>Full note: ${noteOf(e)}`:""))+
     (e.pending_reason?`<br><b style="color:var(--warn)">Pending human check:</b> ${e.pending_reason}`:"")+
     (e.reviewed_at?`<br>Reviewed by operator: ${e.reviewed_at}`:"");
   cell.innerHTML=cell.innerHTML.replace(/\u00a0/g," "); // nbsp from extraction can glue wrap points
