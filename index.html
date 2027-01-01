@@ -319,7 +319,7 @@ function setScope(s){
 }
 document.addEventListener("click",e=>{const m=document.getElementById("mkMenu");if(m&&window.innerWidth && !e.target.closest(".mkdrop"))m.classList.remove("open");});
 const KEYS={announced_date:e=>e.announced_date||"",ticker:e=>e.ticker||"",name:e=>e.security_name||e.entity_name||"",
-  display_name:e=>e.display_name||"",group:e=>e.event_group||"",meeting_date:e=>e.meeting_date||"",amount:e=>e.amount_per_security?parseFloat(e.amount_per_security):-1,
+  display_name:e=>e.display_name||"",group:e=>e.event_group||"",meeting_date:e=>e.meeting_date||"",amount:e=>e.amount_per_security?smartNum(e.amount_per_security):-1,
   ratio_new:e=>e.ratio_new!=null?parseFloat(String(e.ratio_new).replace(/,/g,"")):-1,
   ratio_old:e=>e.ratio_old!=null?parseFloat(String(e.ratio_old).replace(/,/g,"")):-1,
   sub_price:e=>e.sub_price?parseFloat(String(e.sub_price).replace(/,/g,".")):-1,
@@ -328,8 +328,14 @@ const KEYS={announced_date:e=>e.announced_date||"",ticker:e=>e.ticker||"",name:e
   freq:e=>FREQ[e.divi_freq]||"Not stated",
   stat:e=>e.pending_reason?0:e.reviewed_at?2:1};
 function fv(k){const el=document.querySelector(`[data-f="${k}"]`);return el?el.value.trim().toLowerCase():""}
+function smartNum(raw){ // locale-aware numeric parse (sort/filter only; display text never altered)
+  if(raw==null)return NaN; const s=String(raw).trim();
+  if(MARKET==="vn"&&/^\d{1,3}(\.\d{3})+(,\d+)?$/.test(s))return parseFloat(s.replace(/\./g,"").replace(",","."));
+  if(/^\d{1,3}(,\d{3})+(\.\d+)?$/.test(s))return parseFloat(s.replace(/,/g,""));
+  return parseFloat(s);
+}
 function numMatch(raw,val){ // supports contains plus >x / <x numeric operators
-  if(!val)return true; const n=raw==null?NaN:parseFloat(raw);
+  if(!val)return true; const n=raw==null?NaN:smartNum(raw);
   if(val.startsWith(">")&&!isNaN(n))return n>parseFloat(val.slice(1));
   if(val.startsWith("<")&&!isNaN(n))return n<parseFloat(val.slice(1));
   if(val.startsWith("="))return String(raw==null?"":raw).toLowerCase().includes(val.slice(1));

@@ -1,23 +1,23 @@
 {
- "generated_at": "2027-01-02T02:04:32",
+ "generated_at": "2027-01-02T03:36:02",
  "market": "SEC EDGAR",
- "total_events": 269,
+ "total_events": 276,
  "securities": 0,
  "first_ann": "20261201",
  "last_ann": "20261231",
- "link_rows": 1530,
+ "link_rows": 1553,
  "link_days": null,
  "families": [
   {
    "name": "Cash Dividend",
-   "events": 143,
+   "events": 145,
    "first": "20261201",
-   "last": "20261222",
+   "last": "20261231",
    "code": "DVCA"
   },
   {
    "name": "Stock Consolidation",
-   "events": 61,
+   "events": 63,
    "first": "20261201",
    "last": "20261231",
    "code": "SPLR"
@@ -31,16 +31,16 @@
   },
   {
    "name": "Annual meeting",
-   "events": 22,
+   "events": 24,
    "first": "20261204",
-   "last": "20261228",
+   "last": "20261231",
    "code": "MEET"
   },
   {
    "name": "Stock Split",
-   "events": 12,
+   "events": 13,
    "first": "20261203",
-   "last": "20261229",
+   "last": "20261231",
    "code": "SPLF"
   },
   {
