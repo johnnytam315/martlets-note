@@ -14,12 +14,12 @@
 :70E::ADTX//Sports Entertainment Gaming Global 
 :70E::ADTX//Corp (SEGG); FORM 8-K FILED 2026-12
 :70E::ADTX//-31; ACCESSION 000149315226059134; 
-:70E::ADTX//DOC form8-k.htm; REVERSE SPLIT; RAT
-:70E::ADTX//IO 1 FOR 6; VERBATIM: Eastern Time 
-:70E::ADTX//on December 28, 2026 (the "Effectiv
-:70E::ADTX//e Time"), a 1 for 6 reverse stock s
-:70E::ADTX//plit (the "Reverse Stock Split") of
-:70E::ADTX// its comm
+:70E::ADTX//DOC ex3-1.htm; REVERSE SPLIT; RATIO
+:70E::ADTX// 1 FOR 6; VERBATIM: Eastern Time on
+:70E::ADTX// December 28, 2026 (the "Effective 
+:70E::ADTX//Time"), a 1 for 6 reverse stock spl
+:70E::ADTX//it (the "Reverse Stock Split") of i
+:70E::ADTX//ts comm
 :16S:ADDINFO
 -}
 
