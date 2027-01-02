@@ -1,11 +1,11 @@
 {
- "generated_at": "2027-01-02T06:19:52",
+ "generated_at": "2027-01-02T09:17:32",
  "market": "SEC EDGAR",
  "total_events": 276,
  "securities": 0,
  "first_ann": "20261201",
  "last_ann": "20261231",
- "link_rows": 1550,
+ "link_rows": 1551,
  "link_days": null,
  "families": [
   {

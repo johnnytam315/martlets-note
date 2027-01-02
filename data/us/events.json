@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T06:19:52",
+ "generated_at": "2027-01-02T09:17:32",
  "market": "SEC EDGAR",
  "note": "Academic experiment. Verify against the filing original - used at your own risk. US showcase built from public SEC EDGAR filings (December 2026 announcement sweep, forms 8-K/10-K/424B2 and exhibit-qualified variants). Dividends/splits/rights are covered; tender offers and M&A are NOT part of this experiment. Amounts are USD shown exactly as announced. Ex-dates for dividends where the filing gives only a record date follow the T+1 convention and are flagged as derived. Shareholders' meetings (8-K Item 5.07) are covered on the MEETINGS view; each row cites the verbatim held-meeting sentence from the filing.",
  "events": [
@@ -199,7 +199,7 @@
    "update_of": null,
    "supp_amount": null,
    "supp_currency": null,
-   "source_page": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226059134/ex3-1.htm",
+   "source_page": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226059134/form8-k.htm",
    "declared_type": null,
    "declared_period": null,
    "divi_freq": null,
@@ -11615,22 +11615,6 @@
    "source_page": "https://www.sec.gov/Archives/edgar/data/1574235/000149315226059136/ex99-4.htm"
   },
   {
-   "ann_id": "000119312526516416",
-   "ann_date": "20261231",
-   "ticker": "SMA",
-   "title": "SmartStop Self Storage REIT, Inc. (SMA) 8-K 000119312526516416",
-   "kind": "SEC filing",
-   "source_page": "https://www.sec.gov/Archives/edgar/data/1585389/000119312526516416/ck0001585389-20261231.htm"
-  },
-  {
-   "ann_id": "000110465926142009",
-   "ann_date": "20261231",
-   "ticker": "SOR",
-   "title": "SOURCE CAPITAL /DE/ (SOR) 8-K 000110465926142009",
-   "kind": "SEC filing",
-   "source_page": "https://www.sec.gov/Archives/edgar/data/91847/000110465926142009/tm2632973d1_ex99-1.htm"
-  },
-  {
    "ann_id": "000121390026134628",
    "ann_date": "20261231",
    "ticker": "MITI",
@@ -11671,6 +11655,14 @@
    "source_page": "https://www.sec.gov/Archives/edgar/data/2034037/000121390026134224/ea031692401ex2-1.htm"
   },
   {
+   "ann_id": "000149315226059130",
+   "ann_date": "20261231",
+   "ticker": "VIPZ",
+   "title": "VIP Play, Inc. (VIPZ) 8-K 000149315226059130",
+   "kind": "SEC filing",
+   "source_page": "https://www.sec.gov/Archives/edgar/data/1832161/000149315226059130/ex10-1.htm"
+  },
+  {
    "ann_id": "000121390026134627",
    "ann_date": "20261231",
    "ticker": "RILY",
@@ -11687,20 +11679,20 @@
    "source_page": "https://www.sec.gov/Archives/edgar/data/1828161/000119312526516363/ftci-ex10_1.htm"
   },
   {
-   "ann_id": "000149315226059130",
+   "ann_id": "000119312526516416",
    "ann_date": "20261231",
-   "ticker": "VIPZ",
-   "title": "VIP Play, Inc. (VIPZ) 8-K 000149315226059130",
+   "ticker": "SMA",
+   "title": "SmartStop Self Storage REIT, Inc. (SMA) 8-K 000119312526516416",
    "kind": "SEC filing",
-   "source_page": "https://www.sec.gov/Archives/edgar/data/1832161/000149315226059130/ex4-1.htm"
+   "source_page": "https://www.sec.gov/Archives/edgar/data/1585389/000119312526516416/ck0001585389-20261231.htm"
   },
   {
-   "ann_id": "000119312526516367",
+   "ann_id": "000110465926142009",
    "ann_date": "20261231",
-   "ticker": "LESLQ",
-   "title": "Leslie's, Inc. (LESLQ) 8-K 000119312526516367",
+   "ticker": "SOR",
+   "title": "SOURCE CAPITAL /DE/ (SOR) 8-K 000110465926142009",
    "kind": "SEC filing",
-   "source_page": "https://www.sec.gov/Archives/edgar/data/1821806/000119312526516367/d298623dex32.htm"
+   "source_page": "https://www.sec.gov/Archives/edgar/data/91847/000110465926142009/tm2632973d1_ex99-1.htm"
   },
   {
    "ann_id": "000121390026134630",
@@ -11719,12 +11711,52 @@
    "source_page": "https://www.sec.gov/Archives/edgar/data/2052547/000110465926141968/tm2632920d1_ex10-1.htm"
   },
   {
+   "ann_id": "000149315226059133",
+   "ann_date": "20261231",
+   "ticker": "MGRX",
+   "title": "MANGOCEUTICALS, INC. (MGRX) 8-K 000149315226059133",
+   "kind": "SEC filing",
+   "source_page": "https://www.sec.gov/Archives/edgar/data/1938046/000149315226059133/ex10-1.htm"
+  },
+  {
    "ann_id": "000149315226058982",
    "ann_date": "20261231",
    "ticker": "ADBT",
    "title": "Advasa Holdings, Inc. (ADBT) 8-K 000149315226058982",
    "kind": "SEC filing",
    "source_page": "https://www.sec.gov/Archives/edgar/data/2084227/000149315226058982/form8-k.htm"
+  },
+  {
+   "ann_id": "000149315226059134",
+   "ann_date": "20261231",
+   "ticker": "SEGG",
+   "title": "Sports Entertainment Gaming Global Corp (SEGG) 8-K 000149315226059134",
+   "kind": "SEC filing",
+   "source_page": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226059134/form8-k.htm"
+  },
+  {
+   "ann_id": "000149315226059059",
+   "ann_date": "20261231",
+   "ticker": "ENSC",
+   "title": "Ensysce Biosciences, Inc. (ENSC) 8-K 000149315226059059",
+   "kind": "SEC filing",
+   "source_page": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226059059/ex99-2.htm"
+  },
+  {
+   "ann_id": "000143774926040989",
+   "ann_date": "20261231",
+   "ticker": "GNPX",
+   "title": "Genprex, Inc. (GNPX) 8-K 000143774926040989",
+   "kind": "SEC filing",
+   "source_page": "https://www.sec.gov/Archives/edgar/data/1595248/000143774926040989/gnpx20261231_8k.htm"
+  },
+  {
+   "ann_id": "000149315226059113",
+   "ann_date": "20261231",
+   "ticker": "MBOT",
+   "title": "Microbot Medical Inc. (MBOT) 8-K 000149315226059113",
+   "kind": "SEC filing",
+   "source_page": "https://www.sec.gov/Archives/edgar/data/883975/000149315226059113/form8-k.htm"
   },
   {
    "ann_id": "000119312526515492",
@@ -11837,38 +11869,6 @@
    "title": "Nakamoto Inc. (NAKA, NAKAW) 8-K 000149315226059060",
    "kind": "SEC filing",
    "source_page": "https://www.sec.gov/Archives/edgar/data/1946573/000149315226059060/ex10-1.htm"
-  },
-  {
-   "ann_id": "000149315226059133",
-   "ann_date": "20261231",
-   "ticker": "MGRX",
-   "title": "MANGOCEUTICALS, INC. (MGRX) 8-K 000149315226059133",
-   "kind": "SEC filing",
-   "source_page": "https://www.sec.gov/Archives/edgar/data/1938046/000149315226059133/ex10-1.htm"
-  },
-  {
-   "ann_id": "000149315226059134",
-   "ann_date": "20261231",
-   "ticker": "SEGG",
-   "title": "Sports Entertainment Gaming Global Corp (SEGG) 8-K 000149315226059134",
-   "kind": "SEC filing",
-   "source_page": "https://www.sec.gov/Archives/edgar/data/1673481/000149315226059134/ex3-1.htm"
-  },
-  {
-   "ann_id": "000149315226059059",
-   "ann_date": "20261231",
-   "ticker": "ENSC",
-   "title": "Ensysce Biosciences, Inc. (ENSC) 8-K 000149315226059059",
-   "kind": "SEC filing",
-   "source_page": "https://www.sec.gov/Archives/edgar/data/1716947/000149315226059059/form8-k.htm"
-  },
-  {
-   "ann_id": "000149315226059113",
-   "ann_date": "20261231",
-   "ticker": "MBOT",
-   "title": "Microbot Medical Inc. (MBOT) 8-K 000149315226059113",
-   "kind": "SEC filing",
-   "source_page": "https://www.sec.gov/Archives/edgar/data/883975/000149315226059113/form8-k.htm"
   },
   {
    "ann_id": "000117891326005965",
@@ -12053,14 +12053,6 @@
    "title": "GOLDMAN SACHS GROUP INC (GS, GSCE, GS-PA, GS-PC, GS-PD) 424B2 000119312526515940",
    "kind": "SEC filing",
    "source_page": "https://www.sec.gov/Archives/edgar/data/886982/000119312526515940/gs-20261231.htm"
-  },
-  {
-   "ann_id": "000119312526515619",
-   "ann_date": "20261231",
-   "ticker": "GS",
-   "title": "GOLDMAN SACHS GROUP INC (GS, GSCE, GS-PA, GS-PC, GS-PD) 424B2 000119312526515619",
-   "kind": "SEC filing",
-   "source_page": "https://www.sec.gov/Archives/edgar/data/886982/000119312526515619/38151vhy7_prelim.htm"
   },
   {
    "ann_id": "000119312526516369",
@@ -14260,7 +14252,7 @@
    "ticker": "IGC",
    "title": "IGC Pharma, Inc. (IGC) 8-K 000118518526006222",
    "kind": "SEC filing",
-   "source_page": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526006222/igcex10-2.htm"
+   "source_page": "https://www.sec.gov/Archives/edgar/data/1326205/000118518526006222/igcex10-4.htm"
   },
   {
    "ann_id": "000118518526006205",
@@ -14631,6 +14623,14 @@
    "source_page": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026131621/ea031564101ex3-1.htm"
   },
   {
+   "ann_id": "000143774926040602",
+   "ann_date": "20261222",
+   "ticker": "BRQL",
+   "title": "DYNAMIC AEROSPACE SYSTEMS Corp (BRQL) 8-K 000143774926040602",
+   "kind": "SEC filing",
+   "source_page": "https://www.sec.gov/Archives/edgar/data/1854526/000143774926040602/ex_1061191.htm"
+  },
+  {
    "ann_id": "000121390026131940",
    "ann_date": "20261222",
    "ticker": "BCCQ",
@@ -14781,14 +14781,6 @@
    "title": "Krispy Kreme, Inc. (DNUT) 8-K 000185715426000060",
    "kind": "SEC filing",
    "source_page": "https://www.sec.gov/Archives/edgar/data/1857154/000185715426000060/exhibit101stockpurchaseagr.htm"
-  },
-  {
-   "ann_id": "000143774926040602",
-   "ann_date": "20261222",
-   "ticker": "BRQL",
-   "title": "DYNAMIC AEROSPACE SYSTEMS Corp (BRQL) 8-K 000143774926040602",
-   "kind": "SEC filing",
-   "source_page": "https://www.sec.gov/Archives/edgar/data/1854526/000143774926040602/ex_1061191.htm"
   },
   {
    "ann_id": "000119312526506834",
@@ -15183,6 +15175,14 @@
    "source_page": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926139636/tm2632364d1_ex3-1.htm"
   },
   {
+   "ann_id": "000117184326008195",
+   "ann_date": "20261221",
+   "ticker": "SFBS",
+   "title": "ServisFirst Bancshares, Inc. (SFBS) 8-K 000117184326008195",
+   "kind": "SEC filing",
+   "source_page": "https://www.sec.gov/Archives/edgar/data/1430723/000117184326008195/f8k_122126.htm"
+  },
+  {
    "ann_id": "000110465926139729",
    "ann_date": "20261221",
    "ticker": "KACQ",
@@ -15325,14 +15325,6 @@
    "title": "3D SYSTEMS CORP (DDD) 8-K 000162828026080655",
    "kind": "SEC filing",
    "source_page": "https://www.sec.gov/Archives/edgar/data/910638/000162828026080655/amendedandrestatedbylaws_n.htm"
-  },
-  {
-   "ann_id": "000117184326008195",
-   "ann_date": "20261221",
-   "ticker": "SFBS",
-   "title": "ServisFirst Bancshares, Inc. (SFBS) 8-K 000117184326008195",
-   "kind": "SEC filing",
-   "source_page": "https://www.sec.gov/Archives/edgar/data/1430723/000117184326008195/f8k_122126.htm"
   },
   {
    "ann_id": "000149315226057586",
@@ -16935,6 +16927,14 @@
    "source_page": "https://www.sec.gov/Archives/edgar/data/2000775/000182912626013504/vesicortherapeutics_ex10-36.htm"
   },
   {
+   "ann_id": "000162828026079746",
+   "ann_date": "20261216",
+   "ticker": "JUSH",
+   "title": "Jushi Holdings Inc. (JUSH) 8-K 000162828026079746",
+   "kind": "SEC filing",
+   "source_page": "https://www.sec.gov/Archives/edgar/data/1909747/000162828026079746/exhibit41-formofwarrant.htm"
+  },
+  {
    "ann_id": "000193765326000074",
    "ann_date": "20261216",
    "ticker": "ZYME",
@@ -17117,14 +17117,6 @@
    "title": "Vaxart, Inc. (VXRT) 8-K 000143774926039961",
    "kind": "SEC filing",
    "source_page": "https://www.sec.gov/Archives/edgar/data/72444/000143774926039961/ex_1058380.htm"
-  },
-  {
-   "ann_id": "000162828026079746",
-   "ann_date": "20261216",
-   "ticker": "JUSH",
-   "title": "Jushi Holdings Inc. (JUSH) 8-K 000162828026079746",
-   "kind": "SEC filing",
-   "source_page": "https://www.sec.gov/Archives/edgar/data/1909747/000162828026079746/exhibit41-formofwarrant.htm"
   },
   {
    "ann_id": "000143774926040032",
@@ -17407,20 +17399,20 @@
    "source_page": "https://www.sec.gov/Archives/edgar/data/96223/000114036126048351/ef20087823_424b2.htm"
   },
   {
-   "ann_id": "000114036126048256",
-   "ann_date": "20261216",
-   "ticker": "JEF",
-   "title": "Jefferies Financial Group Inc. (JEF) 424B2 000114036126048256",
-   "kind": "SEC filing",
-   "source_page": "https://www.sec.gov/Archives/edgar/data/96223/000114036126048256/ef20087764_424b2.htm"
-  },
-  {
    "ann_id": "000114036126048332",
    "ann_date": "20261216",
    "ticker": "JEF",
    "title": "Jefferies Financial Group Inc. (JEF) 424B2 000114036126048332",
    "kind": "SEC filing",
    "source_page": "https://www.sec.gov/Archives/edgar/data/96223/000114036126048332/ef20087821_424b2.htm"
+  },
+  {
+   "ann_id": "000114036126048256",
+   "ann_date": "20261216",
+   "ticker": "JEF",
+   "title": "Jefferies Financial Group Inc. (JEF) 424B2 000114036126048256",
+   "kind": "SEC filing",
+   "source_page": "https://www.sec.gov/Archives/edgar/data/96223/000114036126048256/ef20087764_424b2.htm"
   },
   {
    "ann_id": "000114036126048345",
@@ -18869,6 +18861,14 @@
    "title": "GOLDMAN SACHS GROUP INC (GS, GSCE, GS-PA, GS-PC, GS-PD) 424B2 000119312526496189",
    "kind": "SEC filing",
    "source_page": "https://www.sec.gov/Archives/edgar/data/886982/000119312526496189/38151vhj0_prelim.htm"
+  },
+  {
+   "ann_id": "000119312526495523",
+   "ann_date": "20261214",
+   "ticker": "GS",
+   "title": "GOLDMAN SACHS GROUP INC (GS, GSCE, GS-PA, GS-PC, GS-PD) 424B2 000119312526495523",
+   "kind": "SEC filing",
+   "source_page": "https://www.sec.gov/Archives/edgar/data/886982/000119312526495523/gs-20261214.htm"
   },
   {
    "ann_id": "000119312526496180",
@@ -20455,6 +20455,14 @@
    "source_page": "https://www.sec.gov/Archives/edgar/data/1145986/000119312526492144/d152334dex11.htm"
   },
   {
+   "ann_id": "000121390026127827",
+   "ann_date": "20261209",
+   "ticker": "TEGO",
+   "title": "TEG OVERSEAS, INC. (TEGO) 8-K 000121390026127827",
+   "kind": "SEC filing",
+   "source_page": "https://www.sec.gov/Archives/edgar/data/1999261/000121390026127827/ea031477301ex10-1.htm"
+  },
+  {
    "ann_id": "000110465926135952",
    "ann_date": "20261209",
    "ticker": "BV",
@@ -20549,14 +20557,6 @@
    "title": "Stablecoin Development Corp (SDEV) 8-K 000143774926039264",
    "kind": "SEC filing",
    "source_page": "https://www.sec.gov/Archives/edgar/data/1389545/000143774926039264/ex_1054841.htm"
-  },
-  {
-   "ann_id": "000121390026127827",
-   "ann_date": "20261209",
-   "ticker": "TEGO",
-   "title": "TEG OVERSEAS, INC. (TEGO) 8-K 000121390026127827",
-   "kind": "SEC filing",
-   "source_page": "https://www.sec.gov/Archives/edgar/data/1999261/000121390026127827/ea031477301ex10-1.htm"
   },
   {
    "ann_id": "000119312526492181",
@@ -22303,6 +22303,14 @@
    "source_page": "https://www.sec.gov/Archives/edgar/data/1500198/000121390026126922/ea0314551-8k_neuroone.htm"
   },
   {
+   "ann_id": "000121390026126901",
+   "ann_date": "20261204",
+   "ticker": "WETH",
+   "title": "Wetouch Technology Inc. (WETH) 8-K 000121390026126901",
+   "kind": "SEC filing",
+   "source_page": "https://www.sec.gov/Archives/edgar/data/1826660/000121390026126901/ea0314403-8k_wetouch.htm"
+  },
+  {
    "ann_id": "000182912626013163",
    "ann_date": "20261204",
    "ticker": "VIVK",
@@ -23023,14 +23031,6 @@
    "source_page": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926038615/ex_1051637.htm"
   },
   {
-   "ann_id": "000110465926133683",
-   "ann_date": "20261202",
-   "ticker": "DE",
-   "title": "DEERE & CO (DE) 8-K 000110465926133683",
-   "kind": "SEC filing",
-   "source_page": "https://www.sec.gov/Archives/edgar/data/315189/000110465926133683/de-ex99d1.htm"
-  },
-  {
    "ann_id": "000149315226055068",
    "ann_date": "20261202",
    "ticker": "NXXT",
@@ -23149,6 +23149,14 @@
    "title": "NEW JERSEY RESOURCES CORP (NJR) 8-K 000114036126046631",
    "kind": "SEC filing",
    "source_page": "https://www.sec.gov/Archives/edgar/data/356309/000114036126046631/ef20086645_ex10-1.htm"
+  },
+  {
+   "ann_id": "000110465926133683",
+   "ann_date": "20261202",
+   "ticker": "DE",
+   "title": "DEERE & CO (DE) 8-K 000110465926133683",
+   "kind": "SEC filing",
+   "source_page": "https://www.sec.gov/Archives/edgar/data/315189/000110465926133683/de-ex99d1.htm"
   },
   {
    "ann_id": "000114036126046493",
